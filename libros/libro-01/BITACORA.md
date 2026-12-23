@@ -17,3 +17,13 @@
 **Qué se decidió.** El reloj entre la Parte II y la III queda en tres crecidas, no dos, para que cuadre con la biblia (año 13–14 a año 17, Naya de 19 a 22). El cap. 21 pasa a llamarse «Tres años». Pendiente de que el editor-jefe lo ratifique y lo registre en `decisiones.md`.
 
 **Qué sigue.** Doce problemas que piden reescritura o decisión, ordenados en la sección 2 del informe. Volcar a la biblia lo fijado en las tres notas de tanda.
+
+## 2026-12-22 (cierre)
+
+**Qué se hizo.** Borrador 0 completo: 32 capítulos, epílogo y nota final, 65917 palabras. Pase de continuidad (73 correcciones), crítica (12 órdenes, todas ejecutadas) y cotejo de 64 anclas. Entrega en `04-entrega.md`.
+
+**Qué se decidió.** D1-11 (reloj y edades), D1-12 (licencias declaradas), D1-13 (decisiones de escaleta del pase editorial).
+
+**Preguntas abiertas.** P6: la lectura de Nico y Coral. P2 a P5 siguen con sus supuestos.
+
+**Qué sigue.** Puerta 2. Mientras tanto, volcar a la biblia lo que fijaron las notas de tanda.

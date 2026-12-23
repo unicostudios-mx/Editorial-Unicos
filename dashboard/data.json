@@ -5,16 +5,16 @@
     {
       "slug": "libro-01",
       "titulo": "La escribana de los dioses (nuevo) — «El nombre borrado»",
-      "etapa": 3,
-      "etapa_nombre": "Arquitectura lista; época pendiente de Nico",
-      "capitulos_escritos": 0,
+      "etapa": 6,
+      "etapa_nombre": "Borrador 0 entregado; Puerta 2 abierta",
+      "capitulos_escritos": 33,
       "capitulos_total": 33,
-      "palabras": 0,
+      "palabras": 65917,
       "palabras_meta": 60000,
-      "decisiones_tomadas": 10,
+      "decisiones_tomadas": 13,
       "preguntas_abiertas": 5,
       "ultima_actualizacion": "2026-12-22",
-      "nota": "Reescritura desde cero (DS-01). Amarna, c. 1340 a.C., como supuesto. Sin capítulos hasta que Nico confirme la época o pasen 72 horas (D1-10)."
+      "nota": "Borrador 0 completo con pase editorial (continuidad, crítica y cotejo histórico). Amarna, c. 1340 a.C. Espera la lectura de Nico."
     },
     {
       "slug": "libro-01-v1",

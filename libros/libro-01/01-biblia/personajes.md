@@ -11,7 +11,7 @@ Marcas: **(H)** persona histórica documentada · **(I)** inventado. Ningún (H)
 - **Defecto:** corrige. No puede ver un signo mal hecho sin enmendarlo. Es lo que la delata.
 - **Despertar:** por etapas. Primero la mano (cap. 1), luego los ojos (cap. 2), luego las muertes, al final el nombre.
 - **Límites:** ve a los seres de otros reinos; nada más. Ver le cuesta: jaquecas, sangre en la nariz, y la gente nota que mira al vacío.
-- Muere a los veinticuatro, en Tebas, de la enfermedad de pecho que se trajo de Ajetatón.
+- Muere a los veinticinco, en Tebas, de la enfermedad de pecho que se trajo de Ajetatón.
 
 ### Mahu (H) — jefe de los medyay de Ajetatón
 - Jefe de la policía de la ciudad; su tumba en Amarna lo muestra corriendo junto al carro del rey y entregando presos al visir.

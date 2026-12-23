@@ -6,7 +6,7 @@ Universo y reglas: `concepto-saga.md`. Cada libro es un acontecimiento históric
 
 | # | Acontecimiento | Slug | Etapa |
 |---|---|---|---|
-| 1 | **Ajetatón (Amarna), c. 1340 a.C.** Título ratificado «La escribana de los dioses»; título de trabajo «El nombre borrado» | `libro-01` | 3 — Arquitectura lista. Época pendiente de confirmación de Nico; sin capítulos hasta entonces |
+| 1 | **Ajetatón (Amarna), c. 1340 a.C.** Título ratificado «La escribana de los dioses»; título de trabajo «El nombre borrado» | `libro-01` | **6 — Borrador 0 entregado; Puerta 2 abierta** (32 capítulos y epílogo, 65917 palabras) |
 | 2 | **Alejandría, 44–30 a.C.** «El nuevo Dioniso» | `libro-02` | En adaptación al concepto v2 (otra rama) |
 | 3 | Alejandría y Roma, 391–394 | — | 0 — Semilla |
 | 4 | Islandia, año 1000 | — | 0 — Semilla |

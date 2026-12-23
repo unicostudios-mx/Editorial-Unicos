@@ -26,7 +26,7 @@ Las reglas del universo están en `editorial/concepto-saga.md`. Aquí solo va lo
 | Año del rey | Qué consta | Parte |
 |---|---|---|
 | 12 | Gran recepción de tributos de Nubia, Siria, las islas y Libia. Kiya ya no aparece | I |
-| 13–14 | Peste probable. Muere Meketatón. Se endurece el borrado; se quita hasta el plural «dioses» | II |
+| 13–14 | Epidemia (hipótesis discutida; el libro la adopta). Muere Meketatón. Se endurece el borrado; se quita hasta el plural «dioses» | II |
 | 16 | Última mención fechada de Nefertiti como gran esposa | III |
 | 17 | Muere el rey | III |
 | Después | Reina Neferneferuatón. En su año 3, un escriba de Tebas escribe una oración a Amón en una tumba | Epílogo |

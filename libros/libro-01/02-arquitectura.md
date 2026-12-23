@@ -2,6 +2,8 @@
 
 **Estado: TOMADA**, sobre Amarna (época ratificada por Nico el 2026-12-22). 32 capítulos y un epílogo, 55,000 a 65,000 palabras. Puntos de vista: **N** Naya (21 capítulos), **M** Mahu (7), **A** Ay (4).
 
+> **Aviso (2026-12-22).** El manuscrito se desvió de esta escaleta en varios puntos durante la escritura y el pase editorial. Donde difieran, manda el manuscrito. Las desviaciones están en `notas-parte-1.md`, `notas-parte-2.md`, `notas-parte-3.md` y `reescritura-borrador0.md`, y las de fondo en D1-11 a D1-13.
+
 ## Los tres misterios
 
 1. **¿Quién sella las bocas?** Una serie de muertos con la boca tapada con barro y un signo que nadie lee.
