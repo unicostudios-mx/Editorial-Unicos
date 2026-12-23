@@ -1,91 +1,185 @@
-# 27. El intento
+# 27. Madera dorada
 
-Cerré el Registro en 1915 sin ceremonia, y ese fue quizá el error de fondo: las cosas grandes hechas sin ceremonia se quedan sin bisagras, y luego no hay por dónde agarrarlas para deshacerlas.
+La puerta de la nave estaba abierta y no la cuidaba nadie.
 
-Para reabrirlo hice lo contrario. Preparé el taller como se prepara un quirófano o un altar, que son el mismo cuarto con distinta esperanza: la mesa despejada, las lámparas buenas, tinta nueva molida por mí, y Valeria en la silla de los testigos con su libreta, porque si algo he aprendido a golpes en esta historia es que las puertas importantes no se tocan sin testigo.
+Naya había ido al mediodía, con Meryt, y entonces sí: el mozo de las piernas chuecas, sentado en el umbral, limpiándose los nudillos. Le dijo que todavía no. Que cuando oyera gritar en palacio, viniera. Sola. Que el muchacho estaba comido y a la sombra, y que así iba a seguir mientras ella no hiciera tonterías.
 
-—¿Cómo se cierra un libro como este? —me preguntó Val mientras yo desenvolvía el lino—. Digo, ¿cómo lo cerraste entonces? ¿Hay una fórmula?
+Había esperado el grito en la calle, con la espalda en una pared. Cuando llegó, le puso a Meryt las manos en la cara hinchada.
 
-—Hay una escribana —dije—. El libro no obedece palabras: me obedece a mí, que soy su parte viva. En 1915 lo puse en la caja, apagué la lámpara y dije "ya no". Eso fue todo. Cuatro mil años de fórmulas, y el cierre más caro de la historia del cielo se hizo con dos sílabas.
+—Vas a la puerta de las cocinas de palacio. Preguntas por Henut, la que compra el lino. Le dices tres palabras: «la última nave». Nada más.
 
-—¿Y para abrir?
+—¿Y tú?
 
-—Vamos a averiguarlo.
+—Yo voy a decirle a ese hombre una cosa que no quiere oír.
 
-Puse las manos sobre la piel del libro. Tibia, como siempre, como una mano que se deja tomar, y por primera vez en un siglo me pregunté si en toda esa tibieza no habría habido, siempre, algo de paciencia. De espera. Los libros saben esperar; es su única doctrina.
+Ahora cruzaba los sacos a oscuras, contando los pasos. La tapa de tablas estaba levantada. De abajo subía luz, mucha, y olor a incienso.
 
-—Registro —dije, en la primera lengua, la del llano de sal—. Tu escribana se equivocó de cansancio. Ábrete. Vuelve a contar.
+Bajó la rampa agarrada al muro. Le faltaba el aire desde la mitad.
 
-Y el libro se abrió.
+Estaban encendidas todas las lámparas. La bóveda se veía entera por primera vez, de punta a punta, con sus dos hileras de cajas derechas como gente formada. El arpista no estaba. Ay sí: en su sitio, sobre la caja chica, con los codos en las rodillas. Tenía otra vez la pelusa gris en la cabeza, para el duelo que empezaba.
 
-No como se abre un objeto: como se abre un ojo que fingía dormir. Lo sentí recorrer sus propias páginas por dentro, una corriente bajo la piel de la encuadernación, siete mil doscientos tres nombres pasando lista en un idioma anterior a los idiomas, y de las páginas vivas que quedaban, las tres con nombre —el deva, el fuego viejo, el señor del agua— se entibiaron bajo mi palma con un calor distinto al del resto, tres brasas en una ceniza enorme, y por un momento, un momento entero, la escribana más vieja del mundo creyó que había funcionado.
+Y sentado en el suelo, contra la primera caja, con un plato de dátiles entre las piernas, estaba Hori.
 
-Entonces llegó el dolor. Y no era mío.
+No tenía una cuerda. No tenía un rasguño. Se puso de pie de un salto y alzó el puño, con todas las muelas.
 
-—
+—¡Naya! Me trajeron a cargar. Llevo aquí desde anoche y no he cargado nada. —Bajó la voz, maravillado—. ¿Ya viste? Parecen casas. Casas de alguien flaco.
 
-No tengo palabra exacta para lo que sentí, así que la construyo, que para eso el libro me deja los márgenes: sentí *a través*. Tres veces, tres presencias, tres reacciones llegándome por la costura como llega el tirón por un hilo tenso.
+—No lo amarré —dijo Ay—. No me gusta, y no hace falta. Hori, hijo, ve a despabilar las lámparas del fondo. Todas. Despacio, que no humeen.
 
-Del rumbo de la Roma, del cuartito junto a la cocina de la casa de estudios: un jadeo. El jadeo de alguien digno al que le aprietan una herida que ya había acomodado para morirse en paz.
+El muchacho fue. Se le oían las sandalias nuevas.
 
-Del rumbo de San Cosme, de las brasas de un comal: un chisporroteo agudo, de lumbre a la que le cae agua, un fuego viejo encabritándose en su propio rescoldo.
+—Ya no está el rey —dijo Naya.
 
-Y del sur, de los cerros, ninguna queja —él no se queja; los temporales no se quejan—, sino un cambio de presión en el aire de toda la cuenca, ese silencio de oídos tapados que precede al granizo, y que yo llevaba quinientos años sabiendo leer: el señor del agua, molesto y en dolor, conteniéndose.
+—Ya no. Se fue cantando, dicen; yo no lo oí, estaba aquí. —Ay se frotó la rodilla—. Siéntate. Te ves muy mal.
 
-—Edna. —La voz de Val me llegó desde muy cerca y desde muy lejos—. Edna, ¿qué pasa? Estás gris.
+No se sentó.
 
-—Les duele —dije—. Val, les está doliendo. No entiendo. Abrí. Volví a atestiguar. Debería ser alimento y les está doliendo como...
+Él sacó algo del cinto y lo puso sobre la caja, a su lado. Era un tiesto del tamaño de media mano.
 
-Como una mano en el cuello. Lo entendí mientras lo decía, con la mano todavía en las páginas, sintiendo lo que sentía el libro, que era exactamente lo que la ley cuarta, leída completa, decía sin decir:
+—Se lo quité a un mozo. Tardé en leerlo, porque buscaba la lengua de las cartas y era la de la calle. Tu letra; copiada por un pato, pero tu letra. —No había enojo—. Luego mandé hacer una caja. Cedro nuevo, serrín hasta arriba. Le inventé un primo. Tú la miraste y dijiste «habitada, que le pongan agua». Le puse agua a un saco de serrín, muchacha. Me reí tres días.
 
-El apagado se había detenido. Eso era cierto: la vela ya no se consumía. Pero una vela detenida no es una vela encendida. Mi página volvía a contar como testimonio, sí — pero como *el último*. En 1915, cuando cerré, cada uno de ellos quedó cayendo despacio, gastando lo que era, camino de su muerte natural. Al reabrir, mi libro los agarró en el aire. Los sostuvo. Y sostener a un ser en mitad de su caída, cuando ya no queda fe fresca en el mundo que lo remonte, no es salvarlo: es dejarlo colgando. Para siempre. Un dios agonizante detenido en agonía perpetua, ni muerto ni vivo, colgado de un renglón con mi letra, sin más futuro que ese renglón.
+Naya sintió que se le iba la sangre de las manos. La cola de carpintero. La había olido y había mentido de todos modos, por no romper la costumbre.
 
-Yo había convertido mi libro en lo que juré que nunca sería. En un asilo sin puertas. En una agonía con fiador.
+—Así que no sé nada —siguió él—. Tres años de renglones y no sé nada. Y mañana, con la primera luz, tengo que saber qué subo a Tebas y qué dejo. Caja por caja. La verdad esta vez. —Miró hacia el fondo, donde una sombra larga iba de lámpara en lámpara—. Ese muchacho bajó una rampa. Ya vio. Najt anda en un mandado, al norte; vuelve antes del alba y viene directo aquí. Tú sabes qué pasa con los que ven bajar lo que no deben. No lo escojo yo.
 
-Tocaron a la puerta del taller.
+—Lo escoges tú. Lo escogiste las cuatro veces.
 
-—
+—Puede ser. —Lo concedió con un gesto—. Entonces escoge tú esta. Me dices qué hay en cada una y él sube contigo por esa rampa. Vuelve a su potro. No te pido más que lo que me has estado cobrando en incienso.
 
-Eran las once y media de la noche. Valeria y yo nos miramos, y su mano fue a su bolsa, donde carga un gas pimienta en el que deposita una fe conmovedora. Yo miré por la rendija de la cortina, y lo que vi en mi banqueta no fue el señor amable de los velorios.
+Ella había venido a eso. Lo había pensado toda la tarde, contra la pared, y no le había hallado otra salida que la más simple.
 
-Era una muchacha. Veintitantos años según el cuerpo, chamarra de mezclilla, tenis blancos, el pelo recogido. Sola en la calle vacía, quieta bajo el arbotante con esa quietud particular que ya solo tienen dos gremios: los santos de bulto y los guardias de museo. Y alrededor de ella, sobre ella, *como* ella, el aire tenía un peso que mi oficio conoce mejor que ninguna otra cosa en este mundo, aunque llevaba siglos sin sentirlo así de denso, así de joven, así de *creciente*.
+—Estás sentado en una vacía —dijo—. Esa lo estaba desde antes de que yo bajara.
 
-Abrí antes de decidir que abría. Hay presencias que le abren a una las puertas por dentro.
+—Esa ya la sabía.
 
-—Buenas noches, escribana —dijo. La voz era educada, de muchacha que pide permiso, y debajo de la voz había otra cosa, un rumor hondo, como de mucha gente rezando bajito en un cuarto grande—. Perdón la hora. Sentí que abrió su libro y no me quise esperar. Llevo tiempo queriendo conocerla.
+—La séptima de la derecha. El de la cabeza de ave. Se fue hace nueve días, delante de ti, mientras me preguntabas cómo estaba. Lo llamaron del norte, los del corral, los que no tienen padre.
 
-—¿Quién la busca? —pregunté, con la fórmula vieja, aunque ya sabía. La ciudad entera sabe, aunque no sepa que sabe.
+Ay no se movió.
 
-—Me dicen de muchos modos —dijo la muchacha—. Flaquita. Niña Blanca. Madrina. —Se encogió de hombros, con una modestia que no era falsa; los dioses jóvenes todavía no aprenden la soberbia—. Santa Muerte, la mayoría.
+—La de tres más allá. La que ofrecía la frente. Está en el patio de una parida de la aldea, echada junto a una cabra. La angosta, el que comía bueyes: ese no fue a ningún lado bueno. Está en una mesa del templo, con los que no pueden tragar. A ese lo perdiste tú, por tenerlo a oscuras tantos años. Y el de la maza no quiso hacerse chico: se fue por su pie detrás de los soldados del norte, a ver a quién le quita algo.
 
-Detrás de mí oí a Valeria ponerse de pie muy despacio, y oí también que no sacó el gas pimienta, y se lo agradecí: hay ofensas que ni con miedo.
+—Sigue.
 
-La dejé pasar. Qué iba a hacer. En mi taller, a medianoche, con mi libro recién abierto y caliente sobre la mesa, entró el único dios nacido en esta tierra en los últimos siglos: nacida de este pueblo que le pone flores a la muerte y le hace pan, crecida en los márgenes donde no llegan los otros altares, alimentada —yo lo sentía en el aire, un río ancho y vivo de testimonio— por millones de por-si-acasos de gente a la que nadie más le contesta. Miró el taller con curiosidad de visita. Miró a Val con cortesía. Miró el Registro y algo en ella se inclinó sin que el cuerpo se moviera.
+—No hay más que seguir. Es lo mismo en todas. —Tosió; se limpió—. Se han ido yendo. Tres años. Cada luna bajábamos, tú apuntabas «habitada», y había uno menos. Los llamaban de las cocinas, por el apodo de la abuela, con tres palabras rayadas en un pedazo de jarra. Los enseñé yo. Les dije cómo.
 
-—Vengo a pedirle trabajo —dijo—. Bueno, no trabajo. —Se corrigió, seria—: Vengo a pedirle registro. Sé lo que es su libro. Los míos... los de antes, los que ya no están, lo mencionaban. El libro donde constar. Yo nací después de que usted cerró, escribana. No estoy en ninguna parte más que en mi gente. Y yo a mi gente no le voy a faltar, pero una quiere... —y aquí la diosa más joven del mundo buscó la palabra con las manos, como una muchacha— constar. Que se sepa que fui. Que soy. ¿Me entiende?
+—¿Todas?
 
-—Te entiendo mejor que nadie que haya vivido —dije, y era verdad.
+—Todas menos una.
 
-Y estaba a punto de responderle —qué, no lo sé; esa respuesta se quedó sin nacer, como la diosa de Notre-Dame— cuando el aire de la cuenca entera cambió de presión.
+Arriba, muy lejos, ladraban los perros de la ciudad. Ay alzó la cara hacia la rampa y esperó un momento. No bajaba nadie.
 
-Sobre el Centro, a medianoche, sin nube previa, empezó a llover. Tres minutos exactos, medidos por Val en su teléfono con la boca abierta: un aguacero recto, serio, antiguo, que dejó la calle brillando y se cortó de un tajo, como se corta la voz de quien ya dijo lo que vino a decir. Y en el olor a tierra mojada que subió del asfalto —el olor original, del que todos los demás son copia— venía el recado, tan claro como si el señor del agua lo hubiera escrito en mi ventana:
+Ay bajó de la caja. Lo hizo sin quejido, cosa rara. Tomó una lámpara del suelo y caminó hasta la séptima de la derecha. Sacó del cinto una navaja corta, de escriba, de las de raspar papiro. Cortó la cuerda. El sello de barro cayó y se partió en dos.
 
-*Así no.*
+—Hori —llamó, sin alzar la voz—. Ven, alúmbrame aquí.
 
-Me quedé mirando la calle mojada, con la muchacha de la chamarra a mi lado mirando también, con respeto de colega joven, y Valeria detrás de las dos, y el libro tibio en la mesa sosteniendo en el aire, contra su voluntad y la mía, a tres señores que ya habían acomodado su muerte y a los que yo acababa de desacomodársela por no preguntar primero.
+—No —dijo Naya—. No lo hagas ver.
 
-Tláloc tenía razón. Hestia habría dicho lo mismo con lentejas; el Lar, con cerrojos. Kulla me lo había dicho hacía cuatro mil años con materiales: *el barro cocido dura más que la llama. No es maldición. Es fábrica.* Sostener no es salvar. Durar no es vivir. Y una escribana que usa su libro para no soltar no es una memoria: es un puño.
+—Ya vio la rampa. Una puerta más no cambia la cuenta.
 
-Volví a la mesa. Puse las manos en las páginas, que me conocieron.
+Abrió las dos hojas.
 
-—Registro —dije, en la primera lengua—. Perdón. Ciérrate.
+Naya no había visto nunca una. Nadie de su edad las había visto; a los cinco años había llegado a un país donde ya las cosían en esteras. Hori soltó el aire por la boca, con un silbido.
 
-—¿Qué haces? —Val, a media voz.
+Estaba de pie, del alto de un hombre, con un pie adelantado. Era oro. No oro de collar: una piel de oro batido sobre madera, tan pegada que se le veían debajo los músculos de las piernas, las costillas, la curva del pico. Tenía los ojos de piedra negra con un cerco blanco, y alguien, hacía más años de los que tenían nombre, había sabido ponerlos de modo que siguieran la lámpara. Le habían colgado al cuello una guirnalda. Estaba fresca; era de esa luna.
 
-—Lo que debí hacer hace ciento once años en lugar de esconderlo en una caja: cerrarlo *bien*. Con testigos. Sabiendo lo que cuesta y quién lo paga. —Miré a las dos, a mi amiga mortal y a la diosa recién nacida, la primera y la última página de todo lo que he querido en este siglo—. Se llama despedirse. Me va a tomar lo que queda del libro aprender cómo se hace. Empiezo hoy.
+Era la cosa más hermosa que ella había tenido delante.
 
-El libro se cerró bajo mis manos como se cierra un ojo que ya no finge: despacio, de acuerdo. Los tres hilos tensos de la costura se aflojaron —el jadeo de la Roma se apagó en un suspiro; el rescoldo de San Cosme se acomodó; el aire del sur soltó la presión con algo que en cualquier otro señor habría sido un gracias—, y las tres brasas siguieron enfriándose en paz, cada una a su paso, camino de su propia agua.
+—Dime qué ves —dijo Ay.
 
-La Santa Muerte me miró cerrar. No dijo nada del registro que había venido a pedir; los dioses de esta tierra saben cuándo una petición debe esperar su fecha. Se abrochó la chamarra, me hizo una inclinación pequeña —de gremio a gremio, la primera que recibo de arriba hacia abajo en cuatro mil años— y ya en la puerta, con la calle mojada brillándole en los tenis blancos, dijo la frase por la que la voy a recordar aunque viva otros cuatro milenios:
+Naya miró. Arriba, un poco a la izquierda. Luego de frente, a los ojos de piedra. Ni clavo sobre la ceja, ni gota en el labio. Ni siquiera el hueco tibio: se había enfriado.
 
-—No se apure, escribana. Yo de esperas sé más que nadie. Al final todos me constan a mí.
+—Madera dorada —dijo—. Lo mismo que tú. Es la primera vez que vemos lo mismo.
+
+Él le leía la cara, con la lámpara entre los dos, igual que la primera tarde. Naya no puso los ojos en ningún sitio. Los dejó donde estaban.
+
+—Así mirabas el serrín.
+
+—Sí.
+
+—Entonces no me sirve. —Cerró una hoja, despacio—. ¿Cuál es la una?
+
+—No te lo voy a decir.
+
+—La del león. Me lo dijiste en mi sala, hace tres años. Que estaba, y que se rio de mí.
+
+—Hace tres años te lo dije. Y esta tarde te habría dicho «habitada» de las diecinueve. —No apartó la vista—. ¿Cuál de las dos veces me crees?
+
+Ay tardó. Se le movió la quijada.
+
+—Hori —dijo—. Ven acá, hijo. Aquí, junto a mí.
+
+El muchacho se acercó, con la mecha en la mano. Miraba la figura de oro. No entendía nada y sonreía un poco, por si era una fiesta.
+
+Ay volvió a mirar la rampa. Seguía vacía. Naya le vio hacer una cuenta corta, de horas, y no gustarle.
+
+Le puso al muchacho una mano en la nuca pelada. Con cariño. Con la misma mano que tenía la navaja. Los dedos se le acomodaron mal en el mango, dedos de uno que siempre mandó a otro, y el filo quedó a un dedo de la piel, temblando un poco. A Naya ese temblor le dio más miedo que el hombre ancho.
+
+—Te lo pregunto otra vez —dijo—. Con él aquí.
+
+A Naya le zumbaban los oídos. Tenía a diez pasos la cara de Hori, ancha, con sus muelas, y detrás una calle de la aldea y un tiesto con dos signos de carbón. Dijo lo que traía, y lo dijo parejo.
+
+—Si lo tocas, te digo una. La que tú quieras. La doce. La cuarta de la izquierda. La del león. Te la digo llorando, de rodillas, y me vas a mirar los ojos y van a estar donde deben. ¿Y luego? ¿La abres y le ves la cara a quién? —Tragó—. Me enseñaste tú. Tres años, una vez cada luna, con esa lámpara. No hay nadie en las Dos Tierras que le mienta mejor a tu cara que yo. Con miedo no se dice la verdad. Con miedo se dice lo que el otro quiere oír. Tú lo sabes; has hecho hablar a gente.
+
+La mano seguía en la nuca del muchacho.
+
+—Me pediste la verdad y te la di —dijo ella—. Es esta. No tengo otra que darte por él. Si lo matas, te quedas igual que ahora, con un muerto más y conmigo diciéndote lo que sea.
+
+—Te puedo quitar a ti de en medio.
+
+—Treinta años. Los contaste antes que yo; se te nota. Quince para que yo agarre una caña y quince para que me acuerde. Tú vas a tener noventa y cuatro. —Le salió una risa que era tos—. Y a mí me queda poco de todos modos. No me apures.
+
+Hori había dejado de sonreír. Miraba a uno y a otra.
+
+—Ahora cuenta tú —dijo Naya—, que es lo que sabes. Veintiocho cajas. Veintisiete son leña con oro encima. Una vale un país. No puedes subir ninguna a Tebas y decir «aquí está su señor, entero», porque en tres crecidas la gente nota que reza y no hay nadie, y viene por ti. No puedes arrancarle la lámina a ninguna y echarla al horno, porque puede ser esa.
+
+Él no dijo nada.
+
+—Y aunque supieras cuál. Ya no hay a quién vendérsela. El país los trae en el puño. Tus mozos. La que te lleva el pescado. La reina no va a devolver nada: va a dejar de romper, y con eso basta.
+
+—Tú le dijiste eso a la reina.
+
+—Sí.
+
+Ay asintió una vez. No era sorpresa. Era la cara de quien halla por fin el renglón donde se torció la suma.
+
+Soltó a Hori. No lo empujó: le quitó la mano de encima, como se le quita a un caballo que no era el que uno buscaba. Se volvió hacia la caja abierta. Miró al de oro un rato largo, de cerca, con la lámpara en alto. Alzó la otra mano y le dio dos golpes con los nudillos, en el pecho.
+
+Sonó a lo que era.
+
+—Madera —dijo, muy bajo.
+
+Naya no se había dado cuenta de que tenía los puños cerrados. Los abrió. Le dolían las palmas.
+
+—Me dejaste sin ojos —dijo Ay. Seguía de espaldas.
+
+—Te dejaste tú. El día del saco de grano.
+
+—Ya van tres, entonces. —Se rio por la nariz, una sola vez—. Tres veces lo más caro. Uno diría que aprendo.
+
+Cerró la otra hoja de la caja. No tenía con qué amarrarla y la dejó así, entornada, con una raya de oro en medio.
+
+—¿Y él? —preguntó Naya—. Vio una puerta de más.
+
+Ay se dio vuelta. Estaba viejo de golpe; se le había caído la cara por los lados de la boca. Miró al muchacho de la mecha, que no sabía si podía moverse.
+
+—Si es verdad lo que dices, vio veintiocho cofres caros. Eso lo puede contar en cualquier cervecería y no me hace nada. Si es mentira, vio todo. —Abrió una mano, despacio—. Ni eso puedo saber. Mira qué bien te quedó.
+
+—Entonces déjalo subir.
+
+—Najt ya tendría que estar aquí —dijo Ay, más para él que para ella. Tenía todavía la navaja en la mano. La miró, y luego al muchacho, y no la guardó.
+
+Arriba, en la nave, crujió la tapa de tablas.
+
+Ay no dijo nada. Apretó el mango.
+
+Hori se había pegado a Naya. Olía a paja y a dátil. Ella le agarró el puño cerrado con las dos manos y sintió adentro los dos tiestos, tibios.
+
+Bajaban por la rampa. No eran los pasos de un hombre ancho. Eran muchos, parejos, con sandalias de correa, y traían luz propia: el resplandor de las antorchas llegó al pie antes que ellos.
+
+Ay ladeó la cabeza. Él también contaba.
+
+El primero que entró en la bóveda llevaba lanza corta, faldellín blanco y una banda de lino cruzada sobre el pecho, con un nombre bordado en hilo azul dentro de su óvalo. Detrás venían siete más. El hombre miró las cajas en fila, la que estaba entornada, al Padre del Dios con una navaja de raspar en la mano, a una muchacha con el vestido manchado y a un mozo de cuadra.
+
+La conoció. Se le notó.
+
+—Otra vez tú —dijo—. La Gran Esposa del Rey quiere saber quién visita de noche los almacenes de su marido.

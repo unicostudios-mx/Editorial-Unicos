@@ -1,53 +1,64 @@
-# Entrega — Puerta 2 (Borrador 1)
+# Entrega — Puerta 2 (Borrador 0) · Libro 1 nuevo, «La escribana de los dioses»
 
-**«La escribana de los dioses»** (título ratificado, D-023; antes «El registro de los últimos dioses») · Borrador 1 completo · 2026-09-20
-40 capítulos · **66,224 palabras** (~260 páginas) · manuscrito en `03-manuscrito/cap-01.md` a `cap-40.md`
-Pase editorial final ejecutado (D-018) · Revisión integral 26/26 (D-017) · Guía de estilo v1.0 aplicada (D-013)
-
----
+**Fecha:** 2026-12-22 · **Estado:** Borrador 0 completo, con pase editorial. Espera la lectura de Nico.
+**Manuscrito:** `03-manuscrito/cap-01.md` a `cap-32.md`, `epilogo.md` y `nota-final.md` · **32 capítulos y epílogo · 65917 palabras** · sin `[TK]`.
+**Título de trabajo interno:** «El nombre borrado». **Firma:** Albertoni (D-024).
 
 ## Sinopsis
 
-Enheduanna —la primera autora con nombre de la historia, condenada hace 4,300 años por los dioses en guerra a llevar el Registro ante el que nadie puede mentir— vive hoy como "Edna Aranda", restauradora de libros en el Centro de la CDMX. Cerró el Registro en 1915, cansada y en duelo, sin saber que cerrarlo apagaba el testimonio que sostenía a los últimos dioses vivos, página por página, en el orden en que ella los cosió.
+Ajetatón, Egipto, año doce del rey Akenatón. Solo existe un dios, el disco del sol, y solo el rey le reza. Naya, dieciocho años, hija de un escriba extranjero que se está quedando ciego, escribe a escondidas las cartas que él firma. El día de la gran recepción de tributos aparece un cantero muerto bajo una mesa de ofrendas, con la boca sellada con barro y un signo de cuñas que nadie sabe leer. La mano de Naya lo corrige sola, con una forma que nadie usa desde hace novecientos años.
 
-Cuando el dios sumerio del ladrillo aparece muerto en el colado de una obra con su página arrancada, Edna descubre que alguien —Māra, el señor búdico de la impermanencia, que se presenta como misericordia con prisa— está acelerando esa agonía a mano. Con la ayuda de Val Ibarra, historiadora atea de las religiones, Edna recorre sus propias crónicas (Ur, Amarna, la muerte de Pan, la muerte de Inanna, Nicea y la página en blanco del Dios que no se deja inscribir, el Serapeo y Eleusis, Filae, Nalanda, la votación de Islandia, Florencia y la ley sexta, Tenochtitlan y el Tepeyac, los orishas de Regla, la diosa fabricada de 1793, Amalia y el año del hambre de 1915, el fogón de la calle de Dolores, los kami que no cayeron) hasta entender que la culpable de fondo es ella — y que la fila del asesino se atasca en la única página que ninguna mano puede tocar.
+Desde ese día ve lo que nadie ve: los hambrientos amontonados sobre las ofrendas y, encima del altar, el dios del rey, enorme, sudando, con las guirnaldas secas. El jefe de la policía, Mahu, un creyente honrado, la obliga a leerle los sellos de una serie de muertos. La pista lleva a veintiocho estatuas de dioses prohibidos que debían fundirse y no se fundieron. Su señora, Kiya, desapareció por haberlas visto.
 
-Rechazando tanto reabrir el libro (agonía congelada) como el pacto de Māra (eutanasia a cambio de confesión), Edna elige terminar el Registro atestiguando cada muerte con amor: la vela ensayada del último deva, el apagarse del fuego viejo en un comal de San Cosme, la última lluvia de Tláloc repartida sobre su gente. No inscribe a la Santa Muerte —le regala un libro nuevo y vacío, con puerta de salida—, entrega el Registro a Val con la instrucción de publicarlo como ficción, escribe la entrada final —la suya— con la pluma de caña del deva, en el cuaderno azul de Amalia, y muere mortal bajo la primera lluvia de la temporada, a media palabra. El epílogo de Val revela que la novela publicada es el propio Registro: la página en blanco se imprime en blanco en todas las ediciones, y nadie de la editorial la objetó jamás.
+El hombre que las guarda es Ay, el cortesano más amable de la ciudad, que protege a Naya y le paga un médico a su padre. Ay recuerda otra vida: fue Lugal-Ane, el hombre que echó de su templo a una sacerdotisa de Ur, y ella lo ató con un poema. El signo en los muertos es su nombre, puesto como anzuelo para ella. Ay recuerda todo pero no ve a los dioses, y necesita los ojos de Naya para saber cuáles de sus rehenes siguen habitados. Cuando el padre de Naya recita el poema entero, Ay lo manda matar.
 
-## Qué cambió del Borrador 0 al Borrador 1
+Naya no puede ganarle en la corte. Durante tres años, con una partera y la gente de la aldea, enseña a rezar en chico, con tres palabras en un tiesto que cabe en el puño, y los dioses se mudan de sus estatuas. La noche en que muere el rey, Mahu abre el campo donde trabajan y mueren los niños. En el almacén, Naya le dice a Ay la verdad: sus cajas están vacías, todas menos una, y no va a decirle cuál. Él se queda con el camino al trono y con la duda para siempre.
 
-- **De 26 a 40 capítulos, de ~39.5k a ~66.2k palabras.** Catorce capítulos nuevos: Hestia/19-S (6), Inanna (9), el Lar de Roma (12), Guanajuato 1907/Amalia (14), Filae/Isis (15), Islandia (17), El taller (18), Florencia/ley sexta (21), la madre de Val (22), los orishas (25), Zao Jun (28), el rondín de la Santa Muerte (29), El ensayo (32), los kami (36).
-- **Revisión integral de los 26 originales** con la rúbrica de 7 y las tres directivas de la guía (menos cierres lapidarios, Edna falible en presente, temperaturas).
-- **12 engordes con ancla histórica VERIFICADA** (banco en `editorial/banco-anclas.md`, ~27 anclas, las usadas marcadas ✍) y ~15 correcciones de dato/continuidad.
-- **Tema transversal de la saga integrado:** la teología de la derrota, con sus "milagros de la derrota" (el enderezón de Filae, la niebla de Tenochtitlan) y la pregunta de Grecia respondida desde abajo (doña Socorro: los dos rezos).
+Al amanecer ella acompaña la muerte del dios del Disco, que no pidió nada de lo que se hizo en su nombre. Kiya vuelve al norte con la diosa de Nínive, que se niega a deshacer la maldición: «Tú la escribiste. Tú escribes». Naya muere joven en Tebas, después de oír la primera oración a Amón escrita de nuevo en una pared. Su cuaderno para la vida siguiente queda entre las tablillas abandonadas y se deshace cuando las encuentran, en 1887.
 
-## Promesa cumplida
+## Cómo responde a lo que pidió Nico
 
-Atestiguar es una forma de amor; cerrar bien es despedirse bien; la duda es la forma adulta de la fe. La trama entera está construida para que el lector llegue a esas tres frases habiéndolas *sentido* antes de poder enunciarlas.
+| Lo que pidió | Dónde está |
+|---|---|
+| Un acontecimiento con cambio de dioses, fuera de México | La herejía de Amarna, entera, de su cima a su caída |
+| Que enganche | Un muerto en la primera página, tres misterios, capítulos cortos con cierre abierto. Veredicto del crítico: «sí engancha; las Partes I y III se leen de corrido» |
+| Ella muere y renace, con una promesa | Despierta por la escritura (caps. 1, 2, 7, 15, 17); la promesa se nombra en el 30 y el 32 |
+| Heroína que logra algo bueno | La gente reza sin intermediario; los niños del campo salen vivos; los dioses dejan de ser rehenes |
+| Dioses mortales, con agonía | El del Disco, de principio a fin; su muerte es el cap. 29 |
+| Los seis reinos | Altos, celosos, humanos, hambrientos y los de abajo están en la página. El reino animal no aparece en este libro. Sin vocabulario budista; la nota final lo nombra |
+| Un antagonista que también renace | Ay. El crítico lo considera lo mejor del manuscrito |
 
-## Verificación de filtros (pase final, D-018)
+## Decisiones clave del estudio (todas revertibles; ver `decisiones.md`)
 
-- **F1 (emociona antes de explicar):** verificado en los 40; los conceptos entran siempre después de la escena que los encarna.
-- **F2 (cambio irreversible por capítulo):** verificado; ningún capítulo es decorativo.
-- **F3 (se sostiene sin los dioses):** el drama es culpa, duelo, amistad y responsabilidad.
-- **Regla E:** toda escena histórica visible coincide con el registro documentado; lo divino vive en los huecos. Ninguna fuente inventada (D-015).
-- **Canon de respeto intacto:** página en blanco jamás resuelta; Tepeyac reverente y ambiguo (P8 sigue abierta para tu lectura); Islam ausente por diseño (D-010); orishas "con permiso" y sin inscripción; memoria de Edna infalible en datos, falible en juicio (D-013).
+1. **El antagonista es Ay** y fue Lugal-Ane (D1-04, DS-05). Ella lo ató con su propio poema; deshacer esa maldición es el arco de la saga.
+2. **El dios que muere es el del rey, y es inocente** (D1-05).
+3. **Ella gana vaciando las estatuas; Ay conserva el poder**, como consta en la historia (D1-06).
+4. **Tres puntos de vista:** Naya, el policía Mahu y Ay desde el capítulo 11 (D1-07). El lector sabe quién es Ay antes que ella.
+5. **Hipótesis históricas adoptadas y licencias**, todas declaradas en la nota final (D1-08, D1-12).
+6. **El cuaderno de Naya se pierde** (D1-09): el Libro 2 no depende de este.
 
-## Dudas abiertas para Nico (las tres puertas de esta entrega)
+## Pase editorial hecho
 
-1. **P9 — Extensión (la decisión grande):** D-014 (RATIFICADA) fija 75–95k. El Borrador 1 quedó en **66,224** y el veredicto del estudio es que el libro está **terminado**: los 40 capítulos pasaron el pase final, varios son cortos por diseño, y las anclas restantes del banco no tienen casa natural en este tomo. Opciones: **(a)** ajustar D-014 al tamaño natural (~66k, ~260 pp — rango válido para debut literario); **(b)** mantener el piso, en cuyo caso el estudio diseña una expansión estructural (2–3 capítulos de registro nuevos, p. ej. el Altar de la Victoria/Símaco, los maniotas, la última olimpiada) y te la presenta antes de escribirla, porque toca la arquitectura.
-2. **P8 — El capítulo 23 (Tepeyac):** pide tu lectura personal por su peso cultural.
-3. **Título:** ~~pendiente~~ **Cerrada (2026-09-20, D-023): «La escribana de los dioses»**, elegido por Nico del estudio de mercado (`mercado-titulos.md`). Con esto la Puerta 2 queda totalmente cerrada.
+- **Continuidad:** 73 correcciones de dato en 25 capítulos; el reloj del libro quedó unificado (`continuidad-borrador0.md`).
+- **Crítico:** rúbrica por capítulo y doce órdenes de reescritura, todas ejecutadas (`critica-borrador0.md`, `reescritura-borrador0.md`). Las de más peso: Naya propone el plan en vez de recibirlo de un dios; su victoria ocurre en escena; el clímax ya no depende de un hombre muerto.
+- **Investigador:** 64 datos cotejados contra fuentes: 29 verificados, 16 plausibles, 14 dudosos y 5 que contradecían el registro. Los cinco se corrigieron y los dudosos se ajustaron o se declararon (`anclas-borrador0.md`).
+
+## Lo que Nico decide (todo opcional)
+
+1. **¿Funciona?** Es la única pregunta que importa: si a ti y a Coral les dan ganas de seguir leyendo. Si no, dime en qué capítulo se les cayó.
+2. **Título.** Conserva «La escribana de los dioses». Candidato si quieres uno propio para este libro: «El nombre borrado».
+3. **Los seis supuestos del concepto** que siguen abiertos (`editorial/concepto-saga.md`, sección 10).
+4. **El libro anterior** sigue archivado en `libros/libro-01-v1/` con su EPUB, portada e inglés. ¿Se queda ahí?
 
 ## Riesgos
 
-- **Sensibilidad religiosa:** cristianismo (página en blanco), budismo (canónico), judaísmo (Templo), guadalupanismo (hueco reverente), orishas (con permiso; el libro completo de la temporada 2 exigirá guardianes de contenido humanos), sintoísmo y culto popular chino (tratados con dignidad). El Islam no se toca (D-010).
-- **Personas históricas:** todas muertas hace siglos, dentro del registro documentado (regla E).
-- **Comparables:** la cercanía con *American Gods* es de premisa, no de ejecución (voz íntima femenina, rigor histórico, México como centro).
+- **La epidemia de la Parte II es una hipótesis discutida;** el estudio más reciente la pone en duda. El libro la usa y lo dice en la nota final.
+- **Tutankatón aparece tres o cuatro años mayor** de lo probable, porque las clases de escritura lo necesitan. Declarado.
+- **El poema de Enheduanna** se parafrasea de memoria y con el orden alterado. Falta cotejarlo con una traducción publicada antes de cualquier edición.
+- **Varias fuentes primarias no se pudieron leer** (lista en `anclas-borrador0.md`). Ninguna escena depende de ellas.
+- **La reescritura no tuvo segunda lectura del crítico.** Los cambios son quirúrgicos, pero nadie ha releído el libro de corrido después de ellos.
+- **El final** (caps. 30 a 32) es deliberadamente quieto después del clímax. Si se siente largo, el 30 es el primero que se recorta.
 
-## Qué sigue (según tu respuesta)
+## Qué sigue
 
-1. **P9(a):** cierre del hito → espejo en inglés (`/en/`) por el archivista → siguiente etapa del catálogo (Cuaderno 2, «El nuevo Dioniso»).
-2. **P9(b):** diseño de expansión estructural → tu visto bueno → corridas de escritura hasta el rango.
-3. En ambos casos: tu lectura del cap. 23 (P8) y decisión de título.
-4. Ruta de publicación: fuera del alcance del estudio (freno de emergencia §3.4).
+Con tu visto bueno: Borrador 1 con tus notas y las de Coral, lectura de corrido del crítico, y después portada, EPUB definitivo y versión en inglés. Sin tu respuesta, el estudio no cruza esta puerta: solo actualiza la biblia con lo que fijó el manuscrito.

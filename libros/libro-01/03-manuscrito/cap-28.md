@@ -1,59 +1,143 @@
-# 28. El mandato del cielo
+# 28. ¿Hay alguien?
 
-Hay un dios en esta ciudad al que le debo una disculpa de sesenta años, y este capítulo es la disculpa.
+Se llevaron la del león entre los ocho.
 
-Lo conocí en 1963, en la calle de Dolores, que es el barrio chino de esta capital: una cuadra apretada de cafés y almacenes donde la comunidad china de México —que llegó con el siglo, trabajó como nadie y sufrió lo que este país todavía no termina de contarse a sí mismo— plantó su pedazo de mundo. Yo iba por papel de arroz para un trabajo de restauración. Salí con un dios.
+Traían la orden en un tiesto de caliza, con el óvalo de la reina en tinta todavía fresca: la muchacha, el mozo que estuviera con ella, y una caja de madera extranjera que era de la casa de Mitanni y volvía con su dueña. El de la banda azul se lo leyó con respeto, llamándolo por sus títulos, todos, sin saltarse el del abanico. Luego esperó a que él dijera que sí.
 
-Lo sentí desde la banqueta: chiquito, ordenadísimo, viviendo arriba de un café de chinos, en la cocina de una familia. Subí con el pretexto del papel y me recibió en el vapor de las ollas un señor menudo con delantal, que al verme la cara de escribana —los de arriba nos reconocen la cara de archivo— se limpió las manos, hizo una reverencia exacta de funcionario y se presentó con título completo: Señor del Fogón de esta casa, encargado del registro doméstico, a sus órdenes.
+Ay dijo que sí. Ocho lanzas, una navaja de raspar papiro y una rodilla. Hasta un cochero habría hecho la cuenta.
 
-Un dios de la cocina. Un Zao Jun, de los que cada casa china tenía el suyo, como cada casa romana tuvo su lar. Los gremios de arriba también riman entre continentes; es de las pocas cosas que me siguen enterneciendo.
+—Pesa —les avisó—. Agárrenla de abajo. Y no la ladeen, que lo de adentro no va clavado.
 
-—
+La cargaron con dos palos y unas correas. Cuando pasó a su lado puso la palma en el león tallado, por costumbre, y la retiró antes de que nadie tuviera que pedírselo.
 
-Su historia me la contó a lo largo de años, en visitas de té de crisantemo, y era la historia que a mi archivo le faltaba: la del cielo mejor organizado que ha producido la especie.
+La muchacha subió detrás, del brazo del mozo. Tuvo que pararse dos veces en la rampa. No volvió la cabeza.
 
-Porque el cielo del que él venía no era un panteón: era un *gobierno*. Un Emperador de Jade arriba, con su corte; ministerios; jerarquías; dioses con rango, con ascensos, con destituciones — un dios que fallaba podía ser degradado por decreto celestial, y uno esforzado, promovido—. Y en la base de todo el organigrama, millones de funcionarios como él: un dios de fogón por cada casa, encargado de mirar la vida de la familia durante el año y *subir su informe* cada año nuevo, cuando la familia untaba de miel su imagen —para endulzarle el reporte, con ese pragmatismo teológico que ninguna otra fe ha igualado— y lo despedía con cohetes hacia la oficina de arriba.
+Con su dueña.
 
-—Yo llevo el registro de mi casa, colega —me dijo la primera tarde, y el "colega" me lo gané ahí, sin trámite—. Quién fue bueno, quién mintió, quién trabajó, quién desperdició arroz. Cada año subo y reporto. Es un buen sistema. Un sistema serio.
+Se quedó con esas tres palabras en la boca un buen rato después de que crujiera la tapa. Así que vivía. La de Mitanni, la que gritaba todo, la de la cuerda cortada. Cinco años dentro de las mismas estelas, regando quién sabe qué. Y él, que mandaba mozos a todas las cervecerías, se había contado un cuento: que su niña había visto un peligro para el viejo y lo había quitado del camino sin decir nada, por cariño.
 
-Y entonces le pregunté lo que mi archivo me obligaba a preguntar, porque yo sabía lo que había pasado en su tierra: que en 1912 el último emperador de los hombres había abdicado, niño, con edicto y todo; que los sacrificios de Estado en el Templo del Cielo —la liturgia que durante milenios anudó el gobierno de abajo con el de arriba— se habían acabado con la dinastía; que el Mandato del Cielo, la doctrina que legitimó tronos por tres mil años, se había quedado sin destinatario terrestre. Y que después había venido lo otro, lo que en los años en que él y yo tomábamos té apenas empezaba: campañas enteras de un gobierno nuevo contra "lo viejo", templos cerrados a martillazos, el intento más sistemático desde Akenatón —Akenatón a escala industrial— de terminar por decreto con todo el organigrama celestial.
+Por cariño había sido. Eso era lo que más le costaba tragar. Lo quería, y le había guardado un testigo cinco años, igual que él quería a un potro y le guardaba el freno.
 
-—¿Y tu oficina? —le pregunté—. El trono de abajo vacío, el Templo del Cielo hecho museo, tus superiores perseguidos. ¿A quién le subes el informe, señor del fogón?
+La había criado demasiado bien. Ya iban tres veces que lo apuntaba.
 
-El dios de la cocina de la calle de Dolores sirvió más té antes de contestar. Los burócratas serios contestan con la taza llena.
+Mandó al servidor mudo a su casa con un gesto. Se quedó solo, con veintisiete cajas y todas las lámparas encendidas.
 
-—Lo subo igual —dijo.
+Primero hizo cuentas, porque las cuentas lo ponían de pie.
 
-—¿A quién?
+Tenía al niño. Estaba en su casa, en su cama, con un potro nuevo en la cuadra y Tey sentada a la puerta del cuarto. La reina había mandado por él dos veces y dos veces se había topado con una calentura. No iba a mandar lanzas a la casa de la mujer que le dio el pecho; no esa luna, con el marido sin embalsamar y el país mirando. Y sin el niño en la ventana, ninguna mujer sube sola al trono de las Dos Tierras sin que alguien, en algún cuartel, pregunte por la trenza de lado.
 
-—No sé. —Lo dijo sin drama, como se reporta el nivel de un pozo; dónde he oído yo ese tono, pensé, y era el de todos mis mejores muertos—. Desde hace años, cuando subo en año nuevo, la oficina está... no vacía. *Silenciosa.* Dejo mi informe. Nadie lo sella. Vuelvo a mi cocina. —Me miró por encima de la taza—. Tú eres archivista, colega: dime tú. ¿Un registro vale menos porque nadie lo lea?
+Tenía al general. La carta seguía en su cofre. Los cuarteles de Menfis quietos, mirara quien mirara el río.
 
-Yo cargaba un libro que llevaba entonces medio siglo cerrado en una caja fuerte. La pregunta me pasó tan cerca del hueso que no contesté, y él, cortés como todo su escalafón, no insistió. Me sirvió fideos. Los funcionarios del fogón no dejan ir a nadie sin comer; en eso también riman con mi Lar.
+Tenía el oro de doce hornadas y el rollo de un escriba muerto.
 
-Otra tarde de té le pregunté si nadie, en todos esos años, había intentado reabrir la oficina. Dejó la taza, y por primera vez le vi al funcionario la cara de los expedientes delicados.
+Era bastante. Con menos había entrado una vez por la puerta de un canal.
 
-—Hubo un hombre —dijo—. El general que se quedó con el gobierno cuando abdicó el niño. Al año tercero de la república —así los cuentan allá; los papeles nuevos también quieren su calendario—, en el solsticio de invierno, fue al Templo del Cielo con los ritos completos: los estudió, los mandó reconstruir de los archivos, ayunó lo prescrito, se vistió lo prescrito, y ofreció el sacrificio del Estado como lo ofrecían los emperadores, para que el cielo lo confirmara en el trono que ya se estaba mandando hacer. —Sirvió más té, exacto—. Yo no estuve; los de mi rango no vamos a esas oficinas. Pero subió el rumor por todo el escalafón, porque todos queríamos saber lo mismo que usted quiere saber ahorita: si el cielo contestó.
+Ella iba a reinar; eso ya no lo paraba él esa noche ni le convenía. Que reinara. Que abriera los patios del sur, que dejara de romper, que cargara ella con los rapados cuando subieran a pedir cada uno su parte. Tres crecidas. Cinco. Una mujer sola en esa silla, con seis hijas enterradas o por casar, no dura lo que un hombre, y él había esperado diecisiete años a que se gastara un rey. El niño iba a tener entonces trece, catorce. Iba a necesitar quien le leyera las cartas y le dijera si el que leía mentía. Ay lo había educado justo para eso.
 
-—¿Contestó?
+Iba a ganar. Lo supo sin alegría, como se sabe que un caballo llega.
 
-—Igual que a mí. —Y en su voz no había triunfo; los burócratas serios no celebran los expedientes ajenos—. Silencio. La diferencia, colega, es qué hizo cada quien con el silencio. Yo volví a mi cocina y seguí en funciones. Él se proclamó emperador de todos modos, con el papeleo por delante y el mandato por detrás, y el país entero se le rio en la cara, y las provincias se le fueron, y a los meses tuvo que devolver el título, y al año estaba muerto. De enfermedad, dicen los partes. De vergüenza, decimos en el gremio. —Me miró por encima de la taza—. Un rito no es un trámite, escribana. El trámite lo puede hacer cualquiera que sepa el procedimiento; el rito solo funciona si el de arriba y el de abajo lo firman los dos. Él quiso sellarse solo su propio nombramiento. Eso no es religión. Eso es falsificar documentos.
+Ganar qué, era la otra cuenta.
 
-Hice la cuenta de los años en mi cabeza, por deformación, y me quedé fría con el resultado, y lo dejo constar porque mi archivo colecciona exactamente estas rimas: el invierno en que aquel hombre le exigió al cielo silencioso que lo confirmara fue el que abrió el año en que yo, del otro lado del mundo, le dije a mi libro *ya no*. El mismo año. Él forzando una puerta que ya no abría; yo cerrando una que nadie me pedía cerrar. El cielo calló con los dos, y de los dos silencios salieron un imperio de ochenta y tres días y un cierre de ciento once años. Los archivos también riman, y casi nunca a favor de uno.
+Caminó hasta la séptima. La hoja seguía entornada, con su raya de oro. La abrió.
 
-Le ofrecí la inscripción, claro. Era mi deber, y para entonces yo ya quería tenerlo en mi libro con un cariño poco profesional. Me escuchó las leyes completas, asintiendo con aprobación técnica —"buen articulado", murmuró en la tercera ley, y fue la única vez que vi a alguien evaluar mi condena como texto normativo—, y al final la declinó con la razón más burocráticamente perfecta de mis cuatro milenios:
+El de la cabeza de ave lo miró con sus ojos de piedra. Hermoso. Lo había sido siempre; por eso no lo dejó ir al horno. Ay le sostuvo la mirada como llevaba cuarenta años sosteniéndosela a todas las de su clase, con los ojos muy abiertos, sin parpadear, hasta que le lloraron.
 
-—No puedo firmar en archivo extranjero sin oficio de autorización de mi superior, colega. Y mi superior no contesta. —Pausa. Té—. Si algún día contesta, lo primero que le pregunto es si me deja. Palabra de funcionario.
+Nada.
 
-—¿Y si no contesta nunca?
+Se había ido hacía nueve días, decía ella, delante de él, mientras él preguntaba cómo estaba. Al norte, a un corral. O no se había ido. O no había estado nunca, ni en esa ni en ninguna, y lo que la muchacha miraba un poco arriba de las cosas era su propia cabeza, y él había matado a cuatro hombres y a un intérprete por el delirio de una enferma.
 
-—Entonces sigo en funciones hasta nuevo aviso. —Se alisó el delantal—. Un puesto no se abandona porque la superioridad guarde silencio. Se abandona cuando te relevan. A mí nadie me ha relevado. Esta familia come caliente todos los días y alguien tiene que llevar el registro de eso. El cielo se reorganizará cuando se reorganice. Las cocinas no pueden esperar al cielo.
+No. Eso no. Había frenado en el escalón. Había dicho su nombre con el golpe en su sitio.
 
-—
+Pero entre eso y saber cuál, había un hoyo en el que cabía un país.
 
-La disculpa que le debo es esta: aquella tarde de 1963, yo lo compadecí. Camino a casa, con mi papel de arroz bajo el brazo, pensé: pobre funcionario huérfano, subiendo informes a una oficina muerta, el último empleado de un gobierno que ya no existe. Lo pensé con la soberbia de la que lleva un libro grande y siete mil firmas, y me equivoqué en todo, y tardé sesenta años en medir el tamaño del error.
+Tocó con los nudillos la caja de junto. Dos golpes. Arrimó la oreja, y se dio cuenta de que la arrimaba, y no la quitó. No había quién lo viera.
 
-Porque yo, la del libro grande, me cansé. Cerré mi archivo en 1915 y lo metí a una caja, y ya se ha contado en esta crónica lo que costó. Y él no. Él sigue. Sigue hoy, arriba de la calle de Dolores, con otra generación de la familia — los nietos le dejan la miel en año nuevo "por tradición", dicen, sin saber que la palabra tradición es como los vivos le dicen al por-si-acaso—. Sigue subiendo su informe anual a una oficina silenciosa, sin faltar un año, desde hace más de un siglo. Y en su tierra, que yo sepa por los periódicos y por los viajeros, las cocinas volvieron a llenarse de señores del fogón en cuanto los decretos se cansaron, porque los decretos siempre se cansan antes que las cocinas — eso ya lo sabía Amón, y lo sabía Serapis, y ahora consta tres veces en tres imperios de mi archivo: *se puede matar el cielo por escrito, y nunca, ni una vez en la historia, se ha podido matar por escrito la estufa*.
+Madera. Un poco hueca, como suena un arcón.
 
-El burócrata más pequeño del cielo resultó más fiel que la escribana de todos los cielos. Esa es el acta. Cuando termine estos cuadernos voy a subir a la calle de Dolores a dejársela leer, con la miel que le debo, y si me pregunta otra vez si un registro vale menos porque nadie lo lea, esta vez sí le voy a contestar.
+La siguiente. La otra.
 
-Vale más, colega. Firmado: la que volvió a abrir el suyo.
+Las fue tocando todas, por la derecha hasta el fondo y de vuelta por la izquierda, despacio, con la lámpara en una mano. En cada una se detenía lo mismo. No quería que ninguna, si era, pudiera decir que la había pasado de largo. A la mitad se oyó la voz y tardó en reconocerla, porque era una voz que no usaba desde niño, la de preguntar en un cuarto a oscuras.
+
+—¿Hay alguien?
+
+Madera.
+
+—¿Hay alguien?
+
+Si era la del león, se le acababa de ir por la rampa en hombros de ocho, hacia una barca, y la mujer que se la llevaba ni siquiera creía en lo que cargaba. Entonces lo de aquí era leña con oro encima y él era dueño de la carpintería más cara del mundo.
+
+Pero la muchacha se la había nombrado ella misma, con las otras, sin que le temblara nada. La doce, la cuarta de la izquierda, la del león. ¿Pone uno en la lista la que es? ¿O la pone justo para que el otro piense que no? Ay conocía ese juego hasta el fondo; lo había inventado. Por primera vez se lo jugaban a él, y con la verdad. Era lo que no acababa de admirar lo bastante: no le había mentido. Le había dado lo que pidió, completo, y con eso lo había dejado más ciego que antes.
+
+Una de extranjeros, además. Ningún rapado del sur habría dado un saco de cebada por la Señora de Nínive. Si la una era esa, nunca tuvo nada que vender.
+
+Y si no era esa, una de estas veintisiete valía Tebas.
+
+Llegó a la caja chica, la acostada. Se sentó. Le dolía la rodilla hasta la ingle.
+
+En Ur lo perdió todo en una mañana, y supo exactamente qué. Podía haberlo dictado, con la mejilla en el ladrillo: la ciudad, los graneros, treinta y ocho años. Esto era distinto. No sabía si había perdido. Iba a despertarse cada día de los que le quedaran sin saberlo, y luego, si la pieza de ella seguía haciendo su trabajo, iba a abrir los ojos de niño en otra parte con el ladrillo de siempre y con esto encima.
+
+Las iba a guardar. Las veintisiete. Ya lo había decidido antes de sentarse; ella le había dejado la suma a medias y el renglón que faltaba lo ponía él. Incienso, agua, el arpista. A donde fuera la corte irían las cajas, en carros cubiertos, y él iría detrás tocándolas con los nudillos.
+
+Se rio. Le salió un ruido feo, de perro viejo.
+
+Después pensó en lo otro, y eso sí lo enderezó.
+
+La gente trae un tiesto en el puño. Bien. Pero un país no se gobierna desde el puño de las lavanderas. Un país necesita un cuarto del fondo, una puerta, alguien que diga cuándo se abre. Si los de antes se habían ido a las cocinas, se podían hacer otros. El escultor tenía madera criando polilla desde el año de los tributos, y él tenía oro de doce hornadas. Figuras nuevas, grandes, con los ojos mejor resueltos que estos. La gente le reza a lo que le pongan enfrente si brilla bastante y si se lo pone el rey.
+
+¿Habría alguien adentro? No iba a saberlo. Tampoco la gente.
+
+Con eso se podía trabajar.
+
+Lo encontró ahí el mozo de las piernas arqueadas, cuando ya en lo alto de la rampa había una claridad gris. Venía sin burro. Traía la cara de quien ha corrido.
+
+—Señor. El cochero.
+
+—Dime.
+
+—En la arena, pasando el palacio del norte, donde la piedra entra al agua. Con la cabeza abierta arriba de la oreja. Lo tiene el río de un brazo. —Tragó—. Hay un bastón clavado junto, de los de bronce. Derecho. Como puesto.
+
+Ay no preguntó de quién.
+
+—¿Y el corral?
+
+—Vacío. La puerta abierta, las varas tiradas. Dicen los de enfrente que toda la noche estuvieron cruzando barcas. Los medyay no están en ningún embarcadero. Ni el jefe.
+
+Veinte años. Lo había sacado de un pleito de sangre con un saco de plata y una palabra al juez, y desde entonces no tuvo que explicarle nada dos veces. Nunca le había preguntado qué pensaba. Se dio cuenta de eso ahora, sentado en una caja vacía: que no sabía si Najt pensaba algo.
+
+Le dolió. Lo apuntó, con lo del potro y lo de la muchacha, en la tabla de lo que no entraba en ninguna cuenta.
+
+—Que lo saquen del agua antes de que lo vea la gente. Lo lavan en mi casa. Caja buena. A su madre, en Ajmín, grano cada luna, de parte mía. —Se levantó, con su quejido—. Luego vas con el escultor. Le dices que saque esa madera y que venga a verme. Y el príncipe no pone un pie fuera del portón sin mí.
+
+—¿Y el bastón, señor?
+
+—Déjalo donde está. Que lo vean.
+
+Subió la rampa agarrado al muro. Tuvo que pararse dos veces.
+
+Manejó él. Hacía años que no llevaba las riendas, y los castaños de repuesto lo notaron; quisieron irse de lado. Los enderezó hablándoles. Tenía que estar en palacio antes que el visir, de pie, con la cabeza sin rapar, a la derecha de la cama.
+
+El Camino Real estaba vacío. La gente se había bajado de las azoteas. En el templo chico las puertas seguían abiertas de par en par y no las cuidaba nadie.
+
+Había alguien en el umbral.
+
+Estaba doblada contra la jamba, con un trapo en la boca. La tos la sacudía entera, como se sacude un odre para sacarle lo último. No venía con el mozo ni con guardias. Venía sola, a pie, de quién sabe dónde, al amanecer de la noche en que le había ganado, y se metía en la casa de un dios sin dueño.
+
+Ay frenó los caballos.
+
+Ella alzó la cara. Tenía sangre en la barbilla. Lo vio en el carro, solo, con las riendas, y no hizo nada: ni bajó los ojos ni se enderezó.
+
+Podía. Todavía podía. Un mozo, esa misma tarde, una barda.
+
+Treinta años. Y además ya no hacía falta. Había oído toser así a un escriba del tesoro, a un rey. A esa tos le daba dos crecidas; tres, si alguien la cuidaba bien. Ella iba a irse antes que él, y por una vez iba a volver antes. Cuando él abriera los ojos en la estera de algún aprendiz, con su fiebre y su ladrillo, ella ya tendría una caña en la mano y sabría quién era.
+
+Iba a tener que buscarla con ella despierta.
+
+Sintió algo que tardó en reconocer, de tan desusado. No era miedo. Se parecía a las ganas de que llegara una carta.
+
+—Vas a tomar frío —le dijo, como le habría dicho Tey.
+
+Ella no contestó.
+
+Ay recogió las riendas. Los castaños echaron a andar.
+
+—Nos vemos —dijo.

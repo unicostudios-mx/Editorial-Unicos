@@ -1,101 +1,99 @@
-# 1. El dios en el cemento
+# PARTE I — El año de los tributos
 
-Hay tres maneras de matar un libro: el agua, el fuego y el olvido. Contra las dos primeras existe mi oficio. Contra la tercera no existe nada, aunque me pasé cuatro mil años intentándolo.
+# 1. Las mesas
 
-Esa mañana yo estaba matando el olvido al menudeo, que es lo único que permite el taller: un misal poblano de 1789 con el lomo deshecho, cosido por alguien que odiaba los misales o las manos, o ambas cosas. Trabajo despacio. No por vejez —la vejez y yo tenemos un arreglo—, sino porque la prisa es la humedad del alma: no se nota hasta que todo se ondula.
+A la tercera hora de sol, el enviado de Asiria dejó de sudar.
 
-Valeria llegó a las diez y cuarto con dos cafés y esa forma suya de tocar la puerta como si el timbre la ofendiera. La conozco desde hace seis años, que en mi contabilidad es nada y en la suya es una amistad vieja. Es historiadora de las religiones, lo cual quiere decir que se dedica a estudiar con rigor aquello en lo que se niega a creer. La respeto por las dos mitades.
+Naya lo notó porque llevaba desde el amanecer mirándole la nuca. Era una nuca ancha, rapada a la manera de su tierra, y hasta hacía un momento le brillaba como un pan untado de grasa. Ahora estaba seca y del color del ladrillo. Ella no era médico, pero había crecido en esa ciudad y sabía lo que quería decir que un hombre dejara de sudar al sol.
 
-—Edna —dijo, y puso los cafés sobre la mesa de costura, donde no se pone nada—. Necesito tus ojos.
+—Padre —dijo en hurrita, sin mover casi los labios—. El asirio se va a caer.
 
-—Mis ojos están ocupados con un misal.
+Kelia no volvió la cabeza. No habría servido de nada: a esa distancia su padre ya solo distinguía bultos, y el patio del Gran Templo era a esa hora un solo bulto blanco que hacía daño. Estaba de pie, muy derecho, con la paleta de escriba colgada del hombro y las manos cruzadas sobre el vientre para que nadie viera cómo le temblaban.
 
-—El misal lleva doscientos años muerto. Esto es de hoy en la mañana.
+—Nadie se cae delante del rey —contestó en la misma lengua—. Se lo prohibieron ayer.
 
-Quité los cafés de la mesa de costura. Luego extendí la mano.
+Era un chiste. Los chistes de su padre se reconocían porque los decía con más gravedad que las verdades.
 
-Me dio su teléfono con las fotos abiertas. Lo primero que vi fue el cemento: un colado fresco en una obra, con la textura del concreto barato que ahora le venden a esta ciudad que se hunde. Lo segundo fue el cuerpo.
+Llevaban ahí desde antes del alba. Los habían formado por tierras, como se forman las vasijas en un almacén: a la derecha los de Kush, altos, con plumas de avestruz y colmillos al hombro; luego los de Punt con sus sacos de resina; los libios, los hombres de las islas con las trenzas aceitadas. Al fondo, lo más lejos posible de la sombra, los del norte: Babilonia, Asiria, lo que quedaba de la embajada de Mitanni. A los del norte no les tocaba toldo. Naya había oído decir a un mayordomo que el toldo estorbaba, que el padre del rey quería ver a todos los pueblos bajo su luz. El padre del rey era el sol.
 
-Estaba dentro del colado, hasta el pecho, como si el cemento lo hubiera sorprendido durmiendo. Un hombre pequeño, de una pequeñez que ya no se fabrica: torso corto, manos anchas, la piel del color exacto del barro cocido. Los ojos cerrados. La cara en paz, si la paz pudiera cansarse.
+Y el sol los estaba viendo, eso sí.
 
-Pasé a la siguiente foto y dejé de escuchar el taller.
+Entre los enviados y el santuario se extendían las mesas. Naya había intentado contarlas alguna vez y se había perdido pasando de las trescientas: hileras y más hileras de mesas de ladrillo encalado, cada una con su carga. Panes en torres. Ocas desplumadas con el cuello doblado bajo el ala. Costillares de buey. Cebollas, higos, jarras de cerveza con su tapón de barro, ramos de loto que a esa hora ya colgaban como trapos. Todo al aire, sin techo, porque el dios de aquella casa no tenía estatua ni cuarto oscuro donde guardarla: comía desde arriba, con la luz.
 
-Alrededor del cuerpo, el cemento no había fraguado como fragua el cemento. Había cuajado en ladrillos. Ladrillos perfectos, ordenados en hiladas, con el aparejo cuidadoso de los muros que ya nadie levanta, cada uno con una marca en la cara superior. La cámara del teléfono la registraba como un defecto, una sombrita. Yo la había visto estamparse en arcilla fresca cuando el mundo tenía otra edad: el sello de los alarifes de Ur.
+El olor era lo peor. Pan caliente y carne que empezaba a volverse.
 
-—El perito dice que es imposible —siguió Valeria, con el tono de quien colecciona imposibles para desmentirlos—. El colado fue ayer a las siete de la tarde. Nadie vio nada. Y hay más: le hicieron pruebas preliminares al cuerpo ahí mismo, porque el juez no llegaba. ¿Quieres saber la edad del tejido?
+A cuarenta pasos de la última mesa, detrás de una cuerda, había gente de la ciudad mirando. Canteros, cargadores, mujeres con niños a la cadera. Miraban las mesas como Naya había visto mirar a los perros de la calle de los carniceros: sin moverse, sin esperanza y sin poder irse.
 
-—No.
+—¿Qué dice el de Babilonia? —preguntó su padre.
 
-—Cuatro mil años, Edna. Cuatro mil, con un margen de error que da risa. Un cuerpo fresco con carbono de la Edad del Bronce. El del laboratorio quería renunciar.
+Naya afinó el oído. Dos filas adelante, el enviado de Babilonia hablaba con su secretario en la lengua de las cuñas, en voz baja, convencido de que allí nadie la entendía sin tablilla de por medio.
 
-Le devolví el teléfono. Me di cuenta de que lo hacía con las dos manos, como se devuelven las cosas sagradas, y ella no se dio cuenta, y eso fue bueno.
+—Dice que si llega a saber esto, manda a su cuñado. —Escuchó un poco más—. Y que el oro que les van a dar no vale la piel de la cabeza.
 
-—¿Por qué me traes esto a mí?
+—Eso no lo apuntamos.
 
-—Porque hace dos años te traje un facsímil del Códice Boturini y me corregiste tres glifos que el INAH tenía mal. Porque sabes cosas que no están en los archivos y nunca me dices de dónde. —Se sentó sin que la invitara, que es su manera de invitarse—. Y porque los ladrillos, Edna. Tú restauras papel, pero una vez te vi mirar un muro del Centro como si te debiera dinero. ¿Qué es esa marca?
+—No, padre.
 
-—Un sello de alarife —dije. La verdad es un músculo; el mío no se atrofia, por razones que ella no sabía—. Mesopotámico. Ur, probablemente. Tercer milenio antes de nuestra era.
+Ese era su trabajo, aunque no tuviera nombre. Kelia, hijo de Akiya, escriba de la Casa de la Correspondencia del Faraón, intérprete de las cartas del norte, llevaba dos años sin ver una cuña a menos de un palmo de la nariz. Naya le cargaba el estuche, le soplaba al oído lo que decían los extranjeros y, de noche, escribía con su mano las tablillas que él dictaba y firmaba. Nadie lo sabía. Una muchacha no tenía sitio en la Casa de la Correspondencia; una muchacha extranjera, menos; y un escriba ciego tenía el mismo sitio que una vasija rota.
 
-—¿Y qué hace en un colado de la colonia Doctores?
+Sonaron los sistros. Por la puerta grande entró el rey.
 
-—Eso no lo sé.
+Venía a pie, cosa rara, con la reina a su lado y las hijas detrás, de mayor a menor, como una flauta. Naya bajó la vista a tiempo, igual que todos. Lo que alcanzó a ver fue lo de siempre: un hombre largo y blando, de caderas anchas, que caminaba con la cara levantada y los ojos entrecerrados de gusto, como quien sale del agua. Decían que podía mirar al sol de frente. Decían muchas cosas.
 
-También era verdad. Todavía, a esa hora, era verdad.
+El rey subió al altar. Levantó los brazos. Empezó a cantar.
 
-La acompañé a la puerta con el pretexto de abrirle y el motivo de cerrarla. Prometí buscarle bibliografía sobre sellos de constructores. Vi su coche perderse hacia avenida Cuauhtémoc y me quedé un rato en el umbral, oliendo la mañana. La ciudad olía a lo que huele siempre en febrero: a polvo esperando la lluvia como se espera un pago atrasado.
+Cantaba bien, eso no se lo podía quitar nadie. Tenía la voz delgada y afinada, y el himno era hermoso: hablaba de pollos que pían dentro del huevo, de peces que saltan en el río hacia la cara del dios, de barcos que suben y bajan. Naya se lo sabía entero. Todos en Ajetatón se lo sabían entero, porque no había otro.
 
-Después cerré el taller a media jornada por primera vez en once años, bajé la cortina, y fui al cuarto de atrás.
+Fue hacia la mitad, por la parte de los leones que salen de sus cuevas, cuando el asirio se dobló.
 
-—
+No cayó como caen los hombres en los cuentos, de espaldas y con ruido. Se sentó. Las rodillas se le fueron para adelante, se quedó un momento sentado sobre los talones con cara de sorpresa, y luego se venció de lado contra la mesa más cercana. La torre de panes se le vino encima. Una jarra rodó, reventó contra el suelo, y la cerveza corrió por la cal haciendo espuma.
 
-El cuarto de atrás tiene una mesa de trabajo para clientes que no existen y una caja fuerte que sí. La caja es alemana, de 1911, comprada nueva. La combinación no la he cambiado nunca porque los números no significan nada: la caja de verdad es la costumbre de no abrirla.
+El himno no se detuvo. Eso fue lo que a Naya se le quedó clavado después: que el rey siguió cantando.
 
-Ciento once años de costumbre. La rompí en cuarenta segundos.
+Los demás enviados se apartaron como se aparta la gente de un perro enfermo. Nadie se agachó. Los sacerdotes de las mesas se miraban entre sí, con las manos a medio alzar, sin saber si tocar a un extranjero durante la ofrenda era peor que dejarlo morirse encima de ella.
 
-Adentro no hay dinero ni escrituras. Hay un objeto envuelto en lino, del tamaño de un atril de coro, con peso de piedra y temperatura propia: tibio en invierno, fresco en el desierto, siempre a la temperatura exacta de una mano que se deja tomar.
+—Ve —dijo Kelia.
 
-Lo puse en la mesa. Desanudé el lino. No voy a fingir que las manos no me temblaban; llevo mucho tiempo sin fingir nada por escrito.
+—Padre, yo no puedo…
 
-El Registro parece un infolio. Es su disfraz de esta época, como antes fue rollo, y antes códice de tablas, y al principio arcilla —cestas y cestas de arcilla que viajaban conmigo en burros que morían de viejos sin que yo cambiara de cara—. La piel de la encuadernación no es de ningún animal que se pueda cazar. En la portada no dice nada. Nunca ha hecho falta.
+—Eres la única aquí que puede preguntarle dónde le duele. Ve.
 
-Adentro están todos.
+Fue. Se abrió paso entre las túnicas de lana de los babilonios, que olían a oveja mojada, y se arrodilló junto al asirio. Tenía los ojos abiertos y vueltos. La piel le quemaba. Le aflojó el cinturón, le levantó la cabeza, le habló en su lengua: que no se durmiera, que le dijera su nombre. El hombre movió la boca. Naya miró alrededor buscando agua, sombra, cualquier cosa, y lo único que había a mano era la mesa.
 
-Siete mil doscientos tres nombres, uno por página, en el orden en que juraron. Dioses de ciudad y dioses de casa, señores de tormenta y señoras de parto, el que inventó la cerveza y la que cobraba los juramentos, panteones enteros con sus jerarquías y sus vergüenzas. Cada página escrita con mi letra, que fue cambiando de alfabeto y no de pulso. La mayoría de las páginas están cerradas: cuando un dios muere, su hoja se vuelve opaca y suave, como piel de tambor destensada, y ya no se puede escribir en ella. Se puede acariciar. Lo digo por experiencia.
+Era una mesa de las del borde, cubierta con un lienzo que colgaba hasta el suelo para guardar la carne de las moscas. Naya tiró del lienzo con la idea de echárselo encima al enfermo.
 
-Hasta esa mañana, el Registro tenía siete páginas vivas, y una de las siete estaba en blanco.
+Debajo de la mesa había un hombre.
 
-No fui hoja por hoja. No me hizo falta. El libro sabe abrirse donde duele, como la gente.
+Estaba sentado con la espalda contra el ladrillo y las piernas estiradas, como un obrero que se hubiera metido ahí a dormir la siesta. Era joven. Tenía las manos blancas de polvo de piedra hasta las muñecas y callos de cantero en las dos. Le faltaba una sandalia. Las moscas, que habían encontrado antes que nadie lo que tapaba el lienzo, se le paseaban por los ojos y él no parpadeaba.
 
-Se abrió en la página once.
+Tenía la boca llena de barro.
 
-La página once era de Kulla, dios del ladrillo. El primero en jurar, después de los grandes, porque los grandes discutieron tres días el orden de precedencia y Kulla, que era pequeño y práctico, dijo que él firmaba donde fuera con tal de volver a su obra. Cuatro mil años sobreviviendo sin templo, sin sacerdotes, sin una sola oración dirigida: sostenido por el gesto anónimo de cada albañil que asienta un tabique, lo nivela, le da un golpecito con el mango de la cuchara y lo mira medio segundo con algo que no sabe que es fe. Kulla, que me enseñó que los dioses chicos duran más porque caben en las costumbres. Kulla, que olía a tierra mojada y cal, y que la última vez que lo vi —Guanajuato, 1907, una obra de cantera— me dijo riéndose que él le iba a poner el último ladrillo a mi tumba.
+No embarrada. Sellada. Alguien le había metido entre los labios una pella de arcilla fina, de la buena, de la que usaban en la Casa para las tablillas, y la había alisado con el pulgar hasta dejarla como el tapón de una jarra. Y en el barro, antes de que secara, había apretado un punzón.
 
-La página once no estaba opaca.
+Naya no gritó. Luego pensaría mucho en eso. Pensaría que una muchacha normal habría gritado, y que ella, en cambio, se inclinó para leer.
 
-La página once no estaba.
+Porque aquello era escritura. No de la de Egipto, con sus pájaros y sus hombrecitos; de la otra, la suya, la de su padre: cuñas. Dos signos, uno junto al otro. Los conocía. Cualquier aprendiz de primer año los conocía, eran de los primeros que se copiaban. Pero estaban hechos de un modo raro, con demasiadas cuñas, cuñas donde ya nadie las ponía, como una palabra dicha con todas sus sílabas por alguien muy viejo.
 
-Quedaba el talón, arrancado a tres milímetros del cosido, con la fibra reventada hacia afuera —hacia afuera: quien la arrancó tiró desde el lomo, con conocimiento— y una limpieza que me heló más que el cuerpo en el cemento. He restaurado libros mutilados toda mi vida civil. Sé lo que dice un desgarro. Este decía: *sin prisa, sin duda, sin la menor intención de esconderlo.*
+Y uno de los dos estaba mal.
 
-Me quedé mirando el hueco un tiempo que no medí, yo, que mido todo.
+Le faltaba un trazo. Era una cosa mínima, una cuña corta arriba a la izquierda que debía cerrar la figura y que no estaba, o que el pulgar había borrado al alisar. A Naya le molestó como molesta un grano de arena en el pan. Detrás de ella el asirio gemía, el rey cantaba a los peces del río, alguien por fin pedía a voces un médico, y ella tenía los ojos puestos en un hueco del tamaño de una uña.
 
-Y quiero dejar escrito lo primero que hice con ese tiempo, porque no me deja bien parada y por eso mismo debe constar: busqué la manera de que la culpa fuera mía. Repasé mi memoria —que no falla; es parte de la condena que no falle— buscando una noche olvidada, un descuido, un sonambulismo de vieja, cualquier versión de los hechos en la que yo misma hubiera arrancado esa página y no lo supiera. La deseé. Deseé estar loca, que es lo más barato que hay en el mercado de las explicaciones, porque una escribana loca era un problema mío, y lo otro —lo que el desgarro limpio estaba diciendo a gritos— era un problema del mundo.
+No lo decidió.
 
-La memoria no me concedió nada. Nunca me concede.
+Su mano derecha bajó sola al suelo, donde la cerveza derramada había hecho con el polvo de cal una pasta lisa. Con el dedo dibujó el signo. Entero. Rápido, sin dudar en ningún trazo, de arriba abajo y de izquierda a derecha, con la cuña que faltaba puesta en su sitio. Le quedó perfecto. Le quedó como no le había quedado nunca nada en la mesa de su padre.
 
-Nadie en el mundo sabía dónde dormía este libro. Nadie más que yo, y yo estaba en el taller cosiendo un misal mientras alguien, en algún momento de los últimos ciento once años, abría mi caja sin abrirla, tomaba el Registro sin llevárselo, y le arrancaba una sola página a un libro que no se puede destruir.
+Se quedó mirándolo.
 
-No se puede. Esa es la segunda ley. Yo no puedo destruirlo, y lo he intentado con fuego, con mar y con un martillo de fragua, la semana en que cerré el libro y quise cerrarlo todo.
+No sabía hacer eso. Sabía escribir ese signo como se escribía ahora, con cuatro golpes de caña, como lo escribían en Babilonia y en Mitanni y en la Casa de la Correspondencia. Aquella otra forma, la de las muchas cuñas, no se la había enseñado nadie. No la había visto jamás antes de esa mañana.
 
-Puse la palma sobre el talón de la página once. El libro estaba tibio, como siempre. Como una mano que se deja tomar. Como una mano que se dejó tomar por alguien más y no me lo dijo.
+Y sin embargo sabía, con la misma certeza con que sabía su nombre, que el que había sellado esa boca se había equivocado y ella no.
 
-—¿Quién? —pregunté en voz alta, en una lengua en la que ya no queda nadie a quien preguntarle nada.
+Una sombra le cayó sobre la mano.
 
-El Registro no contesta. Nunca ha contestado. Registra.
+Naya borró el signo de un manotazo, demasiado tarde y con demasiada prisa, y alzó la cara. Contra el sol solo vio una figura ancha, una peluca corta de soldado y un bastón con puño de bronce. Detrás de él venían corriendo otros cuatro con bastones iguales.
 
-Volví a envolverlo en su lino y no lo devolví a la caja. Lo dejé sobre la mesa, a la vista, porque el escondite acababa de perder su único mérito. Después subí por mi abrigo, apagué las luces del taller y me detuve un momento en la trastienda, entre el olor a cola de conejo y papel viejo, para decir la cosa en voz alta y que fuera irremediable:
+Los medyay. La policía de la ciudad.
 
-—Kulla está muerto.
+El hombre no miraba al asirio. Tampoco, todavía, al muerto de debajo de la mesa. Miraba el manchón de cal mojada donde un momento antes había un signo, y luego la miró a ella, despacio, de la mano a los ojos, como quien acaba de ver a un gato abrir una puerta.
 
-Nadie lo atestiguó más que yo. A eso me dedico.
-
-Salí a buscar un taxi que me llevara a ver el cuerpo de mi amigo, y el cielo sobre la Doctores estaba del color del papel que se moja: pardo, combado, a punto de ceder. En cualquier otra ciudad habría dicho que iba a llover. En esta, todavía no. Faltaba gente por rezar.
+—Tú —dijo Mahu, jefe de los medyay de Ajetatón—. No te muevas de ahí.

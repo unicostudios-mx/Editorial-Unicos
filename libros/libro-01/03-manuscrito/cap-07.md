@@ -1,59 +1,163 @@
-# 7. El gran Pan ha muerto
+# 7. La mano de Ur
 
-Del registro. Mar Jónico, hace mil novecientos años.
+Se estaba muriendo en una cama que no era la suya.
 
-La historia está en Plutarco y pueden ir a leerla; los libros de los hombres la han cargado hasta ustedes con una fidelidad que me conmueve. Un barco mercante iba de Grecia a Italia. Al pasar cerca de la isla de Paxos, con la tarde quieta y el pasaje despierto, una voz enorme llamó desde tierra al piloto, un egipcio llamado Thamus, tres veces por su nombre, y le encargó: "Cuando llegues a la altura de Palodes, anuncia que el gran Pan ha muerto." Y Thamus, con el mar en calma frente a Palodes, gritó las palabras hacia la costa, y de la costa respondió un lamento vasto, de muchas voces que no se veían, como de una multitud asombrada. El asunto llegó a oídos del emperador Tiberio, que convocó al piloto, lo interrogó y le creyó.
+Era una cama baja, de cañas atadas, y el cuarto olía a dátiles pasados y a lodo de río; de otro río, más lento. En el techo había nueve vigas. Las había contado tantas veces que ya no tenía que mirarlas. Alguien le lavaba los pies con un trapo tibio y ella quería decirle que no hacía falta, que ya no los sentía, pero la lengua le pesaba como una losa. Tenía las manos encima de la manta. Eran unas manos viejas, manchadas, con los nudillos torcidos, y la derecha se abría y se cerraba sola buscando una caña que nadie le daba.
 
-Eso dice el texto. Todo eso es verdad. Yo iba en ese barco.
+Una voz de mujer joven preguntó a quién le iban a dejar las tablillas.
 
-Lo que el texto no dice es por qué iba, y para contarlo tengo que retroceder a la primavera de aquel año, cuando el dios más viejo de Grecia me mandó llamar para encargarme su muerte.
+Ella quiso contestar. Tomó aire, y el aire no entró. No dolió. Fue como cuando se acaba un renglón al borde del barro: no había más sitio. Se quedó mirando la quinta viga, y siguió mirándola, y entendió que ya no estaba respirando y que seguía ahí.
 
-—
+Naya despertó sentada, con las dos manos en la garganta.
 
-Pan no era de los grandes. Era de los *anteriores*, que es otra categoría: los dioses que ya estaban cuando llegaron los del Olimpo, como está el monte cuando llega el templo. No tenía clero que valiera el nombre, ni más templos que grutas. Su alimento nunca fueron los himnos: era ese escalofrío sin motivo que agarra al caminante en el mediodía de los montes, cuando el sol está alto, las chicharras se callan de golpe y el silencio se vuelve una presencia con opinión. Ustedes todavía usan la palabra: pánico. Sepan que están citando a un muerto.
+Estaba en la azotea. Había estrellas. Respiraba a tirones, con un ruido de fuelle roto, y durante un rato largo no supo de quién eran las rodillas que tenía delante, lisas, jóvenes, sin una mancha.
 
-Por eso el hambre le llegó antes que a nadie, y por un camino que nadie había previsto: los caminos. Roma no mató a Pan con edictos. Lo mató con ingeniería. Cada calzada que cruzaba un monte, cada puente, cada posta con su guarnición, era un pedazo de mediodía que dejaba de dar miedo. El imperio hizo del mundo un lugar transitable, y Pan vivía exactamente de lo intransitable. Fue el primer dios al que vi morir no de olvido, sino de *seguridad*.
+—¿Hija?
 
-Me mandó llamar con un pastor —sus mensajeros fueron siempre pastores, hasta el final— y subí a buscarlo a la Arcadia, que aún guardaba rincones sin calzada. Lo encontré en una gruta con olor a cabra y a tomillo, ya pequeño, ya lento, con las pezuñas gastadas como zapatos de pobre.
+La voz venía de abajo. Luego oyó la escalera: una mano que buscaba el travesaño, un pie, otro pie, una pausa. Su padre subía a ciegas una escalera de palo en plena noche. Subía despacio, agarrado, y a medio camino se detuvo a tomar aliento con la cara vuelta hacia arriba.
 
-—Escribana —me dijo—. Te he visto pasar novecientos años por mis montes y nunca te di el susto. Profesional con profesional, esas cosas se respetan.
+A Naya le dio en el pecho la misma ternura que en la Casa, ante la línea que no estaba en el modelo. No supo por cuál de los dos hombres.
 
-—Me lo diste dos veces —dije—. Cerca de Tegea, y en Tesalia.
+—No subas, padre. Ya pasó.
 
-—Tres —dijo, con un resto de orgullo—. En Tesalia fueron dos, pero la segunda la achacaste al vino.
+—Ya subí. —Kelia asomó la cabeza, tanteó el borde y se sentó en la estera con un quejido—. Gritaste en una lengua que no te he enseñado. Tu madre hacía lo mismo, pero ella al menos insultaba en la nuestra.
 
-Después se quedó callado un rato largo, escuchando su monte, y yo esperé, porque a los moribundos y a los dioses se les espera, y él era ambas cosas.
+Era un chiste. Naya quiso reírse y le salió otra cosa.
 
-—Me estoy acabando —dijo al fin, sin drama, como quien reporta el nivel de un pozo—. No me quejo del cómo. Me tocó el mundo ancho y me lo caminé entero. Pero he visto morir a los míos, a los anteriores, uno por uno, y todos se fueron igual: solos, en silencio, sin que nadie de afuera se enterara. La ninfa de un arroyo se seca y ni el arroyo lo nota. —Levantó la cabeza y me miró con esos ojos rectangulares de cabra que nunca aprendí a leer del todo—. Yo no quiero eso, escribana. Yo fui el miedo del mediodía. Que mi muerte se anuncie a gritos, sobre el agua, en la voz de un mortal cualquiera. Que la escuchen los que no creen. Que por una vez el escalofrío les llegue por la noticia y no por mí.
+Le contó lo de Hori. Eso sí podía contarlo: la fila de catorce, el puño levantado, la puerta. Lo demás no. No le había dicho nada de las mesas, ni de la cocina de Ipu, ni de su propia mano. Su padre la escuchó con la cabeza gacha y cuando ella acabó se quedó callado, porque no era hombre de decir que todo iba a arreglarse.
 
-—¿Por qué un mortal cualquiera?
+—Cuando eras chica y no dormías —dijo al fin—, yo te recitaba. ¿Te acuerdas?
 
-—Porque si lo grita un dios, es teología. Si lo grita un piloto de barco, es *noticia*. Las noticias, Enheduanna, son el único género que los hombres nunca dejan de creer un poquito.
+—Listas de ciudades.
 
-Discutimos los detalles como se discute un testamento, porque eso era. Él eligió el estrecho de Paxos, aguas de su tierra, con eco bueno. Yo pregunté quién daría la voz desde la costa, quién haría el encargo al piloto. Y aquí este libro me obliga a la exactitud: no lo sé. Pan sonrió con sus dientes de viejo y dijo "de eso me encargo yo, o se encarga quien se encarga", y no quiso decir más, y a los moribundos no se les insiste. He pensado en esa voz mil novecientos años. Era enorme y no era la suya. Dejo el hueco donde está. Ya dije que ese es mi oficio.
+—Listas de ciudades. Te dormías en la tercera. —Se frotó los ojos con los nudillos, por costumbre—. Sé una cosa mejor. Me la hizo aprender mi maestro, el babilonio, a varazos. Es vieja. Es de antes de los abuelos de cualquier rey que tú hayas saludado en una carta, y está en la lengua de los maestros de los maestros, la que ya solo sirve para rezar y para presumir. Yo nunca la entendí entera. La sé como se sabe una canción ajena.
 
-Murió a comienzos del verano, en su gruta, conmigo delante. Fue la primera muerte divina que atestigüé *en persona*, de principio a fin, en dos mil trescientos años de llevar el libro —hasta entonces siempre llegué después, a cerrar páginas ya frías—. Fue así: el olor a tomillo se hizo más fuerte, luego más simple, hasta ser solo el olor de una planta; el silencio de la gruta perdió su opinión y se volvió falta de ruido; y el cuerpo quedó, pequeño, antiguo, con la cara en una paz que se parecía tanto al cansancio que ya no he podido distinguirlas nunca. Su página se cerró sola bajo mi mano, opaca y suave.
+—¿De qué habla?
 
-Y anoté algo esa tarde que iba a tardar dos mil años en volvérseme urgente. Lo copio: *Murió mejor que todos los anteriores. La diferencia no fue el dolor ni el tiempo. La diferencia fue que alguien lo estaba viendo.*
+—De una Señora. La compuso una sacerdotisa de una ciudad del sur, hija de un rey, decía mi maestro. Todos eran hijos de un rey, según mi maestro.
 
-—
+Y empezó.
 
-Lo del barco lo preparé yo, a la manera lenta de entonces: averigüé qué nave haría la ruta con buen pasaje —testigos: se necesitaban testigos con lenguas vivas— y compré mi lugar como viuda que volvía a Italia. El piloto era Thamus, egipcio, hombre serio, de los que revisan dos veces cada nudo. No le dije una palabra. Ese era el trato: la noticia tenía que agarrarlo limpio, sin aviso, para que su miedo fuera verdadero. La fe de los hombres huele la escenografía; el miedo genuino, en cambio, es contagioso hasta la médula.
+No era la lengua de las cuñas. Tenía otra música: palabras cortas, apretadas, que se pegaban unas a otras como cuentas en un hilo. Su padre las decía con la voz que usaba para los saludos de las cartas, un poco cantada. Naya cerró los ojos. No entendía, y sin embargo las palabras le caían encima una por una en un orden que ella esperaba. La Señora tenía en la mano todos los poderes. La Señora era luz que sale. Cuando gritaba, las montañas agachaban la cabeza, y montaba sobre una fiera, y nadie le sostenía la mirada.
 
-Cuando la voz llamó desde Paxos —tres veces, *Thamus, Thamus, Thamus*, y el mar quieto como una mesa—, yo estaba en la borda con el resto del pasaje, y aunque sabía lo que venía, el vello de los brazos se me levantó igual, porque la voz era del tamaño de una costa y estaba haciendo un encargo con la sencillez con que se encarga pan. Vi a Thamus dudar frente a Palodes; el texto de ustedes también lo dice y es verdad: decidió que solo gritaría si había calma, y hubo una calma como pocas he visto, el mar conteniendo la respiración. Gritó. Tenía buena voz de trabajo, hecha a mandar sobre el viento.
+La respiración se le fue acomodando.
 
-"El gran Pan ha muerto."
+Kelia se detuvo.
 
-Y la costa respondió.
+—Aquí me pierdo —dijo—. Siempre me perdí aquí. Hay una parte en que ella deja de hablar de la Señora y habla de sí misma, y a mi maestro se le acababa la paciencia antes que a mí la vara.
 
-He oído lamentos multitudinarios en cuatro milenios: ciudades cayendo, pestes, estadios. Ninguno como ese. Venía de todas partes y de ninguna, de las peñas y de los pinos y del agua misma, muchas voces que no eran voces llorando con asombro, como si la propia tierra acabara de enterarse. Los del pasaje lloraban sin saber por qué, agarrados a la borda. El que iba a mi lado, un comerciante de aceite que roncaba desde Corfú, me apretó el brazo y me preguntó: "¿Quién es Pan?" Así, en ese orden: primero el llanto, después la pregunta. Nunca me ha vuelto a parecer tan exacto el orden de las cosas humanas.
+Naya no abrió los ojos. La boca se le movió sola, igual que la mano en la azotea dos noches atrás.
 
-¿Quiénes lloraban en la costa? Anoto las hipótesis en orden de probabilidad, como me enseñaron mis años de archivo: los anteriores que quedaban, despidiendo al mayor de los suyos. O las criaturas menudas de Pan, sus ninfas y sus ecos, quedándose huérfanas en voz alta. O algo más simple y más grande que no sé nombrar. El hueco queda donde está.
+Dijo cuatro versos. Luego dos más.
 
-Lo que sí sé es lo que sintió mi libro. Lo llevaba contra el pecho, envuelto, y en el momento del lamento se puso tibio como una mano, más tibio que nunca antes, y entendí una ley que no estaba en mis tres leyes y que ningún dios me había enseñado, quizá porque ninguno la sabía: *el duelo también alimenta.* Llega tarde, no salva a nadie, pero alimenta algo. Aquella multitud invisible le estaba dando a Pan el último banquete de su historia, servido después de la muerte, y en alguna despensa del mundo esa comida se guardó.
+Los dijo en aquella lengua, sin tropezar, y mientras los decía supo qué decían, como se sabe en los sueños: que a ella la habían sacado de su casa. Que la habían hecho andar entre espinos. Que le habían quitado de la cabeza lo que era suyo y le habían puesto un cuchillo en la mano, diciéndole que eso era lo que le quedaba bien.
 
-Cuando el asunto llegó a Roma y Tiberio convocó a Thamus, me las arreglé para estar cerca —los palacios siempre necesitan quien restaure documentos; algunas cosas no cambian en veinte siglos—. El emperador, dice Plutarco, interrogó al piloto y le creyó. Es verdad, y añado el detalle que el texto no trae: Tiberio, el hombre más poderoso del mundo, viejo y sombrío y enfermo de desconfianza, escuchó el relato completo sin interrumpir, y al final no preguntó "¿es cierto?". Preguntó, a sus sabios: "¿De qué murió?"
+Se calló. Tenía la cara mojada.
 
-Nadie supo contestarle.
+Su padre no se movía. Con las estrellas detrás, Naya solo le veía el bulto de los hombros.
 
-Yo sí sabía, y me callé, y bajé la vista, porque el único hombre en la sala que había hecho la pregunta correcta era el que administraba las calzadas.
+—Eso no te lo enseñé yo —dijo él, muy despacio.
+
+—Lo habré oído. Lo dirías dormido.
+
+—Yo nunca me supe esa parte, hija. Ni dormido ni despierto.
+
+Abajo, en la calle, ladró un perro y otro le contestó. Kelia buscó su mano sobre la estera y se la agarró. Tenía los dedos fríos. No preguntó nada más, y ella entendió que le daba miedo la respuesta, lo mismo que a ella.
+
+El criado llegó con el sol alto, cuando ya iban de salida hacia la Casa. Traía un collar de cuentas azules y la cortesía de las casas muy grandes. El Padre del Dios, Ay, saludaba al intérprete Kelia, hijo de Akiya, y le rogaba que lo visitara esa misma mañana. A él y a la muchacha que le amasaba el barro.
+
+—A los dos —repitió Kelia cuando el criado se apartó—. Sabe.
+
+—No puede saber.
+
+—Hija, cuando un hombre así manda decir «te ruego», uno ya está en el carro.
+
+Había un carro, en efecto, esperando en la esquina.
+
+La casa de Ay estaba al sur, entre las de los grandes, detrás de un muro blanco y de una hilera de sicomoros. Tenía más establos que cuartos. Los cruzaron por un patio donde unos mozos cepillaban caballos castaños, y Naya, que llevaba tres días mirando al suelo, se atrevió a mirar de lado, como le había enseñado la partera. No había nadie flaco subido a ningún muro. No había nada encima de nada. Era la primera casa de la ciudad donde podía levantar los ojos.
+
+Los recibió en una sala fresca que daba a un jardín. Olía a madera de cofre. Él mismo se levantó de su silla, cosa que los grandes no hacían, y tomó a Kelia del brazo para guiarlo hasta un banco con cojines.
+
+—Kelia. Hace doce años que leo tus cartas y no te había dado una silla. Perdóname. —Se volvió hacia ella—. Y tú eres Tulpunnaya. ¿Lo digo bien? Me lo hice repetir tres veces.
+
+Nadie en Egipto la llamaba así. Nadie se había tomado el trabajo.
+
+—Lo dice bien, señor.
+
+—Naya, entonces, que es como te dicen. Siéntate. No, no en el suelo. Ahí.
+
+Mandó traer cerveza y pan con miel. Esperó a que su padre tuviera el cuenco bien agarrado antes de soltárselo. Luego se sentó frente a ellos, con las manos manchadas de tinta sobre las rodillas, y dijo lo que tenía que decir sin dar un solo rodeo.
+
+—Voy a quitarles un peso y luego les pido un favor. El peso primero. Sé quién escribe tus tablillas, Kelia. No, no te levantes. Lo sé desde hace dos años. Yo también soy escriba: de un día para otro tu letra dejó de torcerse hacia abajo y se puso derecha, y ningún hombre mejora la letra a los cincuenta. Pregunté quién te cargaba el estuche. —Sonrió—. No se lo dije a nadie. Las cartas salían mejores. Me pareció un arreglo excelente.
+
+Kelia tenía el cuenco a medio camino de la boca.
+
+—Y el jefe de los medyay —siguió Ay— me confirmó ayer lo que yo ya suponía. No se enojen con él: es un hombre honrado y yo pregunto con maña. De aquí no sale. Tutu no va a saberlo por mí, y si un día lo sabe por otro, tendrá que venir a discutirlo conmigo. ¿Está bien así?
+
+—Señor —dijo su padre, y no pudo seguir.
+
+Naya miraba a aquel hombre y sentía que se le deshacía un nudo que llevaba dos años apretado debajo de las costillas. Era el miedo de cada mañana: el de entrar a la Casa contando los pasos. Alguien grande lo había sabido todo ese tiempo y no había pasado nada.
+
+—Ahora el favor.
+
+Dio una palmada. Por la puerta del jardín entró una mujer mayor, de cara ancha y buena, con un niño de la mano. El niño tendría cinco años. Llevaba la trenza de lado de los hijos de palacio, un collar demasiado pesado para su cuello y las rodillas sucias. Cojeaba un poco de un pie. Se soltó de la mujer, cruzó la sala y se le subió a Ay a las piernas sin pedir permiso.
+
+—Mi mujer, Tey. Y este es el príncipe Tutankatón, que pasa conmigo más tardes de las que debería porque aquí hay caballos. —Le quitó al niño el collar de un lado para que no lo ahorcara—. Algún día a este señor le van a leer cartas de reyes. Yo quiero que cuando se las lean sepa si el que lee le está mintiendo. No un escriba; me basta con que no le tenga miedo al barro. Un maestro lo aburriría. Una muchacha que hace chistes, quizá no.
+
+—Yo no hago chistes, señor.
+
+—Tu padre sí. Algo se pega.
+
+Trajeron arcilla. Era buena, aunque no tan fina como la de la Casa. Naya se sentó en la estera con el niño, le aplastó una pella y le puso la caña en el puño.
+
+—¿Qué quieres escribir?
+
+—Caballo.
+
+—Eso es difícil. Primero uno fácil. —Lo pensó—. Este es «rey».
+
+Lo hizo ella. Cuatro golpes: uno largo, tres cortos. Lo hizo despacio, vigilándose la mano como se vigila a un perro que ya mordió una vez. La mano obedeció. El niño hundió la caña al lado con toda su fuerza y sacó un hoyo.
+
+—Te quedó chueco —dijo Naya, y le acomodó los dedos.
+
+Ay los miraba desde su silla. Tenía la cara de un abuelo.
+
+—Mahu dice que los signos de sus muertos están hechos a la antigua —comentó, como quien habla del tiempo—. ¿Qué tan antigua?
+
+—No sé, señor. Mucho. Con cuñas que ya no se ponen.
+
+—Y dice que les encontraste una falta.
+
+—A uno. Le falta una cuña corta. Arriba, a la izquierda.
+
+—¿De veras? —Ay se echó a reír, bajito, con verdadero gusto—. Pobre hombre. Se toma todo ese trabajo y viene una muchacha de dieciocho años y le corrige la letra. —Movió la cabeza—. ¿Arriba a la izquierda?
+
+—Sí, señor.
+
+—Mira nada más.
+
+El niño quiso otro signo y luego otro. Cuando se cansó, Tey se lo llevó a ver a los potros. Ay acordó con Kelia, como si tratara con un igual, que Naya vendría cada tres días, por la tarde, y que la casa pagaría en grano y en lino. Después dijo lo otro, casi de pasada: que el médico del rey, Pentu, le debía un favor de hacía diez años y que iba a cobrárselo. Pentu pasaría por la calle de los extranjeros al día siguiente.
+
+—No te prometo ojos nuevos, Kelia. Te prometo que te los vea el mejor.
+
+Su padre lloró. Naya no lo había visto llorar desde el camino de Mitanni. Lloraba sin ruido, con la cara levantada, y Ay tuvo la delicadeza de ponerse a buscar algo en un cofre hasta que terminó.
+
+Los acompañó él mismo a la salida. No por donde habían entrado: por un corredor que llevaba al patio de los carros, más corto, y oscuro después de tanta luz. Naya llevaba a su padre del codo. Iba pensando en Hori, en si un hombre así podría sacar a un niño de una lista, y en cómo se le pedía una cosa a alguien que ya había dado dos.
+
+Detrás de ellos, Ay dijo algo.
+
+Fueron cuatro o cinco palabras, dichas sin fuerza, al paso. Tenían la música de lo que su padre había recitado en la azotea.
+
+Naya frenó a su padre con la mano. Adelantó el pie, tanteó en la sombra y encontró el borde: un escalón hondo, de piedra, que no se veía.
+
+—Un escalón, padre. Baja conmigo.
+
+Bajaron.
+
+—¿Qué dijo, señor? —preguntó Kelia, volviendo la cabeza—. No alcancé a oír.
+
+—Nada. Una cosa de mi nodriza. —La voz de Ay era la misma de toda la mañana—. Era del este, nunca supe de dónde; me lo gritaba cada vez que yo salía corriendo por una puerta. Quiere decir «cuidado con el escalón». Es lo único que me quedó de ella.
+
+Naya ya tenía los dos pies abajo.
+
+Se volvió. Ay no miraba el escalón, ni a su padre. La miraba a ella, a la cara, con la sonrisa de antes, y esperaba.

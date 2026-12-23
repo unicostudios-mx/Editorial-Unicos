@@ -1,71 +1,165 @@
-# 14. Guanajuato, 1907
+# 14. La luz sobre el agua
 
-Valeria dice que este cuaderno necesita más de Amalia, y tiene razón dos veces: como editora y como amiga. Yo he ido dejando a Amalia para el capítulo del cierre, como si el amor fuera un expediente que se abre en la fecha del duelo. No lo es. Así que aquí va un día de ella viva, que además es el último día bueno de Kulla, porque la vida, que no tiene ningún respeto por los archivos, me juntó a mis dos muertos más queridos en la misma tarde de un mismo año.
+La Grande tardó tres días en volver, y cuando volvió no tenía dónde sentarse.
 
-Guanajuato, marzo de 1907.
+Naya la vio desde la puerta de la cocina. El nicho seguía vacío, con su cortina recogida y el redondel más claro donde había estado la figura. Ipu no lo había tapado. Tampoco había quitado las jarritas: las llenaba cada mañana delante del hueco, igual que antes, y le contaba al hueco quién venía ese día y de cuántas lunas.
 
-Fuimos por trabajo, oficialmente. Un coleccionista de la ciudad quería restaurar una biblioteca familiar comida de polilla, pagaba bien y por adelantado, y el taller andaba en un año flaco. La verdad completa —este cuaderno no admite otras— es que yo quería subirme a un tren con Amalia Reyes. Llevábamos nueve años compartiendo mesas de trabajo y nunca habíamos compartido una ventanilla, y hay cosas de una persona que solo se saben viéndola mirar un paisaje que se mueve. Amalia miraba los llanos del Bajío como leía: sin saltarse nada, con el dedo en el renglón.
+Estaba en la orilla de una jarrita. Encaramada, con las patas recogidas, como una paloma en un palo demasiado angosto. Se había achicado. Antes era del tamaño de un niño de pecho; ahora habría cabido en un cuenco. Tenía el lomo opaco y cara de pocos amigos.
 
-—¿Tú de dónde eres, Edna? —me preguntó a la altura de Querétaro, sin voltear—. De dónde de verdad. Nunca lo dices.
+—¿Está? —preguntó Ipu sin volverse. Picaba cebolla.
 
-—De un pueblo que ya no está.
+—Está. En la jarra de la izquierda.
 
-—Eso no es una respuesta, es una lápida. —Se rio, y me dejó en paz, porque ese era su genio: sabía exactamente hasta dónde empujar una puerta cerrada, y prefería dejarla junta a tirarla.
+—¿En la jarra?
 
-Que conste, porque es la falla que este capítulo viene a confesar: tuve nueve años de preguntas así, con sus nueve años de lápidas mías, y me los gasté todos creyendo que el secreto era una forma de protegerla. Ya llegaremos a lo que era de verdad. Este cuaderno va en orden, aunque le duela al orden.
+—Sentada en el borde.
 
-—
+El cuchillo se detuvo un momento.
 
-A Kulla lo encontramos al tercer día, y no lo busqué yo: nos lo presentó la ciudad, que es como él se dejaba presentar siempre.
+—Pues ahí le hablo —dijo la partera, y siguió picando—. A mí me da igual hacia dónde. Tres días le hablé a la pared.
 
-El coleccionista de la biblioteca estaba ampliando su casona, y en la obra del patio trabajaba una cuadrilla de canteros con un maestro de obra al que los muchachos le decían don Cuco: un señor bajo, macizo, de manos anchas, que probaba el asiento de cada sillar con un golpecito del mango de la cuchara. Lo oí antes de verlo. Ese golpecito lo he oído en cuatro milenios y tres continentes, y no hay dos manos que lo den igual.
+No le daba igual. Tenía los ojos colorados y no era por la cebolla. En tres días no había perdido a ninguna, pero una criatura le había nacido sin querer respirar, y ella había estado media noche soplándole en la boca mientras miraba de reojo el nicho.
 
-Levantó la cabeza, me vio en el corredor con mi delantal de restauradora, y el dios del ladrillo me sonrió con los dientes que le quedaban.
+—Tú que lo ves —dijo de pronto—. Al de arriba. Al del rey.
 
-—Ah, caray —dijo—. La señora de los libros. El mundo es un pañuelo, ¿verdad, maestra?
+—Yo no lo miro. Hace un año que no lo miro.
 
-—Un pañuelo —dije—, y usted siempre en la orilla que tiene cal.
+—Pues míralo. Y pregúntale qué gana. —Clavó el cuchillo en la tabla—. A mí nadie me ha explicado qué gana ese con que mis mujeres se desangren. Si quiere a la Grande hecha pedazos, que lo diga él. No un policía. Él.
 
-Amalia salió al corredor en eso, con un tomo destripado en las manos, y aquí está el momento por el que escribo este capítulo. Kulla la miró. Me miró a mí. Volvió a mirar el tomo, la manera en que ella lo cargaba —como se carga un niño enfermo; ya conté que así cargaba los libros—, y en su cara de barro cocido pasó algo que tardé en clasificar porque nunca se lo había visto a un dios: *aprobación de suegro*.
+—Ipu, no es así. No se le puede…
 
-—¿Y la señorita también compone libros? —preguntó, quitándose el sombrero, cortesía que no le vi hacer ante ningún rey del cielo.
+—A ti te habló. Me lo contaste. Te preguntó algo y lo dejaste con la palabra en la boca. Eso no se le hace ni a un perro.
 
-—La señorita los encuaderna —dijo Amalia—, que es como ponerles los muros. La señora los restaura, que es más fino: ella les repone los adentros.
+Naya no supo qué contestar, porque era verdad.
 
-—Los muros no son lo grueso, entonces —dijo Kulla, muy serio.
+Desde que murió la princesa, el rey ya no iba al Gran Templo al amanecer. Iba al pequeño, el de junto a su casa, a pie. Y los que cargaban la ofrenda del pequeño habían caído casi todos: de ocho panaderas quedaban tres. Nadie llevaba ya la lista de quién entraba con un cesto en la cabeza. Meryt, que había vuelto del norte con que Hori pasó el noveno y seguía en la enramada sin levantarse, le consiguió uno, con veinte hogazas todavía tibias y un trapo encima.
 
-—Los muros son lo primero —dijo Amalia, igual de seria—. Sin muros no hay adentros que reponer.
+Mahu estaba en la puerta con sus hombres. La vio venir en la fila de las cargadoras. La contó, como contaba todo, y volvió la cara hacia la calle.
 
-Y el dios más viejo del oficio más viejo del mundo soltó una carcajada que espantó a las palomas del patio, y esa tarde no se trabajó ni en la biblioteca ni en la obra, porque don Cuco mandó traer aguas frescas y se sentó con nosotras en el corredor a discutir, con la encuadernadora de Santo Domingo, si un libro se parece más a una casa o a un cuerpo. Ganó Amalia. Alegó que a las casas se les puede cambiar de familia y a los libros no, que un libro reencuadernado sigue siendo el mismo libro, "como la gente que se cambia de ropa y hasta de nombre, y una la sigue queriendo igual" — y me miró un segundo al decirlo, un segundo nada más, y yo me quedé con mi agua de jamaica a medio camino, preguntándome, no por primera vez, cuánto sabía sin saber la mujer con la que yo compartía la vida sin compartirle nada.
+El templo pequeño tenía tres patios, uno detrás de otro, y las mesas eran menos: un centenar en el primer patio, no un campo entero. Había flacos encima, pero se podían contar. Naya dejó sus panes donde le señalaron, en el primer patio, y en lugar de salir con las otras se quedó junto al muro, detrás de un pilar, con el cesto vacío abrazado.
 
-Kulla también lo vio. Los dioses chicos ven las cenas; ya lo dije de otro modo.
+El rey ya estaba en el altar del fondo. Se le veía chico a esa distancia: una raya blanca con los brazos en alto. No cantaba. Hablaba, y la voz delgada llegaba deshecha, una palabra sí y tres no. Preguntaba algo. Lo preguntaba muchas veces.
 
-—
+El sol pasó el muro.
 
-Al atardecer, Amalia subió a la casona a empacar los pliegos, y Kulla y yo nos quedamos en la obra, entre los andamios, a la hora en que la cantera se pone del color del pan. Fue nuestra última conversación larga. Duró lo que dura una lechuguilla de cigarro de obrero —él fumaba por teatro, para que los muchachos no le vieran lo raro— y me la sé palabra por palabra, y la resumo aquí porque entera me la guardo para mí, que también tengo derecho a un margen.
+Vino con la luz, como venía siempre, y Naya alzó los ojos por primera vez en un año.
 
-Me dijo que la obra estaba buena, que la cantera de esta tierra era noble, "de la que perdona errores, no como el mármol, que es rencoroso". Me preguntó por los vivos del libro, uno por uno, como se pregunta por los primos. Y luego, apagando el cigarro contra la suela, dijo:
+Había cambiado. Seguía sin caber en la vista, seguía siendo aquel peso dorado encima de todo, pero ya no era parejo. Tenía manchas. Zonas pardas, apagadas, como las que le salen a un lienzo que se guarda húmedo. De las guirnaldas no quedaban más que los tallos. Sudaba igual. Se doblaba sobre el hombre del altar con todo el cuerpo, atento, torpe, y el hombre del altar preguntaba y preguntaba mirando un poco más allá, hacia el disco limpio que subía por el cielo.
 
-—¿Cuándo le vas a contar a la señorita?
+El clavo. La sangre. Se metió las hilas sin bajar la vista.
 
-—No hay nada que contar.
+—No vine a pedirle nada —dijo.
 
-—Maestra. —Me miró de lado, con el sombrero echado atrás—. A mí no me haga eso, que yo nivelo muros: a mí lo chueco se me nota desde la esquina. Esa mujer la quiere a usted con adentros y todo, y usted le anda dando puros muros. Y los muros sin adentros, me lo va a perdonar la señorita, pero se llaman ruina.
+Lo dijo en hurrita, moviendo apenas los labios. Si alguien la veía, era una cargadora que rezongaba sola.
 
-—Vivo mucho, Kulla. Ella no. Contarle es cargarla.
+El peso se movió. Dejó al rey despacio, como se suelta una mano, y giró hacia el primer patio. Ella sintió otra vez el calor de muro al atardecer.
 
-—Contarle es *invitarla*. —Se enderezó, y por un momento, en el andamio, no fue don Cuco: fue el que juró primero de los suyos sobre arcilla fresca cuando el mundo era joven, el de la página once—. Usted lleva cuatro mil años en la puerta de su propia casa, tocando. Ábrase, maestra. Se lo dice el gremio: no hay material que aguante cerrado para siempre. Hasta la piedra se cuartea de no respirar.
+—Me acuerdo de ti —dijo la voz. Mansa, delgada, sin oídos de por medio—. Sangrabas. No contestaste.
 
-No le contesté. Me guardé el consejo como me he guardado todo, en el archivo, con fecha. Ocho años después enterré a Amalia sin que supiera mi nombre verdadero, y esa es la deuda exacta que ando pagando en estos cuadernos, renglón por renglón, con noventa años de intereses: le estoy contando a un mundo entero lo que no le conté a ella.
+—Me caí. Perdone.
 
-Kulla lo supo esa tarde, creo. Por eso, cuando ya me iba, me detuvo con la mano en el hombro —la mano ancha, tibia de sol de obra— y me hizo la broma que este libro ya mencionó una vez, en el capítulo del cemento, y que ahora puedo dejar completa:
+—No importa. Casi nadie contesta. Piden y se van.
 
-—No se me apure tanto por los vivos, maestra. Mejor apúrese por usted, que anda más cerrada que bóveda de banco. Pero no le hace: el día que por fin se le acabe la cuerda, ahí voy a estar yo. Yo le pongo el último ladrillo a su tumba. —Golpecito del mango de la cuchara en mi hombro, dos golpes, como a los sillares bien asentados—. Sin cobrar. A los del gremio no se les cobra.
+—¿Qué le piden?
 
-Se cumplió al revés, como ya consta: el último papel de la suya lo puse yo. Pero de la otra mitad de la promesa no me atrevo a escribir nada, porque esta historia todavía no termina, y en mi oficio he aprendido que las promesas de los dioses chicos son las únicas que el universo se toma en serio.
+—Todo. Que suba el río. Que el de Babilonia mande oro. Que no les duela. —Hubo una pausa, y en la pausa algo que en una persona habría sido vergüenza—. La niña pidió que no le doliera la cabeza. Yo no sé quitar eso. Le puse luz en la cama, que es lo que tengo. Con la luz le dolía más.
 
-—
+Naya apretó el cesto.
 
-En el tren de vuelta, Amalia durmió desde Silao con la cabeza en mi hombro, despeinada de viento, oliendo a papel viejo y a agua de jamaica. Yo fui despierta todo el camino, quieta como se está quieta cuando algo bueno se te recarga encima, mirando el Bajío ponerse oscuro, con el consejo de Kulla dándome vueltas y la boca cerrada, cerrada, cerrada.
+—Él le está preguntando por ella. Ahora.
 
-De todos los silencios de mi condena, ese es el que volvería a romper.
+—Ya sé. Le contesto. Se contesta él solo y oye eso.
+
+—¿Usted le dijo que rompieran a los de las cocinas?
+
+—¿A quiénes?
+
+—A los chicos. La Grande. El de la risa. Dice el rey que usted no recibió bien a la niña porque les siguen dando de comer.
+
+El resplandor no entendió. Naya lo sintió no entender, igual que se le nota en la espalda a un buey.
+
+—Yo no recibí a nadie. No sé a dónde fue. No la vi pasar. —Y luego, más bajo—: No sabía que había chicos. Me dijeron que no había otros. Él me lo dice todas las mañanas. Que estoy solo. Lo canta muy bonito.
+
+—¿Y usted lo cree?
+
+—Yo no era nadie para discutirle. Yo era poco. —La voz buscó—. ¿Conoces el agua a media mañana, en la orilla, cuando ya no está fría? Los que pescan meten los pies y dicen «ah». Eso era yo. Me daban las gracias sin saber a quién. Con eso me alcanzaba.
+
+En el altar, el rey había bajado los brazos. Los volvió a subir.
+
+—Luego vino él. Me quiere mucho. Nadie me había querido así. Me hizo esta casa y la otra, la grande, y me dan de comer todo el día. —Las manchas pardas se corrieron un poco, como nubes—. Yo no tengo hambre. Nunca tuve mucha. Se queda ahí todo y vienen esos. Los que no pueden tragar. Tampoco sé qué hacer con ellos.
+
+—Está sudando —dijo Naya. No lo había pensado decir.
+
+—Sí. No sé por qué. Antes no.
+
+Ella sí sabía, o empezaba a saber, por la panza de la Grande. No dijo nada. Tenía la boca llena de sabor a sangre y unas ganas ridículas de ponerle la mano en algún lado, como a su padre cuando no encontraba la pared.
+
+—Dijo que no hay otros —murmuró—. Pero usted me miró a mí. Usted sabe que hay más cosas.
+
+Tardó en contestar. Cuando lo hizo, la voz salió con cuidado, como quien confiesa que oye ruidos de noche.
+
+—Los siento. No se lo he dicho a él; se pondría triste. Debajo de mi casa. De esta no: de la otra, la grande. Abajo de donde guardan lo que me van a dar mañana. Hay muchos. Están a oscuras y apretados y no dicen nada, y algunos se están apagando. Me molestan al andar. Como piedras en la sandalia. —Otra pausa—. Yo no uso sandalias. Lo digo porque él lo dice.
+
+—¿Debajo de los almacenes?
+
+—Abajo. En lo hondo. Donde termina la segunda fila. —El calor en la cara de Naya se hizo más débil—. Yo no los puse ahí. Nadie me preguntó. Si son tuyos, llévatelos. No me gusta tenerlos debajo.
+
+—No son míos.
+
+—Entonces de alguien. —Ya se volvía. El rey había empezado, por fin, a cantar, con la voz rota, y aquel cuerpo enorme se iba hacia el canto sin poder evitarlo—. ¿Vas a venir otra vez?
+
+—No sé.
+
+—Ven. No pidas nada. Nada más mira para acá.
+
+Un servidor con la cabeza rapada la encontró detrás del pilar y la sacó del brazo. Ella se dejó llevar. En la puerta, Mahu le vio el labio y la pechera.
+
+—Límpiate antes de cruzar el puente —dijo, sin mirarla—. Hay gente del visir.
+
+Se lo contó a Ipu tal cual, sentada en el suelo de la cocina, con la cabeza entre las rodillas para que parara la sangre. La partera oyó hasta el final. Después estuvo un rato callada, moviendo los labios.
+
+—Entonces es un tonto —dijo—. Un tonto grandote al que le dan de comer. Yo había pensado que era malo. —Se sonó con el delantal—. Qué coraje. A un malo se le puede odiar a gusto.
+
+—Debajo de los almacenes, Ipu. Los que no fundieron.
+
+—Te oí.
+
+—Abrieron la nave hace un año. Lo supe por la del lino. Había veintiocho bultos de leña y el jefe de los medyay los contó. Arriba. Nadie miró abajo.
+
+—¿Y tú cómo piensas mirar? ¿Con un cesto de pan?
+
+Naya lo pensó dos días.
+
+Las llaves las tenía Meryra, que no le abría a un bastón. A Mahu no podía pedírselo: se había llevado a la Grande contra el pecho, y ella no sabía todavía qué quería decir que no la hubiera echado al montón. La reina habría bajado con veinte guardias y habría hecho con lo de abajo lo mismo que con una tablilla en un aguamanil. Y su señora había visto, y lo había escrito, y ya no estaba en ninguna pared.
+
+No había puerta para una muchacha. Lo pensó moliendo el grano, lo pensó en la Casa detrás de la mesa de su padre, lo pensó en la azotea mientras él recitaba. Ya iba por donde la mujer del poema pide que alguien suba a contarlo, y ahí se perdía.
+
+La halló en su propia calle. La segunda tarde, los del bastón sacaron de la casa del mercader de lana dos cestos de tablillas, y la vecina dijo desde su umbral adónde iban: a los almacenes del Gran Templo, con las demás, hasta que una cuadrilla tuviera tiempo de deshacerlas. Una cuadrilla no leía cuñas. Alguien iba a tener que apartarlas, y a ese alguien había que abrirle.
+
+Ella conocía a un hombre al que Meryra no le negaba una llave. Ya le había dado dos cosas sin que las pidiera, y la única que pidió seguía sin llegar. Se pasó la noche armando esta para que pareciera un servicio.
+
+Al tercer día tocaba clase. El portón de la casa del sur volvía a abrirse para ella, con la condición de lavarse manos y pies en una tina de natrón antes de pisar la sala. El niño estaba pálido de tanto encierro y escribió «caballo» cuatro veces, cada una con una pata distinta.
+
+Ay entró cuando ya recogían. Había envejecido en esos días. Tenía la cabeza sin rapar, con una pelusa gris, como la llevan los que están de duelo, y se sentó en su silla con las dos manos en las rodillas.
+
+—La cargué en hombros —dijo, sin que nadie le preguntara—. A la segunda. Le gustaba que la subiera a ver a los potros por encima de la barda. Pesaba menos que este.
+
+Le tocó la cabeza al niño. Tey se lo llevó.
+
+Naya enrollaba el trapo de la arcilla. Le dolía verlo así, y le dolía que le doliera. Lo traía dicho por dentro desde la azotea y aun así le salió con la boca seca.
+
+—Señor. De mi calle sacaron ayer dos cestos de tablillas. Dicen que van a los almacenes del Gran Templo y que ahí las deshacen. —No lo miró—. Casi todo son cuentas. Y ha de haber más, viejas, de las que vinieron con los regalos de los reyes del norte. Una cuadrilla no sabe cuál es cuál. Yo sí. Si alguien me abriera, en dos tardes las aparto: esto se queda, esto no.
+
+Ay se frotó los ojos. Tardó, como tarda un hombre al que le hablan de trabajo en mitad de un duelo.
+
+—Las van a deshacer todas —dijo—. Las cuentas también. Y dentro de un año Tutu va a preguntarme cuánto lapislázuli nos debía Babilonia. —Dejó caer la mano—. Tu padre…
+
+—Mi padre no ve. Yo sí.
+
+—Tú sí. —La miró un momento—. Es un favor feo el que me ofreces, hija. Hoy mismo se lo digo a Meryra.
+
+Ella tenía el trapo a medio enrollar. Había pedido y le habían dicho que sí, y pensó, con una vergüenza chica, que había sido fácil.
+
+—¿Dónde las tienen, señor?
+
+—En los almacenes del Gran Templo. Meryra las mandó a la última nave de la segunda hilera, abajo, que es lo más fresco y el barro no se cuartea. —Ay alzó la cara y le sonrió, cansado, con la sonrisa de siempre—. No te mando sola a un sótano, no te asustes. Bajo contigo. Yo mismo te sostengo la lámpara.

@@ -1,3 +1,5 @@
+> **ARCHIVO (2026-12-22).** Este brief describe la versión 1 de la saga. Fue sustituido por `concepto-saga.md` por decisión de Nico (DS-01). Se conserva como historia; no es canon.
+
 # Brief de la saga «Los cuadernos de la escribana»
 
 Documento portable. Propósito: dar a un definidor de estilo externo (humano o AI) el contexto completo de la saga para que **proponga y defina su guía de estilo de escritura**. El definidor no escribirá capítulos; entregará una guía. La adopción final la decide la editorial. Fuente de verdad: este repositorio. Estado: TOMADA, 2026-09-19.

@@ -1,58 +1,59 @@
-# Brief — «La escribana de los dioses» (título ratificado D-023; título de trabajo original: «El registro de los últimos dioses»)
+# Brief — Libro 1 (nuevo): «La escribana de los dioses»
 
-**Puerta 1 cerrada: 2026-09-19.** Semilla elegida por Nico: mezcla de D (escribana inmortal + intriga de deicidios + caídas históricas como capítulos-recuerdo) y E (rigor histórico: nada visible contradice el registro documentado), incluyendo a Jehová/el Dios cristiano y la cosmovisión budista (devas, asuras, Māra). Decisión D-006, RATIFICADA.
+**Título de trabajo interno: «El nombre borrado».** El título ratificado (D-023) se conserva hasta que Nico diga otra cosa.
+**Estado: época RATIFICADA por Nico (Amarna, 2026-12-22); el resto del brief es supuesto del estudio, revertible.** Universo: `editorial/concepto-saga.md`.
 
-## Premisa (una frase)
+## Premisa
 
-La escribana inmortal que llevó durante cinco mil años el registro ante el que ningún dios puede mentir descubre, en la CDMX de hoy, que los últimos dioses vivos están muriendo en el orden exacto en que ella los inscribió — y que la causa está en el libro que ella misma cerró hace un siglo.
+Ajetatón, Egipto, año 12 del rey Akenatón. En la ciudad nueva del desierto solo existe un dios, el disco del sol, y solo el rey puede hablarle. Los nombres de los demás dioses se están borrando a cincel en todo el país.
 
-## Universo (D-003)
+Naya tiene dieciocho años. Es hija de un escriba hurrita que llegó en la comitiva de una princesa extranjera, y escribe a escondidas las tablillas que a su padre ya no le dejan escribir los ojos. El día de la gran recepción de tributos aparece un cantero muerto entre las mesas de ofrendas del templo, con la boca sellada con barro y, en el barro, un signo que ningún egipcio sabe leer. Naya sí. Su mano lo corrige sola, con una forma que nadie usa desde hace novecientos años.
 
-Todas las religiones y dioses fueron reales. Los dioses viven de la fe — del testimonio sostenido de los humanos — y la historia del mundo contiene, escondida en los huecos que los historiadores nunca pudieron explicar, la crónica de sus guerras, transformaciones y extinciones, desde Uruk hasta hoy.
+A partir de ahí le pasan tres cosas a la vez. Empieza a ver lo que nadie ve: seres flacos que se amontonan sobre las ofrendas de un dios sin boca. Empieza a recordar vidas que no son la suya. Y el jefe de la policía de la ciudad, un hombre que cree de verdad en el dios del rey, la necesita para leer los sellos de una serie de muertes que suben hasta la familia real.
 
-**Regla E (rigor histórico):** en los capítulos del registro (pasado), todo lo *visible* — fechas, lugares, personajes documentados, textos citados — coincide con el registro histórico real. Lo divino existe solo en los huecos documentalmente vacíos. El lector debe poder cerrar cada capítulo pensando "esto pudo haber pasado exactamente así".
+Lo que hay debajo: las estatuas de los dioses prohibidos no se están fundiendo, como manda el rey. Alguien las está guardando. Alguien que entendió que, cuando esta locura termine, el que tenga a los dioses bajo llave pondrá al próximo rey.
 
-## Lector ideal (por su herida/deseo)
+## El acontecimiento
 
-Quien perdió la fe — en una religión, una causa o una persona — y extraña el sentido que le daba; y quien carga con ser "el que recuerda" en su familia. Lee historia y divulgación, le irrita la fantasía suelta, pero quiere volver a asombrarse sin que le vendan un dogma. Quiere trama que jala *y* alma que pesa.
+La herejía de Amarna, de la recepción del año 12 a la muerte del rey en el año 17 y el abandono de la ciudad. Es la primera vez documentada que un Estado intenta matar dioses por decreto. El cambio de dioses es doble: todos los dioses de Egipto contra uno, y luego ese uno contra todos.
 
-## Promesa / transformación
+## Lector ideal (por su deseo)
 
-El lector termina creyendo que **atestiguar es una forma de amor**, que cerrar un registro no es olvidar sino despedirse bien, y que la duda no es lo contrario de la fe sino su forma adulta.
+El que quiere un libro que no pueda soltar y que además le deje algo. Le gustan las conspiraciones de *El código Da Vinci* pero le molesta que sean mentira; aquí lo visible es verdad. Ha sentido alguna vez que le quitaron el derecho de creer a su manera, o de no creer.
 
-## Los 3 filtros del libro
+## Promesa
 
-- **F1 — ¿Emociona antes de explicar?** Si una escena necesita teología para conmover, la escena falló.
-- **F2 — ¿Este capítulo cambia algo irreversible?** Una muerte, una revelación, una decisión. Si no, se corta o fusiona.
-- **F3 — ¿La escena se sostiene sin los dioses?** El drama humano (culpa, duelo, amor, cansancio) debe funcionar aunque se quite lo divino.
+Nadie necesita permiso para rezar. El lector cierra el libro habiendo visto cómo un pueblo al que le prohibieron sus dioses aprendió a llevarlos en el puño, y cómo eso los salvó mejor que cualquier templo.
 
-**Regla adicional no-filtro (Regla E):** capítulos del registro verificables contra fuentes documentadas; la lista de anclas históricas vive en `02-arquitectura.md`.
+## Lo que ella consigue (regla del concepto)
+
+1. Que la gente aprenda a rezar sin intermediario. En las generaciones siguientes aparece en Egipto la oración directa de la gente común a su dios.
+2. Que los dioses secuestrados dejen de estar donde su carcelero cree que están.
+3. Que los niños del campo de trabajo salgan vivos cuando la ciudad se cae.
+
+## Filtros del libro
+
+1. **F1 — ¿Quiero leer el siguiente capítulo?** Cada capítulo cierra con una pregunta abierta, una amenaza o una vuelta.
+2. **F2 — ¿Alguien paga?** Cada capítulo le cuesta algo irreversible a un personaje.
+3. **F3 — ¿Funciona sin dioses?** Quitando lo invisible queda un thriller de corte sobre un rey fanático, una policía leal y un cortesano que juega a dos bandas.
+4. **Regla E.** Lo visible coincide con lo documentado. Lo inventado vive en los huecos y se declara en la nota final.
 
 ## Género, extensión, comparables
 
-- **Género:** novela — crónica fantástica de intriga con espina histórica rigurosa.
-- **Extensión:** ~60,000 palabras, 26 capítulos (16 presente / 10 registro). Revisión de D-002: el trenzado exige más aire que 50k (D-007).
-- **Comparables:** *American Gods* (Gaiman) × *Creación* (Gore Vidal), con la temperatura de *Circe* (Miller) y la seriedad ante lo divino de Saramago.
-- **Voz:** primera persona de la escribana en ambos hilos — cinco mil años de sequedad y ternura.
+Thriller histórico con elemento sobrenatural sobrio. **55,000 a 65,000 palabras, 32 capítulos más epílogo**, de 1,500 a 2,500 palabras cada uno. Comparables: *El código Da Vinci* (el signo, la carrera), *Dune* (un mundo que se aprende viviéndolo, religión como poder), *True Detective* (el policía creyente y la serie de cuerpos), *Los Soprano* (el antagonista como jefe de familia), *Juego de Tronos* (la sucesión).
 
-## Tratamiento de lo religioso (canon de respeto)
+## Voz
 
-- **Jehová / el Dios cristiano:** es el gran enigma del Registro — la única página en blanco: el Dios que no se dejó ver, nombrar ni inscribir. La novela **nunca declara si vive o murió**; la página en blanco es inviolable (para los personajes y para el libro). Sus hitos se tratan por sus huellas documentadas (Nicea, Teodosio, la evangelización de México).
-- **Cosmovisión budista:** canónica — los devas existen, son longevos y mortales (las cinco señales de la muerte de un deva, según los suttas); los asuras envidian; **Māra** es el señor de la impermanencia y el deseo, y el antagonista argumental del libro. El budismo es la tradición que dijo la verdad: los dioses también mueren.
-- **Guadalupe/Tepeyac:** reverencia total y ambigüedad deliberada; solo lo documentado (Sahagún y el culto en el Tepeyac), lo divino en el hueco. Nunca se afirma ni se niega nada (pregunta P8 registrada con este default).
-- Ninguna fe se ridiculiza; ninguna se predica — tampoco el ateísmo.
+Tercera persona cercana, en pasado. Frase limpia, concreta, física: calor, polvo, pan, sudor, cal. Sin aforismos. El humor es de la gente que trabaja. Tres puntos de vista: Naya (más de la mitad), Mahu y, desde la Parte II, Ay.
 
 ## Lo que este libro NUNCA será
 
-- Nunca un tratado de religión comparada con trama encima.
-- Nunca burla de creyentes ni proselitismo de fe alguna (ni del ateísmo).
-- Nunca dios ex machina: lo divino jamás resuelve lo que los personajes deben decidir.
-- Nunca cierra la página en blanco: el libro no mata ni resucita al Dios sin nombre.
+- Una clase de egiptología. Ningún personaje explica Egipto.
+- Un juicio contra Akenatón. Es un creyente sincero que hace daño; no es un loco ni un villano.
+- Un libro contra el monoteísmo, ni a favor. El dios del rey es la víctima más inocente de la historia.
+- Una historia de elegida con poderes. Naya ve y escribe. Lo demás lo hace con la cabeza y con gente.
+- Misterio con trampa: el lector tiene todas las piezas antes de cada revelación.
 
-## Agentes opcionales activados
+## Guardianes
 
-- **investigador**: verificación de anclas históricas y doctrina budista de los capítulos del registro (regla E).
-
-## Roles humanos
-
-- Nico: humano a cargo (Puertas 1 y 2). Sin guardianes adicionales definidos.
+Sin religiones vivas en juego. No se activan guardianes de contenido. El investigador coteja las anclas antes de la Puerta 2.

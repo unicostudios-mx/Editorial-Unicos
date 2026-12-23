@@ -1,11 +1,6 @@
-# Parking lot — Libro 1
+# Parking lot — Libro 1 (nuevo)
 
-Ninguna idea se borra. Las muertas llevan epitafio.
-
-## Vivas (podrían servir después)
-
-- **Semilla alternativa: el cerrajero de los que mueren solos.** Un cerrajero de CDMX abre los departamentos de quienes murieron sin nadie; empieza a reconstruir sus historias con lo que dejaron. Literaria, silenciosa, sin elemento especulativo. — Guardada como candidata a Libro 2 si la semilla elegida cambia de rumbo.
-
-## Muertas (con epitafio)
-
-- **† *La fonda de los recuerdos*** (semilla original propuesta por el estudio, D-001). Recetas de una abuela muerta que devuelven un recuerdo olvidado a quien las come. **Epitafio:** murió el mismo día que nació — Nico llegó a la Puerta 1 con su propio universo (D-003). No murió por mala: candidata natural a libro futuro del catálogo.
+- **El toro Mnevis.** El rey prometió en sus estelas una tumba para el toro sagrado de Heliópolis en Ajetatón. Sirve para el reino animal; no tiene sitio todavía.
+- **La carta de la viuda.** Una reina de Egipto le pide un hijo al rey hitita para casarse con él. Es posterior al libro. Material para un cuento o para una línea de Ay.
+- **El busto.** La cara de Nefertiti en el taller de Tutmose. Tentación de usarlo como guiño; solo si una escena lo necesita.
+- **Del Libro 1 anterior:** la vela de Śakra (cap. 21 viejo) es el modelo de la muerte del dios del Disco. Releerla antes de escribir el capítulo 29.

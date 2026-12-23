@@ -1,65 +1,149 @@
-# 22. La madre de Val
+# 22. El campo del norte
 
-El viernes después de la muerte del Lar, Valeria me secuestró.
+Mil ciento cuarenta.
 
-Lo digo con precisión técnica: llegó al taller a la una, me quitó el pincel de la mano, dijo "hoy no comes sola" y me subió a su coche sin admitir apelaciones. Yo llevaba dos días con el fragmento quemado del asesino en una bolsita de restauradora, mirándolo como se mira una víbora dormida, y ella llevaba dos días viéndome mirarlo. Los mortales con método saben cuándo un testigo necesita comer caldo.
+Mahu se detuvo ahí porque se le acabó la hilera, no porque se acabaran. Se limpió el sudor de los ojos con el antebrazo y miró hacia atrás, a lo que llevaba contado, y luego hacia adelante.
 
-—Vamos con mi mamá —dijo en el primer semáforo—. Los viernes hace mole de olla. Te aviso desde ahorita: hay altar, hay veladoras, hay Virgen. Si eso te incomoda por... razones gremiales, dímelo ya.
+Estaban más allá de las tumbas de los grandes, donde el farallón se abre en una hondonada que no se ve desde el río. Eran hoyos. No hondos: lo que cava un hombre cansado en media mañana. Encima de cada uno, cuatro o cinco piedras para los chacales, y a veces un palo. En muchos había dos, y en algunos tres, puestos uno encima del otro. Ningún nombre. Los habían hecho en filas al principio, cuando alguien todavía se tomaba el trabajo, y Mahu había podido contar por hileras de veinte. De la mitad en adelante ya no había filas. Estaban donde habían cabido.
 
-—Valeria —dije—, he comido en templos de veinte religiones. La única casa donde no como es donde no me sirven.
+Los más viejos tenían las piedras hundidas y arena encima. Los nuevos se conocían por el color.
 
-—Perfecto. Otra cosa. —Semáforo en verde; no arrancó; me miró—. Mi mamá no sabe nada y no va a saber nada. Para ella eres Edna, mi amiga la restauradora. Pero te advierto que mi mamá *ve* cosas. No cosas de arriba: cosas de gente. Lleva setenta años leyendo caras en un puesto de quesadillas. Es peor que tu libro.
+Había venido solo, a la hora en que la ciudad duerme el calor. Nadie se lo había mandado. Hacía tres años que nadie le mandaba casi nada: el visir le había gritado media mañana por un cervecero que se le fue de entre las manos, le había quitado la mitad del grano de un año, y después lo había dejado en su puesto, porque no había otro que quisiera correr. Mahu corría. Formaba a sus quince antes del alba, contaba esquinas, entregaba ladrones de patos. Había aprendido a pasar por delante de la última nave de la segunda hilera sin torcer la cabeza.
 
-Se llamaba Socorro. Vivía en Portales, en una casa de esas que crecieron cuarto por cuarto con las décadas, con buganvilia en la azotea y un zaguán que olía a epazote desde la banqueta. Me recibió con un abrazo de cuerpo entero, sin conocerme, porque hay señoras en esta ciudad que abrazan primero y averiguan después, y me tuvo tres segundos apretada, y al soltarme me miró con los mismos ojos de su hija pero sin el método, que es como decir: con el puro filo.
+No había olvidado nada. Lo tenía apuntado aparte, todo, y el aparte ya le ocupaba más que lo demás.
 
-—Ay, hija —me dijo, a mí, que le llevo cuatro mil doscientos años—. Usted carga muertos.
+Contó doscientos sesenta más antes de que se le cruzaran dos hombres con una estera.
 
-—Mamá —dijo Valeria.
+Eran guardias del trabajo, de los de vara. Traían el bulto entre los dos, sin esfuerzo, porque pesaba poco. No se asustaron al verlo: un bastón de bronce no tenía nada que reclamarles ahí. Uno hasta lo saludó.
 
-—¿Qué? Es un decir. —No era un decir—. Pásenle, que se enfría.
+—¿De qué? —preguntó Mahu.
 
-—
+—De nada. —El guardia dejó su extremo en el suelo y agarró la azada—. Se cayó con el canasto. Ya no se levantó. Los de doce se van así, jefe. No avisan.
 
-El altar estaba donde están siempre: en el mejor rincón de la sala, con la Virgen del Tepeyac al centro, dos veladoras, flores de a peso bien acomodadas, y las fotos. Un señor de bigote con traje de los ochenta. Un muchacho en uniforme escolar que no llegó a más uniformes. Doña Socorro me sorprendió mirándolo y no me dejó preguntar con cortesías:
+—Dijeron que ahora comían dos veces.
 
-—Mi esposo y mi hijo el mayor. Rodolfo y Beto. —Lo dijo poniendo platos, sin bajar la voz, como se dicen los nombres que se dicen a diario—. El señor de un infarto, hace veinte años. El muchacho, de una moto, hace treinta y dos. Síganse sentando.
+—Comen. Dos veces. —El hombre cavaba con golpes cortos—. Comen dos veces y cargan lo mismo. Es que llegan cada vez más chicos. Ya no hay de dónde sacarlos grandes.
 
-Comimos. El mole de olla estaba como para firmar tratados sobre él. Doña Socorro habló del mercado, de la vecina del gas, de que Valeria trabajaba mucho y no le traía nietos ni perros, "ya de perdida un perro, Valeria", y Valeria pelaba los ojos y yo me reí más en una hora que en el mes entero, y en ningún momento, ni uno, dejó de arder el altar a mis espaldas. Las casas de esta ciudad son así: la conversación en la mesa y las veladoras atrás, cada quien su turno, nadie estorbando.
+La estera se había abierto por una orilla. Asomaba un brazo delgado, con el polvo blanco de la piedra hasta el codo, y al final del brazo un puño. Estaba cerrado. Entre los dedos se veía el canto de un tiesto.
 
-A la hora del café, doña Socorro se levantó a cambiarle el agua a las flores del altar, y lo hizo como he visto hacer los gestos verdaderos toda mi vida: sin interrumpir lo que decía, con las manos sabias de repetición. Y Valeria, que la miraba, hizo la pregunta. No a mí. A su madre. Con una voz que no le conocía: la voz de la hija, no la de la doctora.
+—Así los echamos —dijo el otro guardia, que no había hablado—. No hay modo de abrírselo sin romperles los dedos. Casi todos traen.
 
-—Mamá, ¿nunca te enojaste? —Señaló el altar con la barbilla, las fotos, la Virgen—. Cuando papá. Cuando Beto. Le rezabas todos los días, y todos los días te... ¿Nunca sentiste que le hablabas a nadie? ¿Que cuando más la necesitaste no te ayudó?
+Mahu se agachó. No tocó. En el canto del tiesto había rayas, hechas con un clavo, de las que él había visto una vez en un trapo durante cinco días seguidos y luego en la boca de un ciego. Estas no decían lo mismo. No sabía qué decían. Sabía de qué mano habían salido las primeras, y sabía que hacía tres años que las veía en los puños de las lavanderas, de los aguadores, de la mitad de sus propios hombres, y que no había detenido a nadie.
 
-El cuarto se puso del tamaño de la pregunta. Yo me quedé muy quieta, con mi café, porque reconocí lo que estaba oyendo: era la pregunta de Isis, la de los quinientos años, la que le hicieron a todos los de mi libro en todas las lenguas — *¿por qué no nos defendiste?* — hecha ahora de abajo hacia arriba, en una sala de Portales, con mole de olla en la mesa.
+Se quedó hasta que pusieron las piedras. Luego terminó de contar.
 
-Doña Socorro terminó de acomodar sus flores. Se secó las manos en el mandil. Y contestó mirando el agua de las flores, no a nosotras:
+De regreso pasó junto al corral. Humo de boñiga, espino, una sola puerta. Por encima del muro llegaba el ruido de siempre, el de muchos que no hablan. Contra la pared de afuera seguía la enramada de palma. Había nueve acostados.
 
-—Cómo no me voy a haber enojado, criatura. Cuando Beto, le dejé de hablar dos años. Dos años, así como oyes, que no le prendí ni una vela; pregúntale a tus tías. Le dije cosas que no se le dicen a nadie, ahí paradita donde estoy ahorita. —Se persignó chiquito, de trámite, por las cosas dichas—. Y luego volví.
+Esa noche no cenó. Se sentó en el banco del puesto, desató la bolsa del cinto y puso lo que había dentro sobre la mesa, como cada vez que no hallaba el sueño. Veintitrés uñas de loza azul. Una hembra de río de barro, del tamaño de un pan, con la panza gastada.
 
-—¿Por qué volviste? —Valeria, muy bajo—. Si no te contestó. Si no te lo devolvió.
+No le hablaba. No sabía hablarle a eso. La ponía de pie, la miraba un rato, y la volvía a guardar con cuidado de no despostillarle la cabeza. La partera nunca se la había reclamado. Él nunca había ido a devolverla. No tenía palabra para lo que hacía con ella; le pasaba el pulgar por la panza, eso sí, una vez, antes de apretar el nudo.
 
-—Porque me di cuenta de una cosa, y me la di cuenta yo sola, que es como se dan cuenta las cosas que sirven. —Volteó por fin, con sus ojos de filo—. Yo no le rezaba para que no se me murieran, Valeria. Eso lo entendí tarde. Le rezaba para *aguantar el mundo donde se mueren*. Son rezos distintos, hija. El primero no me lo cumplió nadie nunca, ni a mí ni a ninguna de las que venden conmigo, ni a nadie desde que el mundo es mundo, y el día que aceptas eso te enojas muchísimo, dos años o veinte. Y el segundo rezo... —se encogió de hombros, con la sencillez de las conclusiones caras— el segundo me lo ha cumplido todos los días. Aquí estoy. Hago mole. Regaño a mi hija. Le cambio el agua a mis flores. ¿Tú crees que eso lo aguanta una sola?
+Mil cuatrocientos doce.
 
-Miró a su Virgen un segundo, de reojo, como se mira a una socia.
+Había contado de abajo para arriba, como le reprochó el viejo. El que carga, el que apunta, el que firma, el del abanico. Y ahí se había quedado otra vez mirando el techo, tres años. Pero encima del abanico había alguien. Uno solo. Un hombre que no guardaba ni vendía ni tenía contado nada, que creía, y que si supiera lo que había en esa hondonada no lo iba a aguantar. Mahu lo había visto llorar a una hija delante de un altar. Un hombre así no deja a mil cuatrocientos bajo cinco piedras.
 
-—No sé si me oye, criatura. Fíjate que a estas alturas ya ni es lo que discuto. Sé que yo la oigo a ella. Con eso trabajo.
+Era cosa de que lo supiera. Nadie se lo había dicho porque nadie le decía nada.
 
-—
+Lo pensó hasta que cantó el primer pájaro.
 
-Nos fuimos con la tarde caída. Doña Socorro no deja ir a nadie con las manos vacías —en eso es colega de todos los porteros y fogones de mi libro, aunque no lo sabrá nunca—, así que salí con un topper de mole, un bulto de tortillas envuelto en servilleta de cuadros, y la instrucción de devolver el topper personalmente, "para que tenga pretexto de venir, porque a mi hija sus amigas le duran poco: las trabaja mucho". En el zaguán, mientras Valeria iba por el coche, me retuvo un momento con la mano en el brazo, y me revisó la cara con los ojos de filo, sin ningún disimulo, como se revisa un guiso.
+El rey salió del palacio del norte con dos servidores que lo traían de los codos. Lo subieron al carro. Ya no tomaba las riendas: las llevaba un muchacho de las cuadras, de rodillas en el piso para no estorbarle la vista, y los caballos iban al paso. La carrera se había vuelto una caminata larga. A Mahu ya no le dolía el costado; le dolía no correr.
 
-—Ya carga menos —dictaminó—. Que conste que no fue el mole, ¿eh? El mole compone el cuerpo. Lo suyo se le compuso en la plática. —Me dio dos palmadas en el brazo, de las que dan las señoras que han enterrado y cocinado en cantidades parecidas—. Usted oye bien, hija. Se ve luego luego: oye con todo el cuerpo, como los que han velado mucho. Nada más le encargo una cosa: las que oyen así de bien siempre se olvidan de que también les toca hablar. No se espere hasta el final para contar lo suyo, porque luego el caldo no alcanza.
+Iba a la rueda derecha, como siempre. De ahí al hombro del rey había un brazo.
 
-Y me cerró el zaguán con una sonrisa de despedida de todos los días, sin saber —o sabiendo; con las señoras de esta ciudad nunca he podido estar segura, y llevo cuatro milenios en el oficio de estar segura— que acababa de darle a la escribana de los dioses, en dos minutos y con un topper en la mano, la instrucción que este cuaderno entero está obedeciendo.
+Lo miró de reojo. Estaba en los huesos. El pecho se le hundía entre los hombros como una estera mal tendida y tosía con la boca cerrada, por educación. Pero llevaba la cara alzada hacia donde iba a salir su padre, y los ojos entrecerrados de gusto, igual que hacía cinco años. Eso no se le había gastado.
 
-—
+Contó ochocientos pasos hasta el primer pozo. Se dio de plazo las casas de los grandes. Pasaron las casas de los grandes.
 
-Valeria manejó de regreso callada por el Eje Central, y yo la dejé, porque su silencio estaba trabajando y los silencios que trabajan no se interrumpen. Fue hasta Niño Perdido que habló:
+—Señor.
 
-—Tú sabes la mecánica. —Los ojos en el tráfico—. Tú sabes *exactamente* por qué los de arriba no defienden a nadie: me lo explicaste con leyes y con costura. La fe rota, el brazo roto, la espiral. Toda la ingeniería del abandono. —Tragó—. Y mi mamá no sabe nada de eso, y le lleva cincuenta años de ventaja a tu archivo. ¿Cómo?
+Nunca en doce años le había hablado. No se le habla. El muchacho de las riendas volvió la cabeza con los ojos muy abiertos. Ineni, del otro lado del carro, perdió el paso.
 
-Me tardé en contestar porque quería contestar bien, y este cuaderno hereda la respuesta completa, que es lo más cerca que he estado en cuatro milenios de una teología propia:
+El rey tardó. Bajó la cara despacio y lo buscó. Tenía los ojos largos y húmedos. Lo halló.
 
-—Porque tu madre entendió lo único que mi archivo no puede registrar, Valeria. Yo te puedo documentar por qué el cielo calla: era pobreza, no indiferencia; me consta; tengo los cuerpos. Pero esa explicación solo le sirve a los de arriba. A los de abajo les sirve la otra mitad, la que tu madre hizo sola en dos años de no prender velas: que la plegaria no es un trámite que se concede o se niega. Es una compañía que se acepta o no se acepta. Los dioses de mi libro murieron porque los suyos les pedían el primer rezo, el imposible, y se quebraron de no poder cumplirlo. Y tu madre sobrevivió porque aprendió a rezar el segundo. —Miré la ciudad pasar, los millones de focos prendiéndose—. Llevo toda esta historia diciendo que atestiguar es una forma de amor. Tu madre me corrigió hoy sin conocerme: también es una forma de aguantar. Ponlo en tu libreta, doctora. Va a ser la mejor nota al pie de tu carrera.
+—Mahu —dijo.
 
-Valeria no dijo nada. Pero en el siguiente alto sacó la libreta, la de las actas, y escribió, y yo miré para otro lado, hacia la calle, para dejarla anotar en paz lo que su madre y cuatro milenios acababan de firmar juntos.
+Sabía su nombre. Mahu no había pensado en eso y por poco se le va lo que traía.
+
+—Señor, en el norte. Detrás del farallón, donde no se ve. Los muchachos que sacan la piedra de su casa. Los conté ayer. —Lo llevaba ordenado desde el primer pájaro, de corrido—. Mil cuatrocientos doce, señor. En hoyos. Y siguen. Uno de doce años, ayer, con el canasto.
+
+El rey lo escuchaba. Lo engañó eso: que lo escuchaba, con toda la cara, con una atención que Mahu no le había visto ponerle a nadie.
+
+—Los muchachos —dijo el rey.
+
+—Sí, señor.
+
+—Los he visto desde el carro. En la mañana, cuando van subiendo. Les da de frente. —Se le llenó la voz—. Antes que a mí, Mahu. Les da antes que a mí, porque están más al oriente. Yo se lo he dicho a la reina: mi padre no escoge. A un rey y a un cargador, lo mismo, a la misma hora. ¿En qué otra tierra hubo eso?
+
+—Señor, se mueren.
+
+—Todos, hijo. —El rey le sonrió. Era una sonrisa buena, la de un hombre que consuela—. Y él vuelve a salir. Mira.
+
+Alzó una mano que pesaba menos que la manga. Detrás del farallón clareaba.
+
+Ya no lo miraba. Se había ido otra vez a donde vivía, con los ojos entrecerrados, y movía los labios. El muchacho de las riendas respiró. Los caballos siguieron al paso.
+
+Mahu siguió junto a la rueda. Tenía la boca seca. Contó los pasos que faltaban al puente porque no supo hacer otra cosa.
+
+No le había mentido. Eso era lo que no hallaba dónde poner. El hombre no tapaba nada, no mandaba callar a nadie: le habían dicho mil cuatrocientos doce y había oído luz. No le cabía otra cosa. Era como hablarle de frío a una piedra del horno.
+
+El rey frenó antes del puente, o frenó el muchacho. Los quince se detuvieron. La primera raya salió por donde salía.
+
+Mahu levantó la cara. Un momento nada más, como cada mañana de su vida en esa ciudad.
+
+Daba en el carro, en los caballos, en las cabezas de sus hombres. Daba, allá, detrás del farallón, en una hondonada con piedras de cinco en cinco. El rey tenía razón en eso: no escogía. Les llegaba igual. A los de los hoyos y a él, que traía en la bolsa una hembra de barro que había apuntado rota.
+
+Lo que salía por ahí no le había pedido a nadie que acarreara piedra. Eso lo pidió otro, y otros lo firmaron, y él cuidó la puerta.
+
+Bajó la cara.
+
+No se le había quitado nada. Lo buscó, como se busca un diente con la lengua después de un golpe, y estaba. Solo que ya no estaba en el mismo sitio que el carro.
+
+—Ineni —dijo—. Te quedas con ellos.
+
+Ineni lo miró. Se le notaba el esfuerzo.
+
+—¿Jefe?
+
+—Luego.
+
+La aldea de los trabajadores abría su puerta con el sol. Mahu no había vuelto a cruzarla desde el día de los cestos. Las mujeres que cocinaban en los umbrales se callaron al verlo pasar; un niño preguntó algo y le taparon la boca. En la última casa de la cuarta calle había tres preñadas en el banco.
+
+La partera salió secándose las manos. No había cambiado: enorme, el pañuelo, los dedos cortos. Lo midió desde la puerta del segundo cuarto.
+
+—Si vienes por mi primo, es sordo y no sabe nada.
+
+—No vengo por tu primo.
+
+—Si vienes por otra figura, ya no tengo. Le hablo a una jarra. Puedes llevarte la jarra.
+
+Mahu se tocó la bolsa. No la abrió. No había ido a eso y no quería que pareciera un pago.
+
+—Dicen que sacaste al mundo a la mitad de los barqueros de este río.
+
+—A la mitad no. A los que no se ahogan.
+
+—¿Cuántas barcas juntas, si las pides tú?
+
+Ipu dejó de secarse las manos. En el cuarto de atrás se había detenido un ruido de mortero. Por el hueco de la puerta de la cocina asomó un momento la hija del intérprete, flaca, con un trapo en el puño, y detrás de ella un cráneo rapado que Mahu había buscado tres años con mucho empeño donde no estaba.
+
+No miró al viejo. El viejo tampoco se escondió.
+
+—¿Barcas para qué? —preguntó la partera.
+
+—Para cruzar gente a la otra orilla. De noche. Gente chica, que no pesa.
+
+Ella entendió antes de que él acabara. Se le movió en la cara ancha lo mismo que la vez del nicho.
+
+—¿Cuántos?
+
+—No sé cuántos quedan vivos adentro. Dicen que tres mil. Yo ya no le creo a ese número.
+
+—Con treinta barcas, yendo y viniendo, de aquí al alba cruzo lo que me pongas en la orilla. —Lo dijo como decía de cuántas lunas venía una—. A los barqueros les digo yo. Lo que no puedo es abrirte un corral con guardias, ni tapar a tres mil muchachos que bajan al río por delante del palacio del norte. Eso es cosa tuya.
+
+—Es cosa mía.
+
+—¿Para cuándo?
+
+Mahu miró la calle. En la puerta de la aldea, Ruru se rascaba una pierna. Más allá estaba la ciudad, con sus guardias del trabajo y su visir y un hombre de sesenta y cuatro años que mandaba mozos de cuadra a todas las cervecerías.
+
+—No sé —dijo—. Me falta una noche en que nadie mire.

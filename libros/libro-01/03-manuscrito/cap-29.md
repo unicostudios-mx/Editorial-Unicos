@@ -1,53 +1,201 @@
-# 29. El rondín de la Niña Blanca
+# 29. El que se cae
 
-La Santa Muerte volvió al taller una semana después de la noche de la lluvia de tres minutos, sin cita, a las once, con su chamarra de mezclilla y dos cafés de máquina en un cartón.
+El carro se fue por el Camino Real y Naya entró.
 
-—Vengo a invitarla —dijo—. A mi rondín. Usted anda escribiendo de cómo trabajamos los de arriba, ¿no? Pues venga a ver cómo trabajo yo. Nada más le aviso: yo trabajo de noche y a pie. Y no se trae el libro abierto, escribana. Donde yo trabajo no se toman notas delante de la gente.
+A Hori lo había dejado en brazos de su hermana, en la puerta de las cocinas de palacio; Meryt lo agarró de las dos orejas y no lo soltaba. El de la banda azul había querido saber adónde iba ella a esa hora, con esa tos. Le dijo que a ver a un enfermo.
 
-Fui. Este capítulo es el acta de esa noche, tomada de memoria —que la tengo absoluta, para bien y para mal— y pasada a limpio con el permiso de ella, que lo dio como da todo: "Escriba lo que vio. Nomás no me ponga adornos, que a mí los adornos me los ponen mis muchachos, y les quedan mejor."
+No había nadie en el primer patio.
 
-—
+Tardó en entender que nadie quería decir nadie. Las mesas tenían el pan de cuatro días, verde por las orillas. No había un solo flaco encima. Los buscó por el suelo, por los rincones, de lado y de frente. Halló al último en la puerta del segundo patio, yéndose: un bulto de vientre tirante y cuello de caña, que cruzó junto a ella hacia la calle sin volver la cabeza.
 
-Primera parada: un hospital público, el pasillo de urgencias, dos de la mañana. No entramos por ninguna puerta; con ella se llega a los lugares como se acuerda uno de ellos. En las sillas de plástico había una familia esperando noticias de un abuelo, y en la orilla, solo, un muchacho de sudadera con la mirada de los que ya recibieron las suyas.
+Hasta esos.
 
-La vi trabajar. No hizo nada. Quiero que se entienda con precisión de archivo lo que digo: *no hizo nada*, y lo hizo durante cuarenta minutos. Se sentó junto al muchacho de la sudadera, en la silla de plástico, y se quedó ahí, presencia pura, mientras él miraba el piso. El muchacho no la vio. En algún momento respiró más hondo, se limpió la cara con la manga, sacó el teléfono y marcó a alguien —"amá, soy yo, sí, aquí sigo"— y ella entonces se levantó, me hizo una seña, y seguimos.
+El cielo estaba gris, sin sol todavía. Ella miró hacia el altar del fondo y el altar estaba vacío.
 
-—¿Eso es todo? —pregunté afuera.
+Lo encontró a media escalera.
 
-—Eso es todo. —Se ajustó la chamarra—. ¿Le parece poco? Dígame usted, que enterró a media familia este mes: cuando estuvo sentada seis días junto al jardinero, ¿qué hizo?
+Se había bajado. O se había caído; no supo cuál de las dos. Estaba tendido sobre los escalones, de través, como queda un costal que se le zafa a un cargador, y era del tamaño de un buey. Se le veía todo de un vistazo. Naya, que durante cinco años no había podido mirarlo sin que se le fueran los ojos, lo recorrió de punta a punta sin entrecerrarlos.
 
-No contesté. Ella tampoco necesitaba que contestara. Los dioses jóvenes preguntan como los viejos: para que uno se oiga.
+No quedaba dorado. Lo pardo se había cerrado sobre el último parche, y ni pardo era ya: era el color que tiene el agua donde se han lavado trapos. De las guirnaldas no quedaba el polvo. Sudaba todavía, a goterones lentos, y el sudor hacía charco en la piedra y el charco no reflejaba nada.
 
-—
+Y olía.
 
-Caminamos su ciudad, que es la misma mía con otra capa encima. Un altar en una esquina de la Merced, con su vitrina y sus flores de a peso, donde una señora que vende de noche le cambió el agua a las tres de la mañana y le contó, en voz bajita, de la hija que no llama. Un trailero en un paradero de la salida a Puebla, que le tenía una figurita en el tablero entre la Virgen y una foto de sus niñas, y que antes de subirse tocó las tres cosas con dos dedos, parejo, sin jerarquías, con esa democracia de los que se juegan el pellejo por kilómetro. Un cuarto de azotea donde una mujer mayor velaba a su hijo enfermo de eso que los doctores ya nombran con fechas, y que le rezaba a ella —a mi acompañante de chamarra— no pidiendo curación, me fijé bien, con el oído entrenado por doña Socorro: pidiendo *"que cuando sea, sea sin dolor, Niña Blanca, y que yo aguante"*.
+Llevaba una luna sin oler a nada. Ahora sí: a agua detenida. A fondo de tinaja.
 
-El segundo rezo. El que sí se cumple. Toda la noche, en todas las paradas, no oí ni uno del primero.
+—Aquí estoy —dijo ella.
 
-Ya con la madrugada vencida pasamos por la banqueta de un reclusorio, donde la fila de la visita empieza a formarse desde antes del alba: mujeres, casi todas, con bolsas del mandado llenas de comida revisable y esa paciencia de intemperie que en esta ciudad es un material de construcción. Caminó la fila entera, despacio, sin que nadie la viera y sin que nadie dejara de acomodarse un poco cuando pasaba, como se acomoda la gente dormida cuando alguien de confianza cruza el cuarto. Frente a una señora de suéter café, que llevaba años viniendo —eso se les ve en los pies, me enseñó—, se detuvo más tiempo.
+Él se movió. No podía estarse. Se arrastró un escalón más abajo, se detuvo, quiso volver a subir y no pudo.
 
-—Esta ya no viene a ver al hijo —me dijo, bajito, aunque no hacía falta—. El hijo salió el año pasado y se volvió a meter en lo mismo. Viene a ver al compañero de celda del hijo, que no tiene quién. Le trae guisado los jueves y le dice sobrino. —Se ajustó la chamarra, con algo que en cualquier muchacha habría sido orgullo de familia—. De estas tengo más que de todos los demás juntos. Los teólogos que usted dice andan buscando mi doctrina en mis altares. Mi doctrina es esta señora. Yo nada más soy la que la acompaña a la fila.
+—No aguanto allá arriba —dijo. La voz era un hilo—. Me quema. Es mi sitio y me quema. Tampoco aguanto aquí. ¿Dónde me pongo?
 
-—¿Ya se fijó? —me dijo ella en la azotea, mirando la ciudad—. Los míos no me piden que no se mueran. A mí no se me puede pedir eso; sería como pedirle al agua que no moje, y mis muchachos lo saben sin que nadie se los enseñe. A mí me piden lo otro: que no duela de más, que no sea solos, que alcance el tiempo de despedirse, que la ausencia no los mate a ellos también. —Se encogió de hombros—. Yo no concedo, escribana. Yo *acompaño*. Resulta que era un puesto vacante. Llevaba mucho tiempo vacante.
+—Donde quiera. Yo voy.
 
-Y ahí está, para mi archivo y para los teólogos que algún día estudien a la más joven: la vacante. Los grandes de mi libro prometieron cosechas, victorias, hijos, cielos. Ninguno, en siete mil páginas, tuvo por oficio único el tramo final y a los que lo caminan. Ese tramo se quedó sin ventanilla cuando mis inscritos se apagaron, y la gente de esta tierra —que le pone flores a la muerte y le hace pan; el deva sabía leer una plaza— fabricó, con la pura fuerza de su necesidad, a la funcionaria del tramo. No me toca a mí juzgar el culto, y este cuaderno no juzga: registra. Registro que en toda la noche no vi prometer nada, cobrar nada, amenazar a nadie. Vi sillas de plástico ocupadas. En mi gremio, después de esta primavera, esa es la unidad de medida más alta que tengo.
+—Se murió. —No preguntaba—. Lo sentí anoche. Se soltó. Era lo que me tenía agarrado de arriba y se soltó, y yo me vine para abajo.
 
-—
+—Sí.
 
-En la última parada —su altar grande, el famoso, ya con el cielo poniéndose gris— me atreví con la pregunta que traía guardada desde el taller:
+—¿Cantó?
 
-—El señor amable. El de los velorios. —No hizo falta el nombre—. ¿Lo conoces?
+—Dicen que sí.
 
-—Vino a verme cuando yo estaba naciendo. —Lo dijo tranquila, acomodando unas flores que un devoto madrugador acababa de dejar—. Se presentó con mucha educación, como es él. Me dijo: "Tú y yo casi somos colegas, muchacha. Los dos trabajamos el final." —Enderezó una veladora—. Y yo le dije que no. Con respeto, porque respeto le tengo, y usted debería tenerle también: es serio, y los serios escasean. Pero le dije que no. Él es el final. Yo soy la *compañía* en el final. No es el mismo puesto, escribana. No está ni en el mismo edificio.
+—Qué bueno.
 
-—¿Y él qué dijo?
+Bajó otro escalón. Otro. Naya bajaba a su lado, de espaldas, sin tocarlo, con las manos abiertas como se acompaña a un viejo que no quiere que lo sostengan. Cruzaron así el tercer patio. Él se achicaba al andar. No era que se gastara: se recogía, como se recoge un lienzo mojado. En la puerta del segundo ya era del tamaño de un hombre acostado.
 
-—Se me quedó viendo un rato largo, como pesándome. Y ya que me pesó dijo: "Vas a durar, muchacha. Los que acompañan duran más que los que prometen." Y se fue. —Me miró de lado, con un brillo joven—. ¿Es cierto eso que dijo?
+Entonces salió el sol.
 
-Miré su altar, las flores frescas a las seis de la mañana, la señora de la Merced, el trailero, la madre de la azotea, el muchacho de la sudadera marcando "amá, aquí sigo". Miré siete mil páginas de promesas cerradas en mi bolsa, y a la única de arriba que conozco cuyo oficio entero cabe en una silla de plástico ocupada.
+Pasó el muro como todas las mañanas. El redondo, limpio, entero, subiendo por donde subía. Le dio de lleno a lo que estaba en el suelo, y lo que estaba en el suelo no se encendió. Hizo sombra. Una sombra chica, sobre la losa.
 
-—En mi archivo —le dije— es lo más cierto que hay.
+Él alzó hacia arriba lo que en él era cara.
 
-Me acompañó a buscar taxi, porque es de las que acompañan hasta la banqueta. El chofer que paró traía su imagen chiquita colgada del retrovisor, junto a un rosario y un pino de olor. La miró a ella —una muchacha de chamarra a las seis de la mañana— sin reconocerla, y le dijo: "¿La llevo, jefa?" Y ella se rio, y le dijo que no, que ella se iba caminando, que llevara a la señora con cuidado.
+—Ese no soy yo —dijo, despacio—. ¿Verdad? Nunca fui ese.
 
-—Siempre con cuidado, jefe —le dijo, cerrándome la puerta—. Lleva usted a una que escribe. Esas son las que nos hacen durar.
+—No.
+
+—Él me cantaba mirándolo. Yo creía que era por la costumbre. —Se quedó un momento así—. Ese ni se enteró.
+
+Volvió a ver lo otro. Naya lo supo antes de que hablara, porque se encogió de golpe, entero, y se pegó a la losa.
+
+—Ahí está. Ya está aquí. Ya casi no hay patio.
+
+—Dígame qué ve.
+
+—Lo mismo. Oscuro. Apretado. El golpe. —Hablaba a tirones—. Hay gritos. Una que grita, cerca, encima, por todos lados. Me empujan. No quiero. No quiero ir, dile que no, diles.
+
+—No hay a quién.
+
+—¡Entonces quédate!
+
+—Aquí estoy. —Se hincó. La losa estaba fría—. No me voy a ir. Mire: me senté.
+
+Él temblaba. No tenía con qué agarrarse y se agarraba al suelo.
+
+—La boca —dijo ella. Lo había pensado toda la noche, en la rampa, en la calle, sin saber si servía—. La que va a tener. Mírela bien. ¿Es un punto?
+
+—¿Qué?
+
+—Los de las mesas tienen la boca como un punto. Por eso no les entra nada. Usted los ha visto todos los días. Mire la suya y dígame.
+
+Tardó. Le costaba mirar hacia allá.
+
+—No —dijo—. No es un punto. Es grande. Es más grande que la cara. Está abierta.
+
+—¿Hace ruido?
+
+—Grita. Soy yo el que grita. —Había asombro debajo del pánico—. Yo nunca he gritado.
+
+—Los de las mesas no hacen ruido. Ninguno. —Naya respiró lo que pudo—. Entonces no es eso. No va a ser de esos.
+
+—¿Qué voy a ser?
+
+—No sé. Algo con hambre de la que se quita.
+
+—¿Se quita?
+
+—Con pan. Con leche. Yo tengo de esa todos los días.
+
+Él se quedó quieto. No calmado: quieto, como el que oye pasos y no sabe todavía de quién son.
+
+—Hay una cuerda —dijo al rato—. Cuelga de arriba. Alguien se agarra de ella con las dos manos. Y hay otra, grande, enfrente. Muy ancha. Tiene los dedos cortos.
+
+A Naya se le fue el aire. No dijo nada. Se mordió la boca por dentro para no decir nada.
+
+—Habla todo el tiempo —siguió él—. No le entiendo. No está enojada. —Y después, chiquito—: Tengo miedo.
+
+—Ya sé.
+
+—Tú te has muerto. Se te nota. Lo traes encima como el polvo de un camino.
+
+—Una vez, que me acuerde. —No lo había dicho nunca en voz alta—. Estaba vieja. Había nueve vigas. No dolió; fue como cuando se acaba el renglón al borde del barro. Y luego hubo un cuarto apretado, digo yo, porque aquí estoy, pero de ese no me acuerdo. Nadie se acuerda.
+
+—¿No te acuerdas de nada?
+
+—De mi padre, que subía una escalera a ciegas para ver por qué gritaba yo.
+
+Él lo pensó. Había llegado, arrastrándose sin darse cuenta, junto a la pila de piedra del segundo patio, la del agua para las manos de los servidores. Nadie la había cambiado en seis días. Tenía tierra en el fondo y una hoja flotando.
+
+Se arrimó a ella. Ya no era más grande que un muchacho echado.
+
+—De mí no se va a acordar nadie —dijo—. A él sí. Lo van a picar de las paredes, pero se van a acordar. A mí me van a confundir con el de arriba, que sigue saliendo. —Buscó—. ¿Alguien se va a acordar de mí con cariño? No de lo que me hicieron. De mí. De lo poco que era.
+
+Naya tenía el tiesto en el cinto. El mismo, liso, de hacía un día. Lo sacó. Sacó el clavo.
+
+—¿Cómo le decían los que metían los pies?
+
+—No me decían. Decían «ah».
+
+—¿Y antes de eso? ¿Qué veían, antes de meterlos?
+
+—El agua. Con el sol encima. Movida. —Casi no se le oía—. Eso.
+
+Apoyó el barro cocido en la rodilla. La mano no le tembló. Rayó despacio, hondo, con las cuñas de ahora usadas por el sonido, como en todos los otros: palabras de la calle de Egipto, de las que dice un pescador.
+
+Arriba, donde iba el apodo, puso lo que él había dicho. No un nombre. No un título. Lo que se veía desde la orilla.
+
+En medio, donde iba lo que se pide, estuvo un rato con el clavo en el aire. Luego puso otra cosa.
+
+Abajo, su nombre. El corto.
+
+—Léemelo —dijo él.
+
+—«La luz sobre el agua. Gracias. Naya.»
+
+—No pide nada.
+
+—No.
+
+—¿Eso soy?
+
+—Eso era. Antes de la casa. —Se le quebró la voz y la dejó quebrarse—. Yo llegué a esta tierra a los cinco años, sin madre, sin entender una palabra. Me sentaban junto a un estanque. A media mañana metía los pies. No sabía a quién darle las gracias.
+
+Él no contestó. Estaba mirando el tiesto, o hacia el tiesto.
+
+Naya se levantó. Le tronaron las rodillas. Se inclinó sobre la pila y metió el brazo hasta el codo, y dejó el pedazo de barro en el fondo, entre la tierra, con las rayas hacia arriba. El sol había llegado al borde de la piedra. Bajó por dentro. Tocó el agua.
+
+Lo que había junto a la pila se movió por última vez. No se arrastró: se fue hacia allá, como se va el agua hacia lo bajo. Cupo. Era del tamaño de lo que cabe en dos manos juntas.
+
+El agua agarró luz.
+
+No fue mucho. Fue lo que hace cualquier agua cuando le da el sol y alguien la ha movido: un temblor claro, y en el techo del pórtico, encima de la cabeza de Naya, unas manchas vivas que iban y venían. Eran pocas. Se parecían a otras que ella había visto irse sobre un muro.
+
+—Está tibia —dijo la voz, desde muy cerca y muy bajo—. Ya no veo lo oscuro. Hay una raya. Arriba. Entra por un hueco del techo.
+
+—¿Le da miedo?
+
+—No sé. —Una pausa—. Es poca. Es como yo era.
+
+Las manchas del techo se aquietaron. El agua se quedó lisa, con su hoja.
+
+Naya esperó. Esperó mucho, con el brazo mojado escurriéndole por el vestido. No pasó nada más. No hubo trueno ni frío, ni se oscureció el patio. Era una pila de piedra con agua de seis días, al sol, y en el fondo un tiesto.
+
+No le dolía la ceja. Se tocó el labio y lo tenía seco.
+
+Metió la mano otra vez. No para sacar nada.
+
+—Ah —dijo. Le salió solo.
+
+Se sentó en el suelo, contra la pila, y lloró como no había llorado por su padre, porque entonces había que contar y que correr. Lloró con hipo y con tos, todo revuelto. Cuando se le acabó, el sol ya calentaba la losa y por la puerta abierta entraba el ruido de una ciudad que no sabía qué hacer con el día.
+
+La aldea estaba a media hora larga. Tardó el doble. Tuvo que sentarse tres veces en el camino del farallón, y la última no estuvo segura de levantarse.
+
+Las mujeres no cocinaban en los umbrales. Estaban en la calle, juntas, hablando bajo; los hombres no habían subido a las tumbas. Muerto el dueño, nadie sabía para quién se picaba la piedra. En la cuarta calle había una barca de junco puesta a secar contra una pared, todavía goteando.
+
+La casa de Ipu tenía la puerta abierta y nadie en el banco. Del fondo no venía ningún grito. Venía una voz de comadre, cansada, que hablaba sin parar.
+
+Naya se detuvo en la puerta de la cocina.
+
+Había una mujer joven tendida en la estera del rincón, blanca, con los ojos cerrados y el pelo pegado a la frente. Respiraba. De la viga colgaba la soga, todavía meciéndose. Entre los dos ladrillos el suelo era suelo. En el borde de su jarrita, la Grande tenía un ojo abierto y las patas recogidas, y miraba hacia el centro del cuarto con una atención que Naya no le había visto ni en las noches malas.
+
+Ipu estaba de pie en medio, con el vestido de la orilla todavía mojado hasta las rodillas y los brazos untados de aceite. Traía un bulto en un lienzo.
+
+—Me la hallé pujando en mi puerta cuando volví del río —dijo, sin volverse; le conocía los pasos—. No me dio tiempo ni de lavarme. Vino solo. Yo nada más puse las manos.
+
+Naya no podía hablar.
+
+—Es varón. Y es raro. —La partera lo meció un poco, frunciendo la frente—. No ha llorado. Gritó una vez, al salir, fuerte, como para avisar, y se calló. No está morado, respira bien, agarra. Nada más no llora.
+
+Por la mitad abierta del techo, la del humo, entraba a esa hora una raya de sol. Caía sesgada, con su polvo, sobre el horno y sobre el hombro de Ipu.
+
+—Y no cierra los ojos —dijo la partera—. Ven a ver. Desde que salió está así.
+
+El niño tenía la cara vuelta hacia la raya. Había sacado un brazo del lienzo y lo estiraba hacia arriba, despacio, con la mano abierta.

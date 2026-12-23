@@ -1,63 +1,117 @@
-# 13. El fin de los templos
+# 13. La princesa
 
-Del registro. Alejandría, año 391.
+Nueve mañanas sin carro.
 
-De todos los dioses que he inscrito, Serapis fue el único que sabía lo que era, y esa lucidez le costó y le sirvió a partes iguales.
+Mahu las contó al pie de la rampa del palacio del norte, donde seguía formando a sus hombres antes del alba aunque nadie se lo hubiera mandado. Ya no eran veinte. Eran quince: tres con calentura, dos en el desierto. Los quince miraban la puerta y la puerta no se abría. Cuando la primera raya de luz asomaba detrás del farallón, él decía «ya» y los mandaba a sus calles. Luego se quedaba un momento solo, con la cara levantada, por si alguien allá arriba llevaba la cuenta de quién había venido.
 
-Lo fabricaron. No lo digo como insulto: lo digo como consta. Cuando el primer Ptolomeo heredó Egipto de las guerras de Alejandro, se encontró con un problema administrativo del tamaño de dos civilizaciones: griegos y egipcios en la misma ciudad, cada quien con sus dioses, y ninguna gana de compartir altar. Y el rey hizo lo que hacen los reyes buenos para los asuntos prácticos: convocó comisión. Un sacerdote egipcio, un teólogo griego de la familia de los Eumólpidas, expertos, presupuesto. De ahí salió Serapis: barba griega, modales de Zeus, oficio de Osiris, un cesto de grano en la cabeza para que el pueblo entendiera que el asunto era la abundancia. Un dios de diseño, hecho para unificar el mercado.
+La segunda princesa duró seis días. No llegó al noveno. La noche en que se acabó, el grito de las mujeres salió del palacio y bajó por el Camino Real de azotea en azotea, y los perros de toda la ciudad les contestaron hasta el amanecer.
 
-Yo fui a inscribirlo con más curiosidad que respeto, lo confieso aquí donde no puedo mentir. Salí dos horas después con el respeto multiplicado y la curiosidad intacta, que es la mejor proporción que conozco.
+La décima mañana la puerta se abrió.
 
-Porque Serapis *sabía*. Firmó mi libro y me dijo, con una franqueza que ningún dios nacido de la tierra se habría permitido:
+No salió el carro. Salió el rey, a pie, descalzo, sin corona, con un paño blanco atado a la cabeza. Detrás venía la reina. Detrás de la reina, las hijas que quedaban, y una nodriza con una criatura de pecho en brazos. Nadie cantaba. Nadie llevaba sistros.
 
-—Los dos somos artesanías, escribana. A ti te hizo una comisión de dioses; a mí, una comisión de hombres. La diferencia es que yo no me hago ilusiones sobre mi origen, y eso, vas a ver, es una ventaja teológica.
+Mahu abrió a sus quince a los dos lados y echó a andar junto al hombro derecho del rey, donde otras veces iba la rueda.
 
-Y lo fue. Mientras los dioses viejos administraban su decadencia con la dignidad ciega de la aristocracia, Serapis administró su éxito como el empresario que era: templos filiales, sucursales del culto, milagros de sanación con horario. Su casa matriz, el Serapeo de Alejandría, llegó a ser de las cosas más grandes que la fe ha construido: una acrópolis artificial sobre cien escalones, con biblioteca propia —la hija de la grande—, y el dios adentro, colosal, de maderas preciosas y metales, con esa técnica de los artesanos alejandrinos que hacía que los ojos parecieran seguirte. Los seguían. Ahí vivía. Un dios de diseño entiende que la imagen no es su retrato: es su domicilio.
+Fue la carrera más lenta de su vida. Tres mil pasos hasta el centro, y los contó todos. El rey caminaba como camina uno al que le han pegado en el vientre: doblado, una mano en la cabeza, la otra colgando. De cerca olía a cuarto cerrado. Mahu no lo había tenido nunca tan cerca tanto rato, y no supo qué hacer con los ojos. Se los puso en las azoteas, que era su trabajo. Había gente en todas. Nadie gritó el nombre del rey. Lo miraban pasar con la boca cerrada, y detrás de cada azotea había una puerta, y él había contado esas puertas en los últimos veinte días: una de cada cuatro tenía cal.
 
-Cuando el hambre general empezó —la de después de Nicea, la lenta, la administrada—, Serapis fue de los que mejor la leyeron. Me lo dijo en su última buena década, paseando por su biblioteca:
+No fueron al Gran Templo. El rey torció hacia el pequeño, el de junto a su casa, y entró solo con la reina. Mahu se quedó en la puerta, como le tocaba.
 
-—Esto no es una guerra, Enheduanna, y los míos se equivocan preparándose para una guerra. Las guerras las gana el más fuerte. Esto es un cambio de administración. Los cambios de administración los gana el que firma el inventario. —Se detuvo frente a sus propios rollos—. Van a venir por el edificio. No por mí: por el edificio. Lo que no entra en inventario no existe para el nuevo administrador, y nosotros somos, para ellos, edificios. Deberías avisarles a los chicos: que aprendan desde ahora a no ser edificios.
+Desde ahí se veía el altar, al fondo de tres patios. El sol acababa de pasar el muro. El rey subió los escalones, alzó los brazos, y Mahu esperó el himno. Hasta tomó aire, sin darse cuenta, para la parte de los pollos en el huevo.
 
-*Que aprendan a no ser edificios.* Lo anoté esa noche. Es, de todo lo que me han dicho los de arriba en cuatro milenios, la instrucción de supervivencia más exacta, y la dio un dios fabricado por comisión.
+No hubo himno.
 
-—
+El rey dijo algo, con su voz delgada, y la voz se le fue a media palabra como una cuerda que se zafa. Lo intentó otra vez. A la tercera, lo que salió no era canto ni habla. Era el ruido que hace un hombre cuando lo han dejado solo en su casa y cree que no lo oye nadie. Mahu lo conocía. Lo había hecho él una vez, en la ciudad vieja, con la cara metida en una estera.
 
-Los decretos llegaron como llegan los decretos: primero como rumor, luego como copia, luego como soldados. El emperador Teodosio había ido cerrando la llave año tras año —prohibidos los sacrificios, prohibidas las visitas a los templos, prohibido mirar las estatuas *como quien mira a un dios*, que es la prohibición más fina y más feroz que ha redactado burócrata alguno—. En Alejandría, la cosa se calentó como se calienta todo en Alejandría: con motín. Hubo muertos de ambos lados, hubo paganos atrincherados en el Serapeo, hubo un obispo, Teófilo, que entendía de poder como Serapis entendía de comercio, y hubo, al final, la autorización imperial que todos sabían que llegaría.
+Quiso taparse los oídos. Apretó el bastón.
 
-Yo estaba en la escalinata aquel día, entre la multitud, con el libro contra el pecho. Cien escalones de gente: arriba los soldados y los monjes del obispo, abajo la ciudad entera, y en medio, el aire tenso de los finales que ya nadie puede administrar.
+Después hubo silencio, mucho. El rey seguía con los brazos en alto. La luz le daba de lleno. Y de pronto se enderezó. Bajó los brazos poco a poco, se volvió hacia la reina, y Mahu, que estaba a ciento cuarenta pasos, le vio la cara con la claridad con que se ve una vasija blanca en una repisa. Estaba mojada. Estaba tranquila. Era la cara de alguien a quien por fin le han contestado.
 
-Y pasó lo que las propias crónicas cristianas registran con orgullo, y que yo confirmo palabra por palabra porque lo vi: los soldados dudaban. Frente al coloso, hacha en mano, los hombres del imperio más poderoso del mundo dudaban, porque toda Alejandría sabía desde niña que si una mano tocaba a Serapis, la tierra se abriría y el cielo se caería a pedazos. Entonces un soldado —las crónicas no dan el nombre; yo tampoco: era un hombre con miedo, que es el nombre más común del mundo— subió por el andamio, tomó vuelo y descargó el hacha contra la mejilla del dios.
+El rey habló con la reina. La reina tardó en asentir.
 
-El golpe sonó a lo que era: madera vieja. La mejilla se desprendió, giró en el aire, cayó los cien escalones rebotando —un pedazo de cara de dios rebotando escaleras abajo, ese ruido no se me ha quitado en dieciséis siglos— y de la madera abierta salió, ante diez mil testigos, una familia de ratas que llevaba años viviendo en la cabeza de Serapis.
+La orden le llegó a Mahu al mediodía, en el puesto, por boca de un escriba del visir que no se quitó el trapo de la boca para decirla.
 
-No se abrió la tierra. No se cayó el cielo.
+Eran dos cosas. La primera era para las cuadrillas: volver a las piedras escritas de la ciudad y, donde alcanzaran, a las del país, y quitar a cincel no ya los nombres, que estaban quitados, sino la palabra misma con que se decía que eran varios. El escriba se la dibujó en el aire: tres astas con su banderín, una junto a otra. Donde hubiera tres, que quedara una o ninguna.
 
-Se cayó algo peor, y lo sentí caerse en la escalinata entera, en la respiración de diez mil personas a la vez: se cayó el *por si acaso*. Esa última moneda de la fe, la del incrédulo que igual no toca la estatua, la del converso que igual saluda de lejos al dios viejo. El por-si-acaso alimentaba a media Alejandría divina, y aquel hacha lo cortó de un tajo. He visto morir dioses de hambre y dioses de olvido; aquella tarde vi a una ciudad entera dejar de tener miedo en el mismo minuto, y no sé cómo se registra eso, y lo registro así: el silencio que siguió al golpe duró tres respiraciones y valió por un siglo de sequía.
+La segunda era para los medyay.
 
-Desarmaron el coloso el resto del día, con sierras, con sogas, con método. Repartieron los pedazos por los barrios para quemarlos en público, uno por horno, que es la liturgia exacta del inventario: no destruir el edificio, sino demostrar que era edificio.
+—El padre del rey no ha recibido a la princesa con agrado porque en su propio horizonte se le sigue dando de comer a otros —dijo el escriba. Lo traía aprendido—. En nichos. En cocinas. Debajo de las camas. El rey lo ha visto esta mañana con toda claridad. Se registran las casas, todas, empezando por las de los que labran las tumbas. Lo que se halle se rompe a la vista de la calle.
 
-A Serapis lo encontré esa noche en el puerto, sentado en un noray, del tamaño de un estibador cansado. Miraba arder, a lo lejos, uno de sus pedazos.
+—¿Todas?
 
-—No me mires con duelo, escribana, que me lo sé de memoria —me dijo—. Tenían razón en todo, ¿sabes? Era madera. Siempre fue madera. Yo estuve en la comisión, conocí al carpintero, un hombre excelente, le gustaba el vino de Quíos. —Se encogió de hombros—. El error de ellos no es de hecho, es de inventario: creen que demostrando la madera me demostraron a mí. Yo no vivía *en* la madera, vivía en el por-si-acaso. Y eso sí me lo quemaron hoy. Eso no se restaura.
+—Empezando por esas.
 
-—¿Cuánto te queda? —le pregunté, porque a él se le podía preguntar así, entre profesionales.
+Mahu dijo que sí. Cuando el escriba se fue, se quedó sentado en el banco con el bastón entre las rodillas.
 
-—Poco y malo. —Sonrió con la mejilla entera, él sí—. Me quedan los chistes. ¿Sabes que ya anda uno en los mercados? Que dentro de mi cabeza había ratas, y que por eso los oráculos salían roñosos. Es bueno. Me lo inventaron los mismos que ayer me traían a sus hijos enfermos. —Miró el fuego lejano—. El chiste es la última renta de un dios, Enheduanna. Se cobra en cobre, pero se cobra. Cuando ya ni se burlen, entonces sí, vas cerrando mi página.
+Lo entendía. Eso era lo malo. No sabía si el padre del rey miraba adentro de las cocinas; nunca le había parecido que mirara tan de cerca. Pero entendía al hombre. Cuando se le murió la suya, él se pasó dos días enteros cambiándole las palmas a un techo que no goteaba. Uno tiene que hacer algo con las manos. El rey tenía un país en las manos.
 
-Le duró el cobre veinte años. Su página se cerró una tarde de invierno, sola, bajo mi mano, mientras yo copiaba a Homero de encargo, y en el mercado de al lado ya nadie se acordaba del chiste.
+Y era orden. Con una ciudad llena de cal, de muertos sin contar y de panes pudriéndose en las mesas, una orden era por lo menos una cosa que se podía cumplir de principio a fin.
 
-—
+—¿Vamos a romper monos de barro, hijo? —dijo una voz desde el fondo.
 
-Los años que siguieron al Serapeo los pasé haciendo el censo de la clausura, y lo hice con una guía de viaje bajo el brazo, y quiero dejar constancia del libro y de su autor, porque mi gremio paga sus deudas: dos siglos antes de los decretos, un viajero griego de nombre Pausanias había recorrido su propia tierra apuntándolo todo — cada templo, cada imagen, quién la talló, qué fiesta le hacían, qué contaba el sacristán del pueblo—. Los estudiosos de ustedes lo usan para excavar. Yo lo usé para enterrar. Fui con su libro por los caminos de Grecia cotejando su presente contra el mío: donde él anotó procesiones encontré cardos; donde él escuchó al oráculo, el viento hacía el ruido que hace en las cosas huecas. Ya en su tiempo, que conste, el viajero había visto venir la seca — anota santuarios sin techo, oráculos callados, aldeas donde solo quedaba el nombre del dios como se queda una mancha en la pared cuando descuelgan el cuadro—, y aun así apuntó todo, con esa piedad de los inventarios hechos a tiempo. En cada ruina yo abría su página y la mía, la descripción y el acta, la casa viva y la casa barrida, y a la tercera o cuarta vez entendí qué libro era en realidad el suyo, y por qué me temblaban las manos al cargarlo: el viajero del crepúsculo había levantado, sin saberlo, el registro de los domicilios, como yo llevaba el de los inquilinos. Entre los dos libros cabía todo lo perdido. Ningún par de libros debería poder decir eso, y lo digo yo, que soy uno de los dos.
+Nebamón estaba donde llevaba un año: detrás de la reja de palos, con las piernas cruzadas. El visir no lo había reclamado nunca y Mahu no se lo había recordado. Con el tiempo le habían metido una tinaja, y ahora el viejo le hacía la cerveza al puesto. No le salía mal.
 
-La estación más dura de aquel censo fue Eleusis, y la registro aparte porque en Eleusis aprendí la excepción de la ley que todavía no sabía que iba a escribir. Durante mil ochocientos años, en ese pueblo junto al mar, se celebraron los misterios: la iniciación más antigua y más honrada del mundo griego, la de la Madre y la Muchacha, la del grano que baja y vuelve. Emperadores hicieron fila para iniciarse. Y su contenido —lo que se veía en la noche del telesterion, lo que hacía volver a la gente distinta— jamás se escribió. Ni una línea en dieciocho siglos: el secreto mejor guardado de la especie, sostenido por juramento, generación tras generación, y yo doy fe de que se sostuvo, porque ni a mí me lo dijeron, y eso que ofrecí inscripción dos veces. Cuando los godos del norte bajaron sobre Grecia, cinco años después del Serapeo, con hombres de negro caminando entre sus columnas —eso lo dejó escrito un sabio pagano de la época; búsquenlo—, el santuario ardió, y ya no se reconstruyó, y el último hierofante legítimo había profetizado, dicen sus propios círculos, que vería con sus ojos el fin de los misterios. Los vio.
+—Tú cállate.
 
-Y aquí la excepción, que me costó siglos formular: a los dioses contados los sostiene el relato — esa ley la escribiría yo mil años después en Florencia—. Pero lo que nunca se contó no tiene segunda vida. De Zeus quedan los poemas; de Afrodita, los mármoles; hasta de Pan quedó la palabra pánico, cobrando renta en cada susto. De la noche del telesterion no queda nada que calentar: el secreto se murió entero, con el último que lo juró, y su hueco en el mundo no es como los otros huecos, que tienen forma de lo que falta. Este no tiene forma. Los estudiosos de ustedes llevan siglos intentando reconstruir qué se veía en esa noche, y fracasan con elegancia, y yo los leo fracasar sabiendo lo que sé: que el silencio absoluto es la única muerte completa que existe, y que Grecia, que le contó todo al mundo, se guardó exactamente una cosa, y esa es la única que perdió de verdad. Desde Eleusis lo digo así en mi gremio: contar es un seguro de vida. El que no quiera segunda vida, que no cuente. Pero que lo decida sabiendo.
+—Yo me callo. Tú cuenta bien los pedazos.
 
-De aquel censo me quedó, además, una espina que quiero asentar porque explica algo de mí que este cuaderno necesita. En Atenas ya no estaba la grande: la Pártenos de oro y marfil, la de Fidias, la que fue durante ocho siglos el cuerpo más famoso que un dios haya habitado, se la habían llevado los nuevos administradores a su capital nueva, como pieza de colección, que es el destino fino de los inventariados. La rastreé por oficio durante años: consta que estuvo en Constantinopla, exhibida entre otras obras maestras cautivas, admirada por gente que ya no le debía nada. Y después — busquen ustedes en sus fuentes, que yo busqué en las mías y en las de ustedes—: nada. Ni incendio con fecha, ni saqueo con culpable, ni destrucción con decreto. Los archivos, simplemente, dejan de mencionarla. En algún punto de los siglos, el cuerpo de la diosa que presidió el Partenón sale de la última lista y no entra en ninguna otra, y ese silencio administrativo es todo su final. La diosa, aclaro, ya estaba en mis páginas cerradas; hablo del cuerpo, del domicilio famoso, y hablo de él porque ahí aprendí cuál es el género de muerte que mi gremio no puede perdonar ni perdonarse: no la muerte violenta, ni la temprana, ni la injusta. La muerte *sin mención*. Salir de las listas. Que el mundo no te destruya: que te deje de escribir. Todo lo que hice después —cada acta, cada injerto, cada renglón de este cuaderno— se puede leer como una guerra de una sola escribana contra ese género. Y si alguien quiere saber por qué mi propia entrada final me importó tanto, que vuelva a este párrafo: yo vi lo que le pasa a lo más hermoso del mundo cuando nadie le escribe el final.
+Mahu no le contestó. Al viejo le debía una piedra en la sandalia que no se le había salido en un año. *Debajo del sol.* Había pensado que lo sabría el día que se abriera la nave. Se abrió, con la palabra del rey, con lámparas, con el Padre del Dios y el sumo sacerdote de testigos. Él contó veintiocho bultos. Hizo descoser tres. Madera pelada, con los ojos huecos, esperando horno. La cuenta salió entera y a él no le quedó nada que decir.
 
-Eso fue el año 391 y su década: no una batalla, un inventario. De los miles de mi libro, los que sobrevivieron aquel siglo fueron exactamente los que entendieron a tiempo la instrucción del fabricado: los que supieron dejar de ser edificios. Los chicos, los domésticos, los que cupieron en una costumbre: en encender la estufa del triste, en bendecir el umbral, en el golpecito del albañil sobre el tabique asentado. La lumbre y el ladrillo les ganaron a los colosos, y ningún teólogo de arriba o de abajo lo tiene todavía en sus manuales.
+Tampoco hubo más muertos con barro. Tres, y se acabó, como una fiebre.
 
-Y quedó, de aquella tarde de la escalinata, mi anotación de trabajo, que releo cada vez que este siglo me presume alguna demolición:
+Una cuenta que sale entera debería dejarlo a uno dormir.
 
-*Al dios no lo mató el hacha. Lo mató la falta de temblor.*
+La aldea de los trabajadores tenía una sola puerta. Puso ahí a Ineni con cuatro, y entró con los otros diez y dos cestos.
+
+Setenta y tantas casas, todas iguales. En nueve había cal. Mandó que esas se saltaran; no por lástima, sino porque le quedaban quince hombres. En las demás entraron de dos en dos.
+
+No hubo que buscar mucho. Estaban donde había dicho el escriba: en un hueco de la pared de la cocina, en una repisa sobre la cama, pintados en el muro del primer cuarto. Un enano barbón de piernas chuecas, con la lengua de fuera. Una hembra de río con la panza salida. Eran de barro cocido, de loza, de madera; algunos no más grandes que un dedo. Sus hombres los sacaban en los cestos y los vaciaban frente a la puerta de la aldea, donde Ineni tenía un mazo de cantero. Los pintados se raspaban con el puño del bastón.
+
+La gente salió a la calle y no dijo nada. Eso ya lo había visto en el sótano del cervecero: que no lo odiaran. Una vieja le entregó el suyo en la mano, envuelto en un trapo, y le pidió que el trapo se lo devolviera. Un niño preguntó si al enano le iba a doler. El padre le tapó la boca.
+
+Mahu llevaba la cuenta. Treinta y una figuras. Cuarenta. Cincuenta y dos.
+
+La última casa de la cuarta calle tenía gente en el banco de la entrada: una mujer preñada, un hombre con un brazo en cabestrillo. No se levantaron. Del fondo salió la dueña, secándose las manos, y ocupó la puerta del segundo cuarto de lado a lado.
+
+Era la partera. La conocía de nombre, como la conocía media ciudad. Enorme, vieja, con un pañuelo en la cabeza y los brazos de un cargador.
+
+—Ya sé a qué vienes —dijo Ipu—. Está en la cocina. Pasa tú; a esos dos déjamelos afuera, que traen los pies sucios y tengo una recién parida.
+
+Mahu les hizo una seña a los dos y pasó.
+
+En la cocina había un horno, tres jarras, manojos de hierba en las vigas. En un rincón, sobre una estera, dormía una mujer joven con una criatura encima; tenía en el pecho las manchas viejas de la calentura, ya pardas. Y junto a las jarras, moliendo algo en un cuenco, estaba la hija del intérprete.
+
+No la veía desde hacía meses. Estaba más flaca. Ella alzó los ojos, lo reconoció, y no bajó la cabeza como otras veces. Tampoco lo miró a él mucho rato. Miró la pared del fondo.
+
+El nicho estaba a la altura del pecho, encalado, con una cortina de trapo recogida. Adentro había una figura de barro del tamaño de una hogaza: la hembra de río, de pie, pintada de un azul que casi no quedaba. Tenía delante dos jarritas de cerveza. Las dos llenas.
+
+—Con esa han nacido en esta cocina más niños de los que tú tienes en tu lista —dijo Ipu a su espalda. No alzaba la voz—. Llévatela. Nada más no me la rompas aquí, que esta acaba de dormirse y la otra lleva diez días pagando por ella.
+
+—¿Qué otra?
+
+La partera no contestó.
+
+Mahu metió la mano en el nicho. La figura pesaba lo que pesa un pan. Tenía la panza lisa y brillante, sin pintura, gastada por los dedos: muchos dedos, durante muchos años, siempre en el mismo sitio. La reconoció por eso y no por la cara. En la ciudad vieja, su mujer había comprado una igual a un alfarero del mercado, más chica, cuando ya no pudo esconder la barriga. La puso junto a la cama. Le sobaba la panza con el pulgar todas las noches, y se reía de él porque él no quería.
+
+No sirvió de nada. La criatura vino muerta y ella se fue detrás, antes de que amaneciera. Él pagó el recado a un hombre rapado. La figura la tiró al río.
+
+Por eso mismo no entendió lo que le pasaba en la mano, que no acababa de cerrarse.
+
+Se volvió. La muchacha ya no miraba la figura. Miraba el nicho vacío, o un poco arriba del nicho, con la cara de quien ve que a una persona vieja le quitan la silla. Tenía una gota de sangre en el labio. Eso lo apuntó aparte, junto a la otra sangre, la de hacía un año.
+
+—Jefe —dijo uno de los suyos desde el primer cuarto—. ¿La saco yo?
+
+—Yo la llevo.
+
+Salió con ella contra el pecho. La calle entera lo miró pasar. No corrió ni se detuvo.
+
+Frente a la puerta de la aldea había un montón que le llegaba a la rodilla. Tiestos, loza azul, astillas. Media cara de enano con la lengua de fuera. Ineni se limpiaba el sudor con el antebrazo y tenía el mazo apoyado en el pie.
+
+—Cincuenta y tres con esa —dijo—. Póngala ahí, jefe, y nos vamos antes de que se haga noche.
+
+Mahu miró el montón. Miró el mazo.
+
+—Cincuenta y tres —dijo—. Apúntala rota.
+
+Ineni no preguntaba. Tampoco esa vez.
+
+Mahu desató la bolsa del cinto. Adentro seguían los veintitrés amuletos del sótano, que en un año nadie le había pedido. Hizo sitio entre ellos, metió la figura de pie, para que no se le despostillara la cabeza, y apretó el nudo.

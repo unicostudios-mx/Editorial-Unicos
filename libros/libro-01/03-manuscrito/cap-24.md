@@ -1,61 +1,187 @@
-# 24. La comprensión
+# 24. La casa del norte
 
-Enterramos al Lar un sábado, con el nombre que usaba este siglo —Lorenzo Custodio; nunca fue hombre de esconderse lejos de sí— y una mentira piadosa que la vecindad aceptó llorando: un infarto, en su silla, cuidando. La mentira era técnicamente falsa y verdadera en todo lo demás, que es la mejor clase de mentira piadosa. Fue toda la vecindad, y los del edificio de al lado, y tres generaciones de niños ya crecidos a los que el viejo les había guardado secretos, balones y llegadas tarde. Alguien, sin ponerse de acuerdo con nadie, le puso en el cajón un manojo de llaves. Doy fe de que ningún muerto ha viajado mejor equipado.
+Henut no compró lino esa tarde. Pasó por la calle de los extranjeros con el cesto vacío, se detuvo a amarrarse una sandalia frente a la puerta donde ya no vivía nadie, y dijo sin alzar la cara:
 
-Esa misma tarde, Valeria puso mi mesa de costura como pone ella el mundo cuando el mundo la desborda: en columnas.
+—Al embarcadero de la piedra cuando salga la primera estrella. Sola.
 
-—Método —dijo—. Se acabó el ir detrás. Vamos a leer tu libro como lo que es: el documento central del caso. Reglas primero. Dímelas todas, tal como te las dijeron, y luego dime todo lo que has visto que las reglas *hagan*, aunque nadie te lo haya dicho. En cuatro mil años tiene que haber diferencia entre el contrato y la conducta.
+En cinco años nunca le había dicho más de diez palabras seguidas. Naya le contaba lo que hallaba el policía, que desde hacía mucho era nada; la camarera oía, pagaba un lienzo que no se llevaba, y se iba. La reina no había vuelto a mandarla llamar desde la noche del aguamanil.
 
-La diferencia entre el contrato y la conducta. Escriban esa frase los que estudien cómo piensa esta mujer.
+Fue. La barca era de dos remos, la misma u otra igual. Esta vez no fueron hacia el centro: se dejaron llevar por la corriente, pegados a los carrizos, más allá del palacio del norte y de sus antorchas, hasta donde el farallón se le echa encima al río y la ciudad se acaba. Ahí había un muro largo, sin ventanas, que entraba al agua. Naya lo había visto cien veces desde el camino del corral, yendo con Meryt a dejar pan, y siempre había pensado que era un granero.
 
-—El contrato fueron tres leyes —dije—. Me las dijo Inanna en el llano de sal. Uno: nadie miente ante el libro. Dos: yo no muero mientras esté abierto, y no puedo destruirlo. Tres: estar inscrito es estar atestiguado; el libro cuenta como el último creyente de cada nombre.
+Tenía una puerta al ras del agua. Un guardia de banda azul les alumbró los pies.
 
-—¿Y la conducta?
+Adentro había un jardín.
 
-—Con los siglos aprendí dos más que nadie me dijo. Las anoté como leyes cuarta y quinta, por orden de descubrimiento. —Fui por mis notas, aunque me las sé; los rituales importan—. La cuarta la aprendí tarde y mal, y la confirmó Tláloc en el monte: si la escribana declara cerrado el libro, la tercera ley se va apagando. No de golpe: página por página, *en el orden de la costura*, como una vela que se consume. El testimonio del libro deja de contar, primero para el cosido más antiguo, luego para el siguiente. Los que aún tienen creyentes vivos casi no lo notan. Los que dependían de mi página como último sostén... —no terminé la frase. Kulla. La frase era Kulla.
+No era grande. Pero alguien había plantado con terquedad en aquella lengua de tierra: granados, un sicomoro joven, una parra, y en un rincón, amarrado a una estaca para que el viento no lo doblara, un arbolito de hoja gris que en Egipto no se daba. Naya lo conoció por el olor. Lo había tenido delante de niña, en una maceta, junto a un estanque.
 
-—¿Y la quinta?
+Se le aflojaron las rodillas antes de saber por qué.
 
-—La quinta la aprendí este mes: cerrado el libro, las páginas se pueden arrancar. Abierto, el libro se defiende; lo vi rechazar el fuego de un templo. Cerrado, es un libro. Un libro viejo con siete mil muertos y seis vivos, en la caja fuerte de una restauradora que se creía cansada.
+—Esa es de tu tierra —dijo la reina—. No crece. Lleva cinco años del mismo tamaño y no se deja morir.
 
-Valeria escribió las cinco en su columna, despacio, y luego hizo lo que hace: se quedó mirando el conjunto hasta que el conjunto habló.
+Estaba sentada en un poyo, bajo la parra, sin corona, con un manto oscuro. A la luz de una sola lámpara se le veían más las dos arrugas. Con ella no había nadie, ni guardia ni camarera; Henut se había quedado en la puerta del agua.
 
-—Entonces el asesino no está matando a nadie, técnicamente —dijo—. Está ejecutando una sentencia que ya corre desde 1915. La cuarta ley apaga en orden; él arranca en orden. No elige a sus víctimas: *no puede* elegirlas. El orden lo elegiste tú hace siglos, con hilo y aguja, sin saber que cosías una fila de fusilamiento. —Levantó la vista—. Perdón.
+Naya se echó al suelo. Esta vez era tierra.
 
-—No pidas perdón por ser exacta. Es lo que te traje a hacer.
+—Levántate. Sigo sin poder hablarle a una espalda. —La reina esperó—. Te voy a enseñar algo que solo saben cuatro personas, y dos son mudos de nacimiento, que por eso los escogí. Después te voy a pedir una cosa. No grites.
 
-—Bien. Entonces la pregunta de la vecindad sigue viva: ¿por qué la prisa? Si la vela se consume sola, ¿quién apura una vela? —Golpeteó la libreta con la pluma—. Salvo que la vela pueda apagarse... no: salvo que la vela pueda *dejar de consumirse*. Edna: ¿la cuarta ley es reversible? Si cerrar apaga, ¿reabrir enciende?
+Volvió la cabeza hacia la casa, que era de un solo piso, con una celosía.
 
-Y ahí estaba. Tan simple que dolía. Cuatro mil años de oficio y necesité a una mortal de treinta y ocho para hacerle a mi condena la pregunta obvia.
+—Sal —dijo—. Es ella.
 
-—No lo sé —dije—. Nunca lo he intentado. Cerré una vez, hace ciento once años, y no he vuelto a...
+La puerta tardó en abrirse.
 
-Me detuve. Porque las piezas, todas, se estaban sentando juntas por primera vez, y la mesa de costura se volvió, un momento, el llano de sal: la vi entera.
+Naya había pensado en ese momento durante cinco años sin creer en él. La había pensado muerta, casi siempre; echada al río, o en una arena sin piedras. A veces viva, lejos, en un carro hacia el norte. Nunca así: una mujer en el umbral de una casa chica, con una túnica de criada y el pelo, que antes llevaba en trenzas de reina, cortado a la altura de la nuca y con canas. Había engordado. Tenía los brazos tostados de trabajar la tierra. Se agarraba al marco con una mano.
 
-—Por eso la prisa —dije despacio—. No corre contra el tiempo. Corre contra *mí*. Contra el día en que yo entendiera lo que tú acabas de entender en una tarde. Si el libro abierto se defiende, reabrirlo detiene los arrancamientos. Si la cuarta ley es reversible, reabrirlo detiene el apagado. Él necesita terminar la fila antes de que a la escribana se le ocurra volver a ser la escribana. —Miré a Val—. Lleva un siglo sabiendo que el libro está cerrado. Pudo empezar a arrancar hace décadas. Empezó *ahora*. ¿Qué cambió ahora?
+—A ver —dijo la mujer, en hurrita, con una voz que quería ser de regaño y no pudo—. Dime cómo se llama aquel.
 
-—Ahora abriste la caja —dijo Val, muy quieta—. Kulla apareció en el cemento y tú abriste la caja fuerte por primera vez en ciento once años. —Pasó las hojas de su libreta hacia atrás, buscando la cronología, y la encontró, y la vi palidecer—. No, espera. El orden fue al revés. Primero mataron a Kulla. *Después* abriste la caja. Edna: él no empezó porque tú despertaras.
+Señalaba el sicomoro.
 
-—Empezó para despertarme —dije.
+Naya dijo el nombre del árbol. En la lengua de casa, como se lo habían hecho repetir junto al estanque grande, cien veces, hasta que dejó de sonarle a piedra en la boca.
 
-El taller se quedó en silencio, con ese frío que no cambia la temperatura.
+—¿Y aquel?
 
-—El cuerpo en el cemento, a diez cuadras de aquí. Los ladrillos con el sello de Ur, que solo una persona en esta ciudad podía leer. La página en la mano. La esquina quemada con el mensaje, prendida con alfiler: *tú lo empezaste.* —Fui contando los dedos, y cada dedo pesaba—. Valeria: yo llevaba un siglo dormida y él llevaba un siglo esperando. Todo esto es correspondencia. Me está escribiendo. Un hombre que pudo trabajar en el más completo silencio está dejando recados con alfileres de mercería. La prisa no es su problema: es su *mensaje*. Quiere que yo sepa que hay prisa. Quiere que corra.
+—Granado.
 
-—¿Hacia dónde?
+—¿Y ese chaparro de la estaca?
 
-—Hacia donde corre uno cuando lee "tú lo empezaste": a deshacerlo. A reabrir. —Me levanté, fui a la ventana, miré mi calle de siempre con los ojos de antes de siempre—. Y eso solo puede querer decir dos cosas. O reabrir es inútil y él lo sabe y me quiere ver gastar la esperanza, que sería crueldad, y el señor de los recados no ha sido cruel ni una vez: ha sido *cortés*. O reabrir tiene un costo que yo no veo y él sí. Un costo que le conviene.
+No pudo. Abrió la boca y lo que le salió no fue el nombre del árbol.
 
-—Hay una tercera —dijo Val, con la voz de quien no quiere decirla—. Que reabrir sí funcione, y sí lo detenga, y él lo sepa. Y que todos estos recados sean exactamente lo que parecen: un adversario con prisa apostando a que tú tardes. No todo es ajedrez, Edna. A veces el que corre solo quiere ganar la carrera.
+—Mi señora.
 
-La miré. Miré el libro en su lino, sobre la mesa, tibio como una mano que ya no sabía de quién era. Cuatro páginas vivas: la del deva que me pidió su vela, la del fuego viejo que ya casi era recuerdo, la del señor del agua que me dijo *sube cuando lo averigües*. Y entre el Lar muerto y todos ellos, cosida con mis mejores manos, la muralla: la página donde la fila, con o sin prisa, se iba a detener, porque hay una hoja en este mundo que no se deja tocar.
+Kiya soltó el marco. Cruzó el jardín como cruza una persona que lleva mucho sin correr, y la agarró de la cara con las dos manos, fuerte, casi con coraje, mirándola de un ojo al otro.
 
-Tiempo. Tenía tiempo comprado por un silencio de diecisiete siglos. Y tenía, por primera vez en ciento once años, algo que no me atrevía a nombrar por su nombre, porque en mi gremio los nombres alimentan:
+—Estás en los huesos. ¿Quién te da de comer? ¿Por qué tienes esa nariz? ¿Qué es esa tos? —Y sin esperar—: Tu padre. ¿Tu padre sigue haciendo chistes?
 
-Tenía esperanza.
+—Mi padre está en la arena de los extranjeros. Hace tres crecidas.
 
-—Mañana en la noche —dije— voy a reabrir el Registro.
+Las manos de su señora se le quedaron quietas en los pómulos, en el mismo sitio donde se le habían quedado las de él.
 
-Debí notar que era exactamente lo que la correspondencia esperaba de mí. Pero eso lo escribo hoy, con la letra de después. Aquella noche, la escribana más vieja del mundo dobló el lino sobre su libro, le pidió a su amiga mortal que se quedara a dormir en el sillón del taller, y se permitió, durante seis horas completas, creer que las puertas que una abre se pueden simplemente volver a abrir.
+—En la lengua de aquí, las dos —dijo la reina desde el poyo—. No guardé a una mujer cinco años para que conspire en mi cara con lo primero que le traigo.
 
-Hay que haber cerrado mucho para creer eso. Yo había cerrado más que nadie.
+Kiya no se volvió.
+
+—No conspiro. Pregunto por un muerto. —Lo dijo en egipcio, alto, y luego bajó la voz de golpe—. Perdón. Ya no grito. Me lo quitaron.
+
+Se sentaron en el suelo, las dos, debajo de la planta que no crecía. Su señora no le soltaba una mano. Olía a tierra regada y a comino.
+
+Lo contó sin adornos, que nunca los tuvo. Cuando llegaron los bultos de Tebas, supo por una cantora vieja de su casa que entre ellos venía la Señora de Nínive, cosida en una estera como los demás, para el horno. Quiso despedirse. Nada más eso. Le dio un collar a uno de los que cargaban las llaves, y el hombre la llevó de noche a la última nave y le enseñó una tapa de tablas. Abajo no había un horno. Había cajas, en fila, hasta donde daba la lámpara.
+
+—La conocí por el león. Corté la cuerda con el cuchillo de la fruta. Abrí. —Apretó la mano de Naya—. Estaba ahí, con la cara de siempre. Le pedí perdón por no llevarle nada. Luego conté las otras, y entendí que aquello no era del rey, porque el rey rompe. Y me puse a pensar quién, en esta ciudad, guarda.
+
+—Y lo dijo a gritos —dijo la reina.
+
+—Se lo dije a ella. A gritos, sí. En su cuarto. —Kiya miró por fin hacia el poyo. No había cariño en esa mirada, ni lo contrario; había cinco años de la misma pared—. Le dije el nombre. Creí que iba a mandarme azotar por decirlo de quien la cargó en hombros. Me tapó la boca con su mano. Esa noche me dieron una hora para sacar lo mío.
+
+—El hombre de las llaves apareció en el río a los tres días —dijo la reina—. Sin barro; todavía no se usaba. Tú habrías sido la siguiente. Eras la única persona en Egipto que no sabía callarse y yo necesitaba que nadie te buscara. A un muerto se le busca. A un nombre picado, no.
+
+Naya miró a una y a otra.
+
+—La tablilla —dijo—. La del quiosco.
+
+—La escribí en esa hora. Arriba, que la Señora seguía entera. Abajo te puse quién la guardaba. Y que no te le acercaras nunca, ni aunque te diera pan. —Kiya frunció la frente—. ¿No lo leíste?
+
+—Lo de abajo se había deshecho. La humedad.
+
+Dijo eso y nada más. No miró el poyo. La reina tampoco se movió, pero Naya, que llevaba cinco años mirando de lado, vio pasar el pulgar por el borde del manto.
+
+Había tenido el nombre a un palmo. Lo había tenido contra el pecho una noche entera, con la grieta hacia afuera. Hizo sin querer la resta de lo que habría cambiado y la soltó a la mitad, porque del otro lado de la resta había una mesa y un pan con un solo mordisco.
+
+—Le rezo —dijo Kiya—. Cada mañana, antes de regar. Me paro en ese muro, hacia el sur, hacia donde está la nave, y le cuento qué hay de comer. No tengo más que contarle. ¿Sirve de algo?
+
+—Está de pie —dijo Naya—. Arriba de su caja, con los brazos cruzados. Tiene un león a los pies; duerme. Es la única de ahí abajo que no se ha opacado.
+
+Su señora se tapó la boca con la mano libre.
+
+—¿Está enojada?
+
+—No se sabe. Tiene la cara que usted decía.
+
+Kiya se rio. Era la risa de antes, la de corregir tiestos a punta de alfiler, y se la cortó ella misma a la mitad, por costumbre, mirando la celosía.
+
+—Ya —dijo la reina—. Ahora yo.
+
+Se inclinó hacia la lámpara.
+
+—El rey no llega a la crecida. El día que pase, el Padre del Dios va a subir a Tebas con veintiocho cajas a vender lo que yo quiero dar. No puedo acusarlo de nada; lo que hay debajo de esa nave lo sé por una mujer que no existe y por ti, que eres hija de un intérprete y dices que ves. Necesito una de dos cosas. O el rollo de un escriba del tesoro que murió con barro en la boca, que tiene cuarenta entradas con una pluma roja encima y que alguien se llevó de su repisa. O las cajas. Tú entras a las dos partes.
+
+—No le hace falta ninguna.
+
+La reina no estaba acostumbrada a esa frase. Se le notó en el cuello.
+
+—Explícate.
+
+—Las cajas están vacías, señora. No todas. Casi.
+
+—Eso lo ves tú.
+
+—Sí. Usted no tiene por qué creerme. —Naya tosió, se limpió, y siguió—. Llame a Henut.
+
+La camarera vino desde la puerta del agua con las manos juntas. Era una mujer de cuarenta años, de pasos chicos, que llevaba toda la vida poniéndole a esa cabeza la corona azul.
+
+—Enséñale —dijo Naya—. Lo que traes en el cinto, del lado de adentro.
+
+Henut se puso del color de la cal. Miró a la reina. Miró a Naya.
+
+—Enséñame —dijo la reina.
+
+No era más grande que una uña de pulgar. Estaba pulido de tanto traerlo. La reina lo tomó entre dos dedos, lo acercó a la lámpara, y le dio vuelta: tres grupos de rayas hechas con clavo.
+
+—Yo esto no lo leo.
+
+—Ella tampoco. Sabe lo que dice. Dice un apodo, una palabra de pedir, y «Henut». —Naya no apartó los ojos—. No se lo di yo. No sé quién se lo dio. Dejé de contarlos hace una crecida, y ya entonces no eran míos. Están en su cocina, señora. En sus barcas. En la cuadra del Padre del Dios. Los traen los muchachos del corral del norte, y los entierran con ellos porque no hay modo de abrirles el puño.
+
+—¿Y qué tiene que ver un tiesto con una caja?
+
+—Que los de las cajas se fueron a donde les hablan.
+
+Lo dijo así, sin más, y esperó. La reina miró el pedazo de barro un rato largo. No creía. Naya la vio no creer, con toda claridad, igual que se ve a alguien no tener hambre. Y la vio hacer, debajo, otra cosa, que era lo suyo: contar.
+
+—No me importa si se fueron o no se fueron —dijo al fin, despacio—. Yo ahí abajo vería madera, igual que él. Lo que me importa es esto. Él cree que tiene algo que el país necesita comprar. Y el país ya lo trae cosido en el dobladillo.
+
+—Sí, señora.
+
+—Entonces no hay que quitarle las cajas. Hay que dejárselas. —Le devolvió el tiesto a Henut sin mirarla—. Y que esto deje de ser delito antes de que él llegue a Tebas. Un patio barrido. Una cocina que nadie registra. Yo no devuelvo nada: dejo de romper. ¿Es eso?
+
+—Es eso.
+
+—Y él no lo sabe.
+
+—Él no ve.
+
+—Yo tampoco.
+
+—Usted cuenta —dijo Naya—. Él también. Pero él lleva tres años contando lo que yo le digo.
+
+A la reina se le movió algo que no llegó a sonrisa. Se echó hacia atrás.
+
+—¿Qué quieres? Nadie me ha hecho un favor de este tamaño sin traer la mano abierta.
+
+Naya lo traía pensado desde la barca.
+
+—Tres cosas. Que mi señora vuelva a su tierra. Con la del león, en su caja, entera; esa no se hace chica y lleva diecisiete cosechas esperando.
+
+—Cuando él no esté. Antes sería matarlo a él de un disgusto y a ella de un cuchillo. ¿Qué más?
+
+—Que nadie vuelva a entrar con un mazo a la cocina de una partera.
+
+—Eso ya lo dije. ¿Y?
+
+—La noche que pase. —Le costó, porque no era suyo; se lo había oído a Ipu, y a un hombre con bastón que hacía preguntas de barcas—. Que sus guardias, esa noche, no miren hacia el norte.
+
+—¿Qué hay en el norte?
+
+—Niños.
+
+La reina no preguntó cuántos. Miró el muro sin ventanas, por donde un rato antes había pasado una barca de dos remos. A poco de ahí estaba el corral, y ella llevaba cinco años guardando a una mujer a media hora de él.
+
+—Yo he enterrado hijas —dijo. Fue todo.
+
+Kiya había vuelto a agarrarle la mano a Naya. Se la abría y le miraba el callo del dedo, las uñas negras de barro, como si le revisara un ejercicio.
+
+—Sigues apretando demasiado —murmuró en hurrita.
+
+Golpearon la puerta del agua.
+
+No fue un golpe de aviso. Fue un puño, tres veces, y la voz del guardia. Henut corrió. Volvió con un hombre de banda azul que traía el faldellín mojado hasta el muslo y no se acordó de echarse al suelo.
+
+—Señora. El rey. En el templo chico, hace nada. Quiso subir solo. —Tomó aire—. Se cayó del altar. No lo pueden despertar.

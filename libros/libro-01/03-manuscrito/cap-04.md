@@ -1,61 +1,151 @@
-# 4. El primer deicidio por decreto
+# 4. La lengua de las cuñas
 
-Del registro. Egipto, hace tres mil cuatrocientos años.
+Llegó a la Casa de la Correspondencia con el borde del vestido mojado y la mancha de sangre vuelta hacia adentro, tapada con el estuche.
 
-Para entonces yo llevaba novecientos años con el libro y creía —los primeros mil años una todavía cree cosas— que ya lo había visto todo: dioses ganando peso con cada conquista, dioses a dieta, dioses fundiéndose entre sí como se funden dos ríos, con turbulencia primero y mansedumbre después. Había aprendido las reglas del hambre. Me faltaba aprender la del cuchillo.
+Mahu había cumplido: la devolvió a su puerta antes de que su padre terminara el pan. No le dijo nada más que «vete a tu Casa y que no se te note». Kelia tampoco preguntó. La tomó del codo y caminaron juntos las tres calles, él con la mano libre rozando las paredes. Solo al llegar al umbral dijo en hurrita, muy bajo:
 
-La aprendí en Egipto, que era el peor lugar del mundo para aprenderla, porque Egipto era el país donde los dioses estaban más gordos.
+—¿Era el mismo barro?
 
-No exagero por vieja. En Sumer los dioses vivían en los templos; en Egipto el país entero era el templo. El río subía y bajaba con puntualidad de sacerdote, y cada crecida era leída, agradecida, contada. Un campesino egipcio no podía sembrar una cebolla sin alimentar de paso a media docena de nombres. Y arriba de todos, para entonces, estaba Amón: el oculto, el que empezó siendo un dios local de Tebas y terminó siendo el dueño del imperio, con un clero que administraba más tierra que el faraón. Yo lo había inscrito dos siglos atrás. Recuerdo el peso de su juramento en la página: hay dioses que firman como quien se somete y dioses que firman como quien archiva una escritura más. Amón firmó como un banco.
+—El mismo.
 
-Y entonces un muchacho heredó el trono, cambió su nombre por el de un dios que casi nadie adoraba, se construyó una capital en el desierto limpio, donde ningún dios viejo tuviera raíces, y decretó.
+—Entonces es del nuestro —dijo su padre, y entró sonriéndole al portero.
 
-Los historiadores de ustedes lo llaman Akenatón, y discuten todavía —con razón; es su oficio dudar— si fue un místico, un político asfixiado por el clero de Amón, o las dos cosas, que es lo que suelen ser los reyes interesantes. Yo no vi su alma. Vi los efectos, y los efectos están en las piedras de ustedes, cualquiera puede ir a comprobarlos: los templos de Amón cerrados. Sus rentas transferidas. Y las cuadrillas.
+La Casa olía a arcilla húmeda y a lámpara apagada. Era una casa larga, de techo bajo, con nichos en las paredes y en cada nicho un cesto, y en cada cesto las tablillas de un rey: los de Babilonia, los de Asiria, los de las islas, los de las ciudades de la costa que escribían cada mes para pedir arqueros. En el nicho de Mitanni ya no entraba nada desde hacía mucho. Al fondo, sentados en el suelo en dos filas, los aprendices egipcios recitaban sílabas con la tablilla en las rodillas. *Ba, bi, bu. Ab, ib, ub.* Sonaban como ranas.
 
-De todo lo que he visto en cuatro mil años, pocas cosas me han enseñado más que aquellas cuadrillas de canteros subiendo por los andamios con cinceles, entrando a las tumbas con lámparas, para borrar un nombre. No quemaban los templos: los vaciaban de la palabra. Ahí donde decía *Amón*, un hueco pulido. En las estelas, en los cartuchos, en la tumba del abuelo del propio rey. Piquete a piquete, un imperio entero fue pasado en limpio.
+El sitio de Naya era una estera detrás de la mesa de su padre, junto al cesto de la arcilla. Tenía un nombre para los que preguntaban: era la que le amasaba el barro al intérprete. Nadie preguntaba. Una muchacha que amasa barro es parte del cesto.
 
-Yo estaba en Tebas cuando llegaron las órdenes, hospedada como escriba extranjera —ese disfraz me duró dos mil años; es de los mejores— en casa de un sacerdote de tercer rango. Lo vi leer el decreto. Lo vi mirar el muro de su propio patio, donde su bisabuelo había mandado grabar una oración, y entender que la oración estaba condenada. Y esa noche bajé a los santuarios cerrados, porque para eso cargo el libro, y encontré a Amón.
+Miró el cesto por costumbre y esa vez lo miró de otro modo. Estaba ahí, sin tapa, al alcance de cualquiera que cruzara la sala: arcilla fina, lavada tres veces, traída en barca desde un banco del río que solo conocían los de la Casa. No había otra igual en la ciudad.
 
-El dios más rico del mundo estaba sentado en la oscuridad de su propia casa clausurada, escuchando cómo el silencio se comía sus rentas. Todavía era enorme. Esa fue la lección número uno: el tamaño no protege; el tamaño solo alarga la agonía.
+—Kelia.
 
-—Escribana —me dijo, y su voz era la de siempre menos algo, y ese *algo* era lo nuevo—. ¿Tu libro registra esto? ¿Hay palabra en tu arcilla para lo que este niño me está haciendo?
+Tutu había entrado sin ruido. Era un hombre alto, de cuello largo, con la peluca siempre un poco torcida de tanto llevarse la mano a la cabeza. Mandaba en aquella casa y en las cartas de media Siria, y esa mañana tenía los ojos de alguien que no se ha acostado.
 
-—La habrá —dije—. Yo pongo las palabras cuando los hechos terminan.
+—Chambelán —dijo su padre, volviéndose hacia la voz con una reverencia que le salió a un palmo de donde debía.
 
-—Los hechos no van a terminar. Los hechos van a ganar. —Se inclinó hacia mí, y me llegó su olor, que era de incienso viejo y ahora también, apenas, de casa deshabitada—. Entiende lo que está pasando, tú que duras. Los hombres nos habían dado de todo: hijos, guerras, hambres, olvidos lentos. Esto es distinto. Esto es un hombre matando a un dios *por escrito*. Con la misma herramienta con la que ustedes nos hicieron.
+—El asirio se murió.
 
-No dije nada. Ante mí no se puede mentir, pero yo callo, y callar fue mi manera de concederle la razón.
+—Lo he sabido. Que su dios lo…
 
-Porque eso era exactamente lo nuevo. El hambre mata dioses como el clima derrumba casas: sin autor. El decreto tenía autor. Un hombre había descubierto —o le habían soplado; nunca supe, y lo que no sé no lo escribo— que la fe se puede administrar: cerrarle los caminos, cortarle el agua, dirigirla entera hacia un solo cauce. Que borrar el nombre es cegar el pozo. En mi libro esa ley existía al revés desde el principio; para algo firmaron todos: estar inscrito es estar atestiguado. Aquel año entendí el reverso que ningún dios había querido leer en voz alta: si la escritura sostiene, la escritura suprime. Todo registro es dos herramientas.
+—Su rey va a escribir. —Tutu no esperó—. Va a escribir una carta muy larga preguntando por qué a sus enviados se les deja al sol hasta que revientan, y esa carta la vas a leer tú, y la respuesta la voy a tener que firmar yo. Empieza a pensarla.
 
-¿Y el dios nuevo? Fui a verlo también. Crucé el desierto hasta la ciudad nueva del rey, blanca, recién trazada, con las calles tan rectas que dolían. Y en el gran templo sin techo —eso era lo suyo: no penumbra, sino luz a plomo— busqué al Atón.
+—Sí, chambelán.
 
-Aquí debo tener cuidado, porque estas páginas no admiten mentira y la tentación de redondear es grande.
+—Otra cosa. Ayer, al caer la tarde, un bastón entró a mi casa y se llevó una tablilla de mi estante. Una tuya.
 
-No encontré a nadie.
+Naya bajó la cabeza sobre el barro y amasó.
 
-Encontré *algo*: un calor que no era del sol, una atención vasta y sin rostro, derramada pareja sobre la ciudad como la luz misma. Ni cuerpo, ni voz, ni hambre que yo supiera medir. El rey le había escrito un himno hermoso —lo he leído en sus piedras; ustedes también pueden— donde el dios lo era todo y no se parecía a nada. Un dios sin imagen, sin familia, sin historias: un dios que era puro *que haya*.
+—El portero dice que no supo negarse —siguió Tutu—. Al portero ya lo arreglé. Ahora te pregunto a ti qué quiere de un intérprete el jefe de los medyay.
 
-Extendí el libro y ofrecí la inscripción, como era mi deber con todo dios nuevo.
+—Vino a mi puerta esta mañana —dijo Kelia, con la gravedad de sus chistes—. Quería saber si yo había tocado al muerto de la mesa. Le dije que yo, a mis años, no toco ni a los vivos.
 
-No hubo respuesta. No un rechazo: una ausencia de interlocutor. Como jurar ante el mediodía.
+Tutu no se rio.
 
-Anoté en mi arcilla, esa noche, una pregunta que no he resuelto en tres mil cuatrocientos años, y que copio aquí tal cual, porque este libro me deja dudar mientras no afirme: *¿hay dioses que no necesitan testigo? ¿O hay cosas que reciben culto y no son dioses, y entonces qué son, y qué las alimenta?*
+—¿Te enseñó algo?
 
-Mucho después, otros hombres, en otro desierto no tan lejano, hablarían de un Dios sin imagen que no compartía altar con nadie, y algunos sabios de ustedes han querido tender un hilo entre aquel himno y ese Dios. No seré yo quien lo tienda ni quien lo corte. Mi oficio es dejar los huecos donde están. Ya llegará esta crónica, si me alcanza el valor, a la única página en blanco de este libro, y entonces se verá que con ciertas ausencias no se negocia.
+—¿A mí? —Su padre abrió las manos—. A mí se me pueden enseñar muy pocas cosas, chambelán.
 
-Lo que sí puedo registrar es el final de la historia egipcia, porque tuvo final y fue instructivo entero.
+Hubo un silencio. Naya sintió la mirada de Tutu pasarle por encima, de la estera al cesto, del cesto a sus manos, y seguir de largo.
 
-El rey murió. Los reyes hacen eso; es su mayor argumento teológico. Y el imperio entero se dio la vuelta como se da vuelta un guante. La corte regresó a Tebas. El niño que heredó cambió su nombre de vuelta —de "imagen viva del Atón" a "imagen viva de Amón": una generación completa de teología cabía en una sílaba corregida— y las cuadrillas volvieron a subir a los andamios, ahora para borrar al borrador. La ciudad blanca del desierto se vació en unos años; los ladrillos —Kulla me lo contó con tristeza profesional— se los llevaron en barcas para otras obras, que es lo que esta tierra hace con todas sus fes: material de reúso.
+—Ese barro tiene cuñas —dijo Tutu—. No me preguntes cómo lo sé. En esta ciudad, lo que se escribe con cuñas pasa por mi mesa, y lo que no pasa por mi mesa no existe. Si te lo enseñan, tú no lees nada. No ves bien, la luz era mala, son rayas. Y vienes a decírmelo a mí antes de sentarte. ¿Está claro?
 
-Del sacerdote de tercer rango que me hospedaba registro el final, porque los decretos se cuentan siempre desde arriba y se viven siempre desde un patio. Cuando la corte regresó a Tebas y llegó la contraorden, el hombre —ya viejo para entonces— contrató con sus ahorros a un cantero para regrabar la oración del bisabuelo en el muro del patio. La había guardado de memoria todos esos años, recitándola en voz baja mientras molía su harina, sin escribirla en ninguna parte, porque escribirla era denunciarla. Y la memoria, que es de barro sin cocer, le devolvió el texto con dos palabras cambiadas. Yo tenía la versión original en mis notas y me callé para siempre, y lo dejo aquí como lo entendí aquella tarde, viendo al viejo pasar la mano por los signos nuevos con los ojos mojados: no le devolvieron su oración; le devolvieron la prueba de que la había cargado. Hay restauraciones que no restauran el objeto. Restauran al que lo perdió. Mi gremio tardó tres mil años más en ponerle precio a esa diferencia, y todavía la cobra mal.
+—Como el agua.
 
-Y Amón engordó de nuevo. Sobrevivió mil años más, hasta que el hambre general se lo llevó con todos. Pero jamás volvió a firmar como un banco. Un dios que ha sentido el cincel no vuelve a dormir sin lámpara. Me lo dijo él mismo, siglos después, en su última vejez, cuando ya era del tamaño de un sacerdote flaco y nos tuteábamos:
+—Bien. —Tutu se llevó la mano a la peluca. Luego, como si acabara de acordarse, sacó del pliegue de la túnica una tablilla pequeña y se la puso a Kelia en las manos—. Llegó anoche de la costa. Léemela.
 
-—¿Sabes qué fue lo peor, escribana? No el hambre. El hambre es de todos. Lo peor fue saber que se *puede*. Ese muchacho nos enseñó a todos los reyes que vinieron después, aunque no supieran su nombre, que se puede. Todo lo que has visto desde entonces, y todo lo que te falte por ver —los decretos que vengan, las hogueras que vengan—, va a ser gente descubriendo otra vez que se puede.
+Naya dejó de amasar.
 
-¿Y el Atón? El calor sin rostro se apagó de la ciudad blanca cuando se apagaron sus himnos, tan silenciosamente como había estado. Si murió, no dejó cuerpo. Si no murió, no dejó señas. Su página no existe en mi libro: no hubo a quién abrírsela.
+Su padre sostuvo la tablilla con las dos manos. Se la acercó a la cara, la inclinó hacia la ventana, la volvió del derecho. Le pasó el pulgar por la primera línea, despacio, como quien le quita el polvo. Desde la estera, ella solo le veía la espalda, muy derecha, y un músculo que le saltaba debajo de la oreja.
 
-A veces, en estos siglos de estufas y motores, cuando el sol de mediodía me da en la nuca en una calle cualquiera, me detengo un momento, por si acaso hay una atención vasta y sin rostro que reconozca a una vieja colega.
+No podía soplarle. Estaba detrás.
 
-Nunca ha pasado nada. Lo anoto igual. Anotar lo que no pasa también es mi oficio.
+—Estos de la costa escriben como patos —dijo Kelia al fin—. Y este además tenía prisa. Deme hasta el mediodía, chambelán, y se la doy palabra por palabra, que estas cartas, leídas de corrido, siempre piden menos de lo que piden.
+
+Tutu lo miró. Lo miró más tiempo del que hacía falta para decir que sí.
+
+—Al mediodía —dijo.
+
+Se fue hacia el fondo. Naya lo oyó detenerse junto a los aprendices y preguntarle a uno, en voz baja, cuántas pellas se habían sacado del cesto desde anteayer, y quién las llevaba contadas.
+
+Nadie las llevaba contadas.
+
+Su padre se sentó. Le temblaban las rodillas. Le tendió la tablilla por debajo de la mesa y ella la leyó de un vistazo: el príncipe de una ciudad pedía cincuenta arqueros y juraba siete veces y siete veces que era un perro fiel.
+
+—Arqueros —susurró—. Cincuenta. Siete y siete.
+
+—Como todos —dijo Kelia, y respiró—. Bueno. Ya que estás ahí sin hacer nada, trabaja. Hoy te toca el rey de la batalla. Desde donde lo dejaste.
+
+Era su ejercicio. Los aprendices copiaban listas de ciudades y saludos de cartas; a ella, a escondidas, su padre le ponía lo difícil. La tablilla modelo era vieja y venía del norte: contaba cómo unos mercaderes fueron a quejarse con un rey antiguo, uno que se llamaba Sargón, y le pidieron que cruzara montañas y bosques para castigar a una ciudad lejana. El rey dudaba. Los soldados no querían ir. Naya llevaba cinco días con ella y le parecía una historia de hombres que hablaban demasiado antes de hacer nada.
+
+Puso el modelo contra el cesto, alisó una pella y empezó donde lo había dejado.
+
+Copiaba bien cuando no pensaba. Y esa mañana no quería pensar: no quería ver la cara de Senbi bajo el agua, ni las mesas, ni lo que había encima de las mesas. Desde que había salido de los carrizos caminaba mirando al suelo. En la Casa, al menos, no había nada subido a nada. Hundió la caña. Una línea. Otra. El rey preguntaba por el camino. Los mercaderes le decían que el camino era largo.
+
+—Léeme lo que llevas —pidió su padre, que mientras tanto movía los labios, pensando su carta para Asiria.
+
+Naya leyó. Cuatro líneas. La quinta la empezó a leer y se le cerró la garganta.
+
+La quinta no estaba en el modelo.
+
+Estaba en su tablilla, debajo de las otras, con el mismo pulso derecho de la noche en la azotea, pero esta vez en la lengua que ella leía. Decía, con todas sus sílabas:
+
+*Tenía mal las rodillas y no dejaba que nadie lo viera subir una escalera.*
+
+Miró el modelo. El modelo hablaba de bosques. Miró su línea. Sintió, clarísimo, el olor de un hombre grande que subía despacio, agarrado a un muro, y que se volvía a medio tramo para ver si alguien lo estaba mirando. Le dio una ternura tan fuerte que tuvo que soltar la caña.
+
+—¿Y la quinta? —dijo Kelia.
+
+—Me equivoqué. La voy a repetir.
+
+—Tú no te equivocas copiando. Te equivocas inventando.
+
+—Hoy me equivoqué copiando, padre.
+
+Alisó la línea con el pulgar hasta que no quedó nada.
+
+Ruru la esperaba en la esquina cuando salió por agua, pasado el mediodía. No dijo de parte de quién. Dijo que la querían en el jardín del sur y que caminara diez pasos detrás de él, como una criada con un recado.
+
+El jardín del sur era el Maru-Atón.
+
+Hacía tres meses que Naya no cruzaba esa puerta. Había crecido adentro. Su señora la mandaba traer casi todas las tardes cuando era una niña recién llegada, sin madre, que no entendía una palabra de egipcio: la sentaba junto al estanque grande, le hablaba en la lengua de casa y le hacía repetir los nombres de los árboles. En el quiosco de la isla, donde el suelo tenía pintados patos y matas de papiro, había una losa que bailaba. Naya dejaba debajo sus ejercicios de cuñas, en tiestos, y al día siguiente los hallaba con las faltas marcadas a punta de alfiler. Su señora corregía peor que su padre, y se reía más.
+
+Luego, un día, la puerta se cerró. A la casa de su señora la repartieron como se reparte una herencia. Nadie dio un nombre para lo que había pasado, y cuando Naya lo preguntó a una camarera que conocía desde siempre, la mujer se tapó los oídos con las dos manos.
+
+Oyó los cinceles antes de ver nada.
+
+Había andamios contra el muro del pabellón, y en los andamios seis hombres blancos de polvo. Trabajaban sobre una hilera de signos de la altura de un brazo. Naya no leía la escritura de Egipto, pero aquellos signos los conocía como se conoce una cara: eran el nombre de su señora, estaba en cada pared de ese jardín y ella lo había tenido delante desde los cinco años.
+
+Ya no estaba en esa pared. Quedaba un hueco áspero, más claro que el resto, y sobre el hueco un dibujante trazaba con tinta roja otro nombre, más largo.
+
+—El de la princesa mayor —dijo un cantero que bajaba por agua, al verla parada—. Ahora todo esto es suyo. ¿Buscas a alguien?
+
+Naya negó con la cabeza. El polvo de la piedra le había caído en el pelo. Miró hacia la isla: sobre el piso del quiosco, encima de los patos, había un montón de herramientas y un hombre sentado comiendo cebolla.
+
+—Con este muro tenemos para tres días. Al cuarto levantamos aquel suelo —dijo el cantero, siguiéndole la mirada—. Va todo nuevo.
+
+Mahu estaba en el cobertizo de la cuadrilla, detrás de los sicomoros. Era la cuadrilla de Senbi; era también la de Hapu. El segundo del capataz, un hombre callado al que llamaban Qen, esperaba afuera con cara de querer estar en otra parte.
+
+Sobre un banco estaban las cosas de un muerto: un par de sandalias, un taparrabos limpio, un cuenco, una bolsa de cuero abierta. Mahu había puesto todo en fila.
+
+—Busca cuñas —dijo sin saludar.
+
+Ella buscó. No las había. Senbi no había tenido nada escrito en ninguna lengua, salvo un tiesto del tamaño de una mano que Mahu se guardaba para el final. Se lo enseñó sin soltarlo.
+
+No era escritura. Eran rayas de contar, hechas con un clavo: cuatro hileras de diez, bien apretadas. Encima, un dibujo torpe que hasta ella entendía, porque estaba en todas las jarras de vino buenas: la marca de la ciudad del sur. De Tebas. Debajo de las cuarenta rayas había otra hilera, más corta, y junto a ella una llamita.
+
+—Cuarenta bultos llegados de Tebas —dijo Mahu—. Qen lo confirma. Vinieron en barca, de noche, en cuatro viajes, envueltos en estera y cosidos. A esta cuadrilla la sacaban de la cama para cargarlos del embarcadero al templo. Pan doble y la boca cerrada.
+
+—¿Qué eran?
+
+—Lo que el rey mandó traer de allá para echarlo al fuego. —No dijo más, y no hizo falta. Lo que se sacaba de los templos del sur y pesaba como un hombre tenía cara y tenía nombre, y los nombres eran justo lo que aquella cuadrilla cobraba por quitar—. Senbi contaba lo que cargaba. Era capataz. Y contaba también lo que veía salir hacia la fundición.
+
+Puso el dedo en la hilera corta.
+
+Naya contó las rayas junto a la llama. Las contó dos veces.
+
+—Doce.
+
+—Doce —dijo Mahu.
+
+Afuera, los cinceles seguían mordiendo el muro. Ella hizo la resta sin querer, como corregía los signos.
+
+—¿Y dónde están los otros veintiocho?

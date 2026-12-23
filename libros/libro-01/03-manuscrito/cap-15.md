@@ -1,57 +1,151 @@
-# 15. La isla de Isis
+# 15. El almacén
 
-Del registro. Filae, año 537.
+El sello lo rompió un hombre de Meryra, y Meryra no vino.
 
-Cuando el imperio cerró los templos, hubo un lugar donde la orden tardó ciento cuarenta años en cumplirse, y era una isla del tamaño de un suspiro, al sur del sur de Egipto, donde el Nilo entra al mundo por la primera catarata. Se llamaba Filae, y era el último templo pagano en funciones de la tierra. Que conste la aritmética, porque es de las más tercas que guarda mi libro: Teodosio decretó en 391; Roma cayó entera; el imperio cambió de capital, de lengua y de forma; y en Filae, todas las mañanas de esos ciento cuarenta años, los sacerdotes de Isis siguieron despertando a la diosa con el rito de siempre, como si el mundo de afuera fuera un rumor de mercaderes.
+Naya contó eso como una mala señal y siguió caminando. Era la última nave de la segunda hilera. La tierra de enfrente todavía guardaba las rodadas, viejas ya, endurecidas por una crecida y un verano. El hombre de las llaves cortó la cuerda, empujó la hoja, recibió algo en la mano y se fue sin volver la cabeza.
 
-No fue milagro. Fue un tratado, y los tratados también son mi gremio, así que lo registro con gusto: al sur de la isla vivían los blemios y los nóbadas, pueblos del desierto que Roma nunca pudo domar del todo, y que amaban a Isis con esa fe fronteriza que es la más dura de matar. El imperio, que ya no estaba para guerras baratas, firmó con ellos una paz curiosa cuyos términos anotaron los propios cronistas de ustedes: los pueblos del sur podrían subir a la isla a adorar, y una vez al año llevarse la estatua de la diosa en préstamo, río adentro, para consultarla, y devolverla. Léanlo otra vez: en el imperio cristiano, por cláusula escrita, una diosa salía de gira anual entre sus últimos fieles. Isis fue la única de los grandes que murió con contrato colectivo. Nunca dejó de ser la más lista.
+—Najt se queda en la puerta —dijo Ay—. Así nadie nos encierra por error. Pasa, que aquí afuera nos asamos.
 
-—
+Adentro olía a grano y a lino guardado. La nave era larga, sin ventanas; la lámpara de Ay alumbraba sacos, rollos, vasijas con su tapón. Contra el muro de la izquierda había una fila de bultos cosidos en estera, del tamaño de un hombre acostado. Naya los contó al pasar. No pudo evitarlo. Veintiocho.
 
-Porque eso fue Isis, y mi libro lo dice con números: la más lista. Los demás grandes fueron dioses de un pueblo; ella fue la primera diosa *internacional*. Cuando Egipto perdió su trono para siempre —el último faraón de la tierra se llamó Nectanebo, y después de él solo hubo gerencias extranjeras—, los otros grandes de su casa se encerraron en sus templos a administrar la nostalgia. Isis hizo lo contrario: aprendió griego. Se dejó esculpir a la moda. Empacó. En los siglos en que su país era una provincia, ella abrió casa en Atenas, en Roma, en las islas, en los puertos de la Galia, en Britania — la he visto adorada bajo la lluvia del norte por legionarios que no sabían señalar Egipto en un mapa. La diosa del país ocupado se volvió la señora de los mares de sus ocupantes. Ningún estratega de arriba o de abajo ha mejorado esa jugada.
+Ninguno pesaba como alguien dormido. Eran leña. Hasta ella, que no sabía nada de madera, lo sintió: ahí no había nadie ni lo había habido.
 
-Por eso, cuando el hambre grande se llevó su franquicia entera —los templos de Roma cerrados, los de los puertos convertidos en iglesias o en bodegas—, a ella le quedó lo que a nadie: una retaguardia. La isla. El sur. Los pueblos del desierto y su fe de frontera. Isis se replegó a Filae como se repliegan los generales buenos: a tiempo, con las cuentas hechas, sin discursos.
+Al fondo, donde se acababan los sacos, el suelo de adobe tenía una tapa de tablas del ancho de una puerta. Estaba levantada y apoyada en la pared. Debajo bajaba una rampa.
 
-De sus buenos siglos guardo un acta que parece de otro libro, y por eso va en este: la tarde en que conocí, en las necrópolis del norte, la industria. Porque la fe de Egipto en su época grande no era solo templos: era manufactura. Junto a los santuarios de los animales sagrados había talleres en forma, con proveedores, con mayoristas, con temporada alta: el peregrino llegaba, compraba un ibis embalsamado o un halcón o un gato según el mostrador, lo dedicaba con su nombre y su ruego, y los sacerdotes lo bajaban a las galerías, donde los estudiosos de ustedes han contado los depósitos por millones. Millones, y que lo dude quien quiera: hay catacumbas enteras, excavadas y contadas. Yo bajé a una con un sacerdote administrador que presumía la bodega como se presume un granero lleno, y de vuelta en la luz le pregunté a Isis, que era la señora de buena parte del negocio, lo que mi oficio me obligaba a preguntarle: si aquello alimentaba. Si el testimonio fabricado en serie, comprado en ventanilla, contaba igual que el rezo de rodillas.
+—Cuidado, que no tiene escalones —dijo Ay, y se rio un poco de sí mismo—. Esta vez te lo digo en la lengua de aquí.
 
-—Tú confundes el envoltorio con la ofrenda, escribana —me dijo—. El ibis lo hace el taller, cierto. A veces ni ibis lleva: los talleres hacen trampa, van plumas, va un hueso, va relleno; lo sé mejor que tú y no me desvelo. —Se acomodó el pelo, con ese gesto suyo de tener las cuentas hechas—. Pero el que camina tres días de su aldea, junta sus monedas, elige el bulto, dice su nombre y el de su madre enferma, y lo deja en mis escalones creyendo que me lo dio... ese no compró un pájaro. Compró un modo de alcanzarme. La intención llega entera, venga envuelta en lino o en mentira de taller. Nosotros cobramos la intención. El fraude es problema de la aduana de abajo; arriba no sube.
+Ella sintió la frase en la nuca. Bajó.
 
-Lo anoté entonces como curiosidad de gremio y lo entendí completo dos mil años después, en una catedral con himnos por decreto: la línea que separa lo que alimenta de lo que no, no pasa entre lo artesanal y lo industrial, ni entre lo verdadero y lo tramposo. Pasa entre lo que se da queriendo y lo que se manda sentir. Un ibis de relleno comprado con fe pesa; un himno perfecto cantado por acta no pesa nada. La báscula de arriba solo lee una cosa, y los talleres de Saqqara y los comités de París quedan, en mi archivo, a los dos lados de la misma ley.
+Eran treinta pasos de rampa y abajo hacía frío. No el fresco de un sótano de cervecero: frío de piedra que no ha visto el día. La lámpara sacó de lo oscuro una bóveda baja de adobe, muy larga, y a los dos lados, en hilera, cajas.
 
-Yo la visité tres veces en esos años finales. La tercera fue la del cierre.
+Eran de madera, altas como una persona de pie, unas más anchas y otras más angostas. Cada una tenía su puerta de dos hojas, atada con cuerda y sellada con barro. Olía a cedro, a resina vieja, y debajo a otra cosa que Naya conocía y no supo nombrar hasta más tarde: a cuarto de enfermo donde nadie ha abierto en muchos días.
 
-—
+—Cosas del tesoro —dijo Ay, alzando la lámpara para que viera el suelo—. No las mires mucho, que luego Meryra me regaña. Lo tuyo está aquí.
 
-El año 537 de ustedes, el emperador Justiniano, que estaba pasando el mundo en limpio, mandó por fin ejecutar la vieja orden. Vino un general con tropas, sin crueldad y sin prisa, a hacer trámites: los sacerdotes arrestados con cortesía burocrática, las imágenes inventariadas para llevarse a Constantinopla, las puertas del santuario selladas. Los cronistas lo despachan en dos líneas. Yo estaba en la isla, con mi libro, entre los últimos peregrinos del sur a los que ya no se les permitió subir, y doy fe de que las dos líneas son exactas y de que adentro de las dos líneas cabía el final de cuatro mil años.
+Al pie de la rampa había tres cestos grandes llenos de tablillas.
 
-A Isis la encontré la víspera, en la terraza que mira a la catarata, del tamaño de una señora del sur, con el pelo trenzado a la moda de los blemios, que era su última moda. En el muro de atrás, entre miles de nombres de peregrinos rayados en la piedra, había un grafito viejo, de letra sacerdotal, ya de ciento cuarenta años entonces: el último que alguien escribió en la isla en la escritura sagrada de Egipto. Ella lo tocaba a veces mientras hablábamos, distraída, como se toca una cicatriz querida. De ese grafito y de su autor no digo más aquí: le pertenecen a otro libro de este archivo, y los archivos, como las diosas, saben guardar turnos.
+Eran de verdad. Eso la confundió. Se arrodilló delante del primero, de espaldas a la bóveda, y sacó una: una cuenta de caballos, de las que venían de su tierra, con el sello de un mayordomo. Otra: collares, tantos de lapislázuli, tantos de oro. Otra: un saludo de carta, roto. Las fue poniendo en dos montones sobre una estera. Esto se queda. Esto no. Le temblaba la mano y los montones le salían derechos.
 
-—Escribana —me dijo—. Viniste al cierre. Qué profesionales somos las dos.
+Ay se había sentado. Lo oyó acomodarse con su quejido y, al volverse por otra tablilla, vio dónde: encima de la caja más cercana, de una chica, acostada, como en un banco de la calle. Había puesto la lámpara en el suelo y tenía los codos en las rodillas.
 
-—Vine a preguntarte qué vas a hacer.
+A Naya no le pasó nada al verlo ahí. Por eso supo que aquella caja estaba vacía. Vacía como un cántaro; menos que vacía. Tenía el hueco tibio que queda en una estera cuando alguien se acaba de levantar, solo que este hueco llevaba frío mucho tiempo.
 
-—Ya está hecho. —Señaló el río con la barbilla, hacia el sur, donde las fogatas de los peregrinos rechazados punteaban la orilla—. Me voy con ellos. Río arriba hay capillas mías para dos, tres generaciones más. Después se acabará también aquello, y no me voy a quejar: cuatro mil años, escribana. Ningún contrato de arriba ha pagado tanto. —Se acomodó la trenza—. Mi página ciérrala tú cuando toque, sin avisarme. Odio las despedidas largas. Son de dioses que no viajaron.
+—Trabajas rápido —dijo él—. Tu padre debe de estar orgulloso, aunque no lo diga. ¿Sigue recitándote?
 
-Hablamos toda la noche, la última. De Serapis, su marido de comisión —"el pobre; lo fabricaron para ser mi esposo y salió mejor comerciante que yo; le lloré sus veinte años de chistes, ¿sabías que al final ya solo lo alimentaban las burlas? a mí me alimentaron los ruegos de las parturientas, que es mejor dieta"—. De la pregunta que le hicieron durante quinientos años y que ella me repitió mirando el río, porque sabía que mi libro colecciona exactamente esas preguntas:
+—A veces.
 
-—¿Sabes qué me preguntaron más veces que ninguna otra cosa, escribana? No fue por las cosechas ni por los hijos. Fue: *¿por qué no nos defendiste?* Cuando Roma, cuando los edictos, cuando cerraron la casa de Alejandría. ¿Por qué la señora de los diez mil nombres no bajó a rompérselos a los soldados. —Se quedó callada el tiempo de una crecida chica—. Y nunca pude contestarles la verdad, porque la verdad no se le dice a un creyente de rodillas: que yo era grande *de ellos*. Que mi brazo era su fe junta, y que cuando la fe se les quebró de miedo, el brazo se me quebró con ella. Nos morimos de ustedes, escribana. Eso no se perdona ni se explica. Se carga.
+—Qué suerte tener quien le recite a uno.
 
-La mañana del cierre, los soldados bajaron las imágenes por la escalinata del embarcadero, envueltas en lona, con ese cuidado de los hombres que no creen pero por-si-acaso. Los sacerdotes iban detrás, en fila, con lo puesto. La última era una sacerdotisa muy vieja, la decana, que había servido en la isla desde niña, y al pisar la pasarela del barco el pie le falló — la vi irse de lado, vi el Nilo abajo, rápido y sin paciencia, vi a los soldados demasiado lejos.
+Siguió apartando. Tablilla, montón. Tablilla, montón. Se había propuesto una cosa al bajar: los ojos en el barro. Los tenía ahí. Pero la espalda no tiene párpados, y por la espalda le estaba entrando la bóveda entera.
 
-No se cayó. Se enderezó en el aire, como enderezan los juncos, sin que nadie la tocara, y subió al barco, y nadie lo anotó porque no hubo nada que anotar: una vieja que trastabilla y se compone, pasa cien veces al día en todos los puertos del mundo.
+No estaba vacía.
 
-Yo sí lo anoté. Yo estaba mirando a Isis, en la terraza, y la vi pagar ese enderezón: la vi perder de golpe el color de un siglo, agarrarse del muro con las dos manos, quedarse después muy quieta, respirando, como quien acaba de cargar un piano ella sola. Un siglo entero de sus reservas de cuatro milenios, gastado en que una anciana no se mojara ni se quebrara una cadera, en el último día del último templo, sin que la anciana lo supiera nunca.
+Era como estar de noche en un corral sin ver a los animales: se oye que respiran, se sabe de qué lado hay más. A su derecha, cerca, algo grande y quieto. Más allá, algo que se movía poco, como se mueve quien tiene comezón y ya no tiene fuerzas. Y al fondo, lejos de la lámpara, una cosa despierta.
 
-Los dioses ya no podían defender a nadie. Podían, a veces, con todo lo que les quedaba, enderezar a una vieja en una pasarela. En mi libro, desde esa mañana, esas dos frases valen lo mismo.
+El clavo sobre la ceja empezó a apretar.
 
-—
+—Se acabó este —dijo, enseñando el cesto vacío. La voz le salió casi bien.
 
-Su página se cerró sesenta años después, una tarde cualquiera, sola bajo mi mano, mientras yo trabajaba en Antioquía. Olía apenas a loto cuando la toqué, y ya no. Río arriba, sus últimas capillas se fueron apagando con la generación que ella dijo, ni una más ni una menos: hasta el final le salieron las cuentas.
+—Al fondo hay otros dos, más viejos. Ven, te alumbro.
 
-Y registro una cosa última, con el cuidado con que se camina un templo ajeno, porque mi libro no afirma lo que no atestiguó:
+Ay se levantó, tomó la lámpara y echó a andar por en medio de las dos hileras, sin prisa, con la mano libre rozando las cajas de la derecha igual que su padre rozaba las paredes. Naya fue detrás. No había otro modo: la luz se iba con él.
 
-Años después del cierre pasé por una iglesia del Egipto nuevo, de las de los monjes del desierto, y en el muro había una imagen pintada: una madre con su niño en el regazo, dándole el pecho, con los ojos grandes y de frente, a la manera en que esa tierra ha pintado los ojos desde siempre. Los estudiosos de ustedes llevan un siglo discutiendo los parecidos y las herencias de esas imágenes, y no seré yo quien les resuelva la disputa: mi oficio ya dijo lo que hace con lo que no sabe. Solo dejo constancia de lo que hice, que sí me consta: me quedé un rato, sin ofrecer inscripción a nadie, sin medir el aire con mi ciencia de escribana. La gente entraba, dejaba flores, pedía por sus hijos. La madre del muro los miraba de frente con sus ojos enormes.
+Mantuvo los ojos en sus propios pies seis cajas. A la séptima los perdió.
 
-Salí sin conclusiones y compré pan. Hay días en que ese es todo el oficio: mirar, no afirmar, comprar pan.
+Estaba sentado encima de su caja, de espaldas. Era enorme. Tenía los hombros de un hombre que hubiera cargado piedra toda la vida y, sobre los hombros, una cabeza que no era de hombre: de ave, de las que cazan, con el pico vuelto hacia la pared. No se volvió. No la había oído, o la había oído y no le importaba. Tenía la quietud de un perro al que el dueño le dijo «espera» y luego se murió. Las plumas, que debieron de brillar, eran del color del polvo.
 
-Los suyos le decían la de los diez mil nombres. Yo llevo un libro donde solo cupo uno, y cuatro mil años después todavía no estoy segura de que el mundo no le siga diciendo alguno de los otros nueve mil novecientos noventa y nueve.
+Ay había puesto la mano en esa caja, distraído, al pasar.
+
+Naya dio un respingo como si le hubiera puesto la mano a ella.
+
+Él no dijo nada. Siguió andando. Pero la lámpara ya no alumbraba el suelo: la había subido a la altura del pecho, y Naya, que tenía la boca llena del sabor de la sangre, no se preguntó para qué.
+
+La siguiente estaba vacía. Y la otra. En la tercera había una hembra echada, ancha, tibia, con un vaho de establo al amanecer y un olor a leche que se había agriado. Tenía los ojos grandes y húmedos. Miró a Naya, bajó la testuz despacio, y se quedó así, ofreciéndole la frente, como hacen las vacas para que las rasquen.
+
+Naya no pudo. Se le fueron las lágrimas y siguió caminando, y oyó a su espalda un resoplido largo, sin rencor.
+
+No sabía cómo se llamaban. Había crecido en una ciudad donde esos nombres no se decían. Sabía solamente que aquellos habían tenido casas más grandes que el palacio, gente que les lavaba la cara cada mañana con agua de su lago, y que ahora estaban en fila, a oscuras, como vasijas.
+
+El que seguía no la miró.
+
+Estaba de pie delante de su caja, armado: un escudo al brazo, una maza en el puño, el cuerpo echado hacia adelante de quien va a dar el paso. No se había apagado como los otros. Se había agriado. Tenía el brillo turbio de la cerveza que se pasó, y un calor seco, de fragua, que a ella le llegó a la mejilla desde tres pasos.
+
+Miraba al fondo de la bóveda, hacia la cosa despierta. No a la lámpara ni al aceite. Aquello no era hambre. Naya había visto esa cara en la fila del grano, en la mujer que cuenta los cuencos que le sirven a la de adelante. Apretaba la maza y no la alzaba. Llevaba quién sabe cuánto sin dar ese paso y sin dejar de estar a punto de darlo.
+
+Ella siguió por en medio, con los ojos al frente.
+
+El de la caja angosta le dio miedo.
+
+No estaba sentado ni echado. Estaba de pie, agarrado con las dos manos a las hojas de su puerta, y se le había empezado a ir el cuello. Lo tenía largo, delgado, de un grosor que no iba a sostener mucho más la cabeza. La panza le había crecido hacia adelante, tirante. La boca todavía era una boca. Pero la tenía fruncida, chica, y la movía sin parar, y los ojos se le fueron detrás de la lámpara, del aceite de la lámpara, con una fijeza que Naya había visto cien veces encima de las mesas del templo.
+
+Había empezado. Uno de los altos, en una caja de cedro, se estaba volviendo uno de aquellos.
+
+Ella se tapó la boca con la mano. La sacó mojada y roja.
+
+—¿Te sientes mal? —preguntó Ay.
+
+Se había detenido. Estaba vuelto hacia ella, con la lámpara entre los dos, y la luz le daba a Naya en plena cara.
+
+A ella. No a las cajas.
+
+Lo entendió entonces, de golpe y entero, como se entiende que uno lleva un rato hablando solo delante de alguien. No la había traído a ver tablillas. No la había traído a ver nada. Él no veía. Tocaba la madera con los nudillos, por eso, siempre: porque para él era madera. Había venido a verla mirar. Llevaba treinta pasos leyéndole los ojos como ella leía el barro, caja por caja, y ella le había dado ya cinco o seis signos sin faltarles una cuña.
+
+—Es el frío —dijo.
+
+—Claro. —La voz de él era buena, la misma de la sala del jardín—. Ya casi. Están allá, junto a la última.
+
+No quería ir. Las piernas fueron.
+
+La última caja no era como las otras. Era más baja y más ancha, de una madera oscura que no se daba en Egipto, y tenía tallado en el frente un animal que Naya reconoció aunque no lo había visto nunca vivo: un león, de los de su tierra, con la melena en rizos apretados. No tenía la cuerda cruzada. Alguien la había cortado hacía mucho y no la había repuesto.
+
+Encima de la caja había una mujer.
+
+De pie. Con los brazos cruzados. No estaba opaca ni polvosa ni quieta: estaba ahí con la misma fuerza con que está un brasero en un cuarto. Olía a cebada tostada y a aire de antes de la tormenta. Tenía a los pies, dormido, un bulto de pelo pardo que alzaba y bajaba el lomo. Y tenía la cara que le habían contado en la cocina de los del norte desde que era niña: la de una mujer que está a punto de reírse o de pegarte, y no se sabe cuál de las dos.
+
+A esta alguien le seguía hablando. Naya lo supo como lo había sabido de la Grande: porque todavía le alcanzaba.
+
+La mujer la miró llegar. Miró luego al hombre de la lámpara, que acababa de apoyar la palma en el león tallado, y a Naya otra vez. Se le movió una ceja. Era la cara de quien ve entrar juntos a dos que conoce de sobra y no esperaba volver a ver en la misma puerta.
+
+—Tardaste —dijo.
+
+No lo dijo en hurrita ni en la lengua de las cuñas. Lo dijo en la otra, la de las palabras cortas pegadas como cuentas. Naya la entendió sin esfuerzo.
+
+—Yo dije: voy a un país que amo, y luego volver. —La mujer descruzó los brazos—. Llevo catorce cosechas en el luego. Nadie me ha devuelto. Y tú apareces ahora, con esa cara de no saber quién eres.
+
+—No sé quién… —empezó Naya, en voz alta, en esa lengua.
+
+Oyó que Ay dejaba de respirar.
+
+La mujer se inclinó desde lo alto de la caja. De cerca tenía los ojos del color de la miel vieja. Dijo un nombre.
+
+No era Naya. No era Tulpunnaya. Era largo, de cuatro golpes, y cada golpe le entró por un sitio distinto del cuerpo.
+
+*Enheduanna.*
+
+Fue como si le llamaran desde el fondo de una casa donde había vivido de niña. Sabía ir. Conocía cada cuarto. Vio una puerta muy alta, de ladrillo oscuro. Vio sus propias manos, viejas, con una corona que no quería soltar. Vio nueve vigas. Olió dátil y betún. Y oyó a su espalda, clarísima, la risa de un hombre que se reía sin ganas.
+
+El clavo se le hundió hasta la nuca. La sangre le salió de la nariz como de un cántaro rajado, caliente, por la barbilla, por el cuello. Buscó de qué agarrarse y encontró un brazo.
+
+Era el de él. La sostuvo con firmeza, con cuidado, dejando la lámpara en el suelo para tener libres las dos manos. Le veía la cara desde abajo. No la miraba con miedo ni con lástima. La miraba con hambre, y con algo que se parecía tanto a la alegría que le dio más frío que la bóveda.
+
+—Ya —decía—. Ya, ya. Te tengo.
+
+Encima de los dos, la mujer del león soltó una risa corta.
+
+Después no hubo bóveda.
+
+Hubo calor. Mucho, y luego un frío que le hacía sonar los dientes, y luego otra vez calor. Hubo manos que le ponían trapos mojados. Una voz de mujer mayor que decía «ya van cinco, hija, aguanta». Hubo, a ratos, otra voz, la de su padre, que recitaba despacio una cosa larga, y ella quería decirle que se callara, que ahí no, que en esa casa no, y la lengua le pesaba como una losa.
+
+Hubo una viga que contó muchas veces. Eran cedros pintados, no nueve: doce.
+
+Cuando abrió los ojos y lo que vio se quedó en su sitio, entraba por una celosía la luz de media tarde. Estaba en una cama de verdad, con patas, bajo un lienzo tan fino que no pesaba. Olía a madera de cofre. Tenía en el pecho, por dentro del vestido ajeno, una cosecha de manchas pardas.
+
+Tey dormía en un banco, con la boca abierta y un paño en el regazo.
+
+Al pie de la cama, en una silla, estaba Ay. Tenía una tablilla de cuentas en las rodillas y la caña detrás de la oreja. La había dejado de mirar quién sabe cuánto antes para mirarla a ella. Sonrió con toda la cara, igual que un abuelo.
+
+—Once días —dijo en voz baja, para no despertar a su mujer—. Pasaste el noveno hablando sola. Tu padre viene cada tarde; no tarda.
+
+Naya quiso preguntar. Tenía la garganta como un tiesto.
+
+—Estuviste enferma —dijo Ay—. Dijiste un nombre.

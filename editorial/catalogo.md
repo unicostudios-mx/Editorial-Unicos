@@ -1,6 +1,25 @@
 # Catálogo — Editorial Unico Studios
 
-## Saga «Los cuadernos de la escribana»
+## Saga «Los cuadernos de la escribana» — concepto v2 (2026-12-22)
+
+Universo y reglas: `concepto-saga.md`. Cada libro es un acontecimiento histórico en que unos dioses fueron atacados y hubo un relevo; la escribana renace en cada uno y es su heroína; su antagonista renace también. Decisiones: `decisiones-saga.md`.
+
+| # | Acontecimiento | Slug | Etapa |
+|---|---|---|---|
+| 1 | **Ajetatón (Amarna), c. 1340 a.C.** Título ratificado «La escribana de los dioses»; título de trabajo «El nombre borrado» | `libro-01` | **6 — Borrador 0 entregado; Puerta 2 abierta** (32 capítulos y epílogo, 65917 palabras) |
+| 2 | **Alejandría, 44–30 a.C.** «El nuevo Dioniso» | `libro-02` | En adaptación al concepto v2 (otra rama) |
+| 3 | Alejandría y Roma, 391–394 | — | 0 — Semilla |
+| 4 | Islandia, año 1000 | — | 0 — Semilla |
+| 5 | Tenochtitlan, 1519–1521 | — | 0 — Semilla |
+| 6 | París, 1793–1794 | — | 0 — Semilla |
+
+**Archivo:** el Libro 1 anterior (CDMX, 40 capítulos, aprobado en septiembre de 2026) está completo en `libros/libro-01-v1/`.
+
+---
+
+## Archivo: catálogo de la versión 1 de la saga (no es canon)
+
+### Saga «Los cuadernos de la escribana» (v1)
 
 Universo (D-003, RATIFICADA): todas las religiones y dioses fueron reales; los dioses viven de la fe, y la historia humana contiene sus guerras, transformaciones y extinciones hasta el presente. Marco de serie: el archivo de Enheduanna, publicado por Val Ibarra "como ficción", cuaderno por cuaderno. Tema transversal: la teología de la derrota (ver `brief-saga.md`). Guía de estilo v1.0 adoptada (`guia-estilo-saga.md`). Cerrado en brainstorm con Nico el 2026-09-19 (D-016).
 

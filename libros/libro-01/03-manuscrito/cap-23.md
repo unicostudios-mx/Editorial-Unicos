@@ -1,67 +1,135 @@
-# 23. La noche de los dioses
+# 23. El precio
 
-Del registro. México-Tenochtitlan, 1521. Y el cerro.
+La caja le había costado veinte días de un carpintero de Ajmín, dos tablones de cedro y un saco de serrín.
 
-Crucé el mar en 1520, en una nao que olía a brea y a codicia, porque a Sevilla habían llegado noticias de un mundo nuevo y las noticias traían, entre el oro y las islas, la única palabra que a mí me pone en camino: dioses.
+El serrín fue idea suya. Un tronco viejo, una figura raspada de capilla, habrían tenido dueño alguna vez, y Ay no sabía qué dejaba un dueño al irse. El serrín no había sido nunca nada. Era lo que se barre. Mandó llenarla hasta que pesara lo que pesaban las otras, cerrar las dos hojas, cruzarle la cuerda y ponerle un sello cualquiera. Luego inventó a un primo con un granero y a una mujer que le hablaba de noche, porque a una mentira hay que ponerle cocina para que alguien quiera entrar.
 
-Debo empezar por una confesión de gremio: mi libro era, hasta ese año, un libro del viejo mundo. Siete mil páginas, y ninguna de este lado del agua. No por desprecio: por distancia. Los de arriba no cruzan océanos que sus creyentes no cruzan, y yo voy donde ellos van. De modo que llegué a estas costas como llegué a la India: creyendo que venía a inscribir, y fui inscrita.
+La muchacha la miró lo que se tarda en rezar algo corto.
 
-Lo que encontré no era un panteón. Era una *administración del cosmos* en pleno funcionamiento, más fina que todo lo que había visto desde Egipto: dioses con calendario doble, con turnos, con presupuesto de sangre y flor cuidadosamente contabilizado, sostenidos por un pueblo que entendía —mejor que ningún otro que yo hubiera tratado— la verdad central de mi oficio: que los de arriba se alimentan, y que alimentar cuesta. Los sabios de estas tierras sabían con exactitud lo que Grecia sospechaba y Roma olvidó: que el sol no sale gratis.
+Miró arriba de la caja y un poco a la izquierda. Le tembló una aleta de la nariz. Tosió en su trapo. Y dijo, con la misma voz con que lo había dicho diecinueve veces esa tarde:
 
-Y llegué a verlo caer.
+—Habitada. Viene cansada del camino. Que le pongan agua.
 
-No voy a contar aquí la guerra; los libros de ustedes la traen, de un lado y del otro, y donde ambos lados coinciden suele estar la verdad: los meses del sitio, el hambre, la sed de la ciudad lacustre con el acueducto cortado, la viruela que mató más que las espadas —y que mató parejo hacia arriba, porque un dios cuyo pueblo muere a esa velocidad es un dios desangrándose por diez mil heridas que no son suyas—. Cuauhtémoc defendió lo que ya no se podía y cayó preso un 13 de agosto; eso consta en las dos lenguas. Lo que no consta en ninguna lo escribo yo, porque para eso he durado:
+Ay movió la caña sobre la tablilla sin tocar el barro. Le dio las gracias. La subió al carro, mandó a Hori que la llevara despacio por los baches, y se quedó en el patio de los almacenes hasta que dejó de oírse la rueda.
 
-Esa noche, sobre la ciudad rota, los de arriba de este mundo celebraron su última asamblea. Yo no fui invitada —era extranjera de ambos bandos, la escribana de los dioses que venían en los barcos— pero mi libro es mi salvoconducto, y me dejaron mirar desde la orilla, como a los devas en Nalanda. No contaré lo que vi con detalle, por respeto a un duelo que no era mío. Diré lo que importa a esta crónica: no se rindieron. Deliberaron. Con su ciudad ardida y su cuenta de sangre rota, deliberaron como la administración que eran, y tomaron la decisión más lúcida que he visto tomar a un cielo entero:
+Después bajó otra vez, solo, y se sentó en la caja chica, la acostada, que era su sitio.
 
-Dispersarse y transformarse. Dejar de ser edificios.
+No le dio rabia. Llevaba tres días esperándola, a la rabia, como se espera un dolor de muelas que avisó, y no llegaba. Lo que le había dado en el patio fue risa. Una sola, corta, por la nariz. Le había puesto agua a un saco de serrín. Durante tres años le había puesto incienso del bueno, flores, un arpista de Ajmín con casa y comida, a lo que ella le fuera señalando con esos ojos tan bien enseñados. Le había corregido la letra a los dieciocho años y luego le había llevado las cuentas chuecas hasta los veintitrés, renglón por renglón, y él, que detectaba un tejo de oro de menos en una hornada de cien, no había visto nada.
 
-Ellos no habían leído a Serapis. No hizo falta. La misma hambre enseña la misma escuela. Los grandes de este mundo se repartieron esa noche en lo pequeño que sobrevive: en los cerros que nadie puede quemar, en las cuevas del agua, en las semillas, en las costumbres que caben dentro de otras costumbres como una carta en otro sobre. Los frailes que llegaron después pasaron siglos persiguiendo "idolatrías escondidas" sin entender que no perseguían una resistencia: perseguían una *mudanza*, ya consumada, a un domicilio que no tiene dirección.
+Era buena. Siempre había sido mejor que él en lo suyo. En Ur también.
 
-De los meses del sitio guardo un acta que no está en ninguna crónica de ningún bando, y la pongo aquí porque este libro colecciona exactamente estas: una noche sin luna, en el rumbo de Iztapalapa, vi cruzar el lago una canoa cargada de niños — los sacaban del cerco, como se pudo sacar a tan pocos —. Las patrullas de bergantines barrían el agua; la canoa iba directo hacia una. Y el lago, en un tramo de cien brazas, se llenó de niebla. Una niebla baja, espesa, absurda para la estación, que duró exactamente lo que la canoa tardó en pasar y se deshizo después como se deshace el vaho de un vidrio. Los de la patrulla la maldijeron como se maldice al clima. Yo me quedé mirando el agua, porque yo sí sé lo que cuesta una niebla a contratemporada en un lago agonizante: la vi pagarse. Sentí a alguien del agua —no diré quién; su nombre tiene dueños— quedarse a oscuras de sí mismo por un rato largo, vaciado, como se queda una casa cuando empeña el último mueble bueno. Una canoa de niños, contra la caída de un mundo. Los dioses de esta tierra ya no podían salvar a su ciudad. Pudieron, esa noche, con todo lo que a uno le quedaba, comprar cien brazas de niebla. En mi archivo, desde entonces, esas dos frases valen lo mismo — ya lo dije de otra agua y otra pasarela, y lo sostengo: los milagros de la derrota no se miden por el tamaño. Se miden por el precio.
+Tenía la tablilla en la rodilla. Veintiocho renglones. Los leyó de arriba abajo, sin prisa, y le pareció estar leyendo la carta de uno de esos príncipes de la costa que juran siete veces y siete veces.
 
-Dos de ellos, nada más, quisieron además firmar mi libro.
+¿Qué sabía ahora? Lo hizo despacio, porque las cuentas hechas con prisa ya le habían costado dos veces lo más caro.
 
-El primero fue el fuego viejo. Huehuetéotl, el arrugado, el señor del centro del hogar, que era anciano ya cuando los mexicas llegaron al valle y había visto pasar a los pueblos como pasa la leña. Vino a mi campamento de la orilla, del tamaño de un abuelo cualquiera, se sentó en mis brasas —dentro de ellas, con la naturalidad de quien se sienta en su silla— y me dijo: "Yo ya me he mudado seis veces, escribana. Sé cómo se hace. Pero ya estoy viejo para mudarme sin papeles. Apúntame, para que aunque me pierda yo, no se pierda que estuve." Firmó con una brasita, quemando su nombre en la página, que es la única firma de fuego que tiene mi libro.
+Sabía que decía «habitada» delante del serrín. Nada más. No sabía si mentía siempre o a ratos. No sabía si las nueve «vacías» del primer día eran verdad, puestas ahí para dar crédito a lo demás, o si entre esas nueve estaba lo único que valía. Podían estar las veintiocho llenas y ella mentir solo cuando no veía nada, por no desilusionarlo; a las muchachas las educan para eso. Podían estar las veintiocho como la del serrín.
 
-El segundo llegó al día siguiente, cuando el fuego viejo le contó. Llegó con las nubes bajas de agosto, un señor bajo y macizo que olía a tierra mojada, y no venía huyendo: venía *calculando*, como calculan los suyos, por ciclos largos. "El agua entra después de la lumbre, para no apagarla", dijo, cediendo el turno con esa cortesía de temporal que después le conocí durante cinco siglos. Y antes de firmar me hizo la única pregunta técnica que me ha hecho un dios sobre el contrato: "¿Tu libro aguanta agua?" Le dije que había aguantado tres naufragios. Asintió, conforme, como quien contrata un impermeable, y firmó.
+Se levantó. Golpeó la séptima con los nudillos.
 
-Me quedé en esta tierra un siglo largo. No lo decidí: lo fui decidiendo, que es como se deciden las cosas largas. Aquí estaba pasando lo que a mi gremio le importa: el experimento más grande de supervivencia divina de la historia, una mudanza de cielos enteros en tiempo real. Y aquí, además, estaba el cerro.
+Madera.
 
-El censo de la mudanza me tomó décadas, y fue el trabajo de campo más fino que he hecho en cuatro milenios, porque por primera vez mi oficio no consistía en encontrar dioses sino en encontrar *escondites*. Aprendí a leerlos. Aprendí que cuando un pueblo le hace fiesta grande a un santo recién llegado, hay que mirar a qué cerro le queda de frente la capilla y a dónde se va, de noche, la mejor parte de la comida. Aprendí que hay danzas donde el que baila con la cabeza de venado no está representando nada: está *prestando el cuerpo*, una tarde al año, con el permiso de todos y el conocimiento de ninguno. Aprendí que un señor del monte puede vivir generaciones dentro de una mayordomía, pasando de cargo en cargo como pasa un niño de brazo en brazo, alimentado por una devoción que en los papeles de la parroquia tiene otro destinatario. Los frailes más finos lo olieron siempre —ya cité la desconfianza de Sahagún, que era la mejor nariz de su siglo—, y un siglo después un licenciado de las tierras calientes juntó en un tratado los conjuros que le sacó a la gente a fuerza de paciencia y de azotes, escandalizado de que en ellos el tabaco se llamara a sí mismo con nombres floridos y el agua respondiera por títulos de señora. Su libro está en las bibliotecas de ustedes. Lo he leído con el cuidado con que se lee el informe de un enemigo honrado: el licenciado creía estar levantando un censo de supersticiones. Estaba levantando, sin saberlo, el directorio de la mudanza: la lista de los nombres en clave con que los de arriba de esta tierra siguieron cobrando, de a poquito, en la ventanilla de al lado.
+Como hacía tres años, y como hacía cuarenta.
 
-Y tengo que asentar también el precio, porque la mudanza se cuenta fácil y no fue fácil: la clandestinidad de los de arriba la pagaron los de abajo. En 1539 estuve en la plaza grande de esta ciudad la mañana en que quemaron a un señor de Texcoco, nieto del rey poeta, criado por los propios frailes, letrado en las dos lenguas. El expediente existe; está en los archivos de ustedes; pueden leer de qué se le acusó: de guardar en su casa lo que su abuelo le dejó, y de decir en voz alta que cada pueblo tenía su manta y su manera. Lo vi arder con la entereza de su casta, y vi la plaza llena, y vi a los indios de la plaza mirar aquello con un silencio que los frailes tomaron por escarmiento y que yo, que llevo cuatro milenios leyendo silencios, leí como lo que era: la última lección de la mudanza, aprendida en carne ajena. *Ni en la casa. Ni en la voz. Más adentro.* Después de él, el tribunal no volvió a procesar indios por su fe —el escándalo les duró para siempre; consta también—, y es el único tribunal que he visto retroceder avergonzado en cuatro mil años. A don Carlos no lo registra mi libro, porque mi libro no registra mortales, y esa cuenta pendiente ya dije en otro capítulo lo que me costó. Lo registro aquí, donde sí me dejan: murió un hombre por el delito de heredar. Los de arriba de esta tierra sobrevivieron escondidos en las costumbres. Que conste quién pagó el escondite.
+Lo que sí tenía era otra cosa, y la traía en el cinto. Se la había quitado a un mozo de la cuadra una luna antes, sin enojo; el mozo se había puesto gris. Era un pedazo de jarra del tamaño de media mano, rayado a clavo. Ay lo había tomado por una cuenta de forraje. Le dio la vuelta a la luz y eran cuñas.
 
-A muy pocos les ofrecí la inscripción en esas décadas, y casi todos me contestaron lo mismo, cada quien a su modo: que no. El más claro fue un señor de las nubes chicas, un primo menor del que después firmó, que me recibió en su cueva de ofrendas con mazorcas de tres colores y me dijo, señalando el cerro con el mentón: "Tu libro es de nombres, escribana. Nosotros ya quedamos en dejar el nombre en la puerta. El que se muda con todo y nombre no se mudó: nada más cambió de domicilio para que lo encuentren." Cuatro milenios de contratos, y la teoría de la clandestinidad mejor enunciada que conozco me la dijo un señor del temporal con la boca llena de esquite. Por eso mi censo de esta tierra tiene tantas páginas de señas y tan pocas de nombres, y por eso está incompleto con orgullo: es el único censo que he levantado donde el hueco no es derrota mía. Es victoria de ellos.
+Cuñas de las de ahora, de las de las cartas. Pero no decían nada en la lengua de las cartas. Tuvo que leerlas en voz alta, sílaba por sílaba, como un aprendiz, para oír que debajo había habla de Egipto, de la calle: el apodo de uno que no se nombra, una palabra de pedir, el nombre del mozo.
 
-—
+Reconoció la mano antes de acabar. No la del mozo, que lo había copiado como copia un pato. La que estaba detrás.
 
-Del cerro tengo que escribir despacio, porque esta es la página donde más fácil se miente, y este libro no me deja, y aun así hay maneras finas de mentir que consisten en elegir qué contar. Voy a contarlo todo lo que sé, que es poco, y a señalar el hueco, que es grande.
+Preguntó con maña, que era lo suyo. Media cuadra traía uno. Las lavanderas. Los barqueros. La mujer que le llevaba el pescado a Tey lo tenía cosido en el dobladillo. Nadie sabía de dónde habían salido; se los había pasado una comadre.
 
-Al norte de la ciudad, junto al lago, había un cerro bajo llamado Tepeyac, y en él, desde mucho antes de los mexicas, un adoratorio de la madre. Tonantzin, le decían los que subían: *nuestra madrecita*. No era un nombre propio sino un título, y lo llevaban varias señoras de arriba, como pasa con las madres, que son muchas y son una. Yo subí a ese cerro en 1523, en mi primer censo de la mudanza, y encontré el adoratorio ya derribado por los frailes y el cerro pelón, y en el aire del cerro... anoto exactamente lo que anoté esa tarde: *presencia sin domicilio. Como casa recién barrida que espera visita.*
+Ahí sí se sentó a pensar.
 
-Lo que pasó después está en los documentos de ustedes y en sus disputas, y no seré yo quien las dirima. Consta que a mediados del siglo, en ese mismo cerro, ya había una ermita nueva y una devoción enorme a la Virgen María bajo una advocación que el mundo entero conoce ahora. Consta que los naturales subían por decenas de miles, desde leguas, como habían subido siempre, y que le decían a la Señora, en su lengua, *Tonantzin*. Y consta —en la pluma del más grande de los frailes sabios, Sahagún, que amaba a este pueblo y desconfiaba de este cerro— la queja: que aquello olía a culto antiguo con nombre nuevo, y que nadie podía estar seguro de a quién le rezaba tanta gente.
+Tres años, y media cuadra suya. Se lo apuntó con su risa corta: tenía mozos en todas las cervecerías para saber quién juntaba gente, y un tiesto no junta a nadie. Llevaba dos vidas mirando hacia arriba, a los rapados, a la reina, a los cuartos del fondo. Nunca se le ocurrió mirarle el puño al que le cepillaba los caballos.
 
-Fui. Claro que fui. Fui décadas, con mi libro, entre los peregrinos.
+No era un robo. Eso lo entendió enseguida, y le molestó más que si lo fuera. Ella no le estaba quitando nada de las cajas: estaba regalando en la calle lo mismo que él guardaba para vender. Tres palabras y un tiesto. Sin casa grande, sin hombre rapado, sin nadie que llevara el recado. Un país que aprende a rezar en el puño no va a pagar un trono por que le devuelvan un cuarto del fondo.
 
-Y aquí está el hueco, señalado con mis dos manos:
+Mal negocio, para el que vende cuartos del fondo.
 
-No encontré en el Tepeyac a ninguna señora de mi censo. A ninguna de las madres de este mundo que yo tenía vistas y contadas en la mudanza. Si alguna se escondió ahí, se escondió mejor que ninguno de los siete mil que he conocido, y llevo cuatro milenios sabiendo cómo se esconden los de arriba.
+En Ur ya se lo había hecho, a su modo. Él tenía las lanzas, los graneros, la puerta del canal. Ella tenía una pieza que cualquier niño se aprendía en dos tardes.
 
-Tampoco encontré vacío. El cerro no estaba como la ciudad blanca del Atón apagado, ni como los templos de la gran hambruna. Estaba *habitado*. Había allí una atención — no la nombro más porque los sustantivos afirman, y yo aquí no afirmo—, algo que recibía a esas decenas de miles y no se los comía. Esto lo subrayo, porque es el único dato técnico que puedo ofrecer y no lo he visto en ningún otro santuario del mundo en cuatro mil años: toda devoción alimenta a alguien; así funciona el cielo entero, es la ley primera de mi oficio. Y yo, en el Tepeyac, con el libro en las manos, nunca pude medir *hacia dónde* iba el alimento. Subía la fe como sube en todas partes, y no engordaba a nadie de mi censo, y no se perdía. Iba a algún lado que mi contabilidad no alcanza.
+Guardó el tiesto. Le mandó al mudo de las lámparas sacar esa misma noche la caja del serrín y echarla a un horno; no había llegado a apuntarla. Subió la rampa agarrado a la pared.
 
-Ofrecí la inscripción, como era mi deber. Una sola vez, una mañana de diciembre, con el cerro lleno y las candelas encendidas. Y recibí lo que recibí en Nicea, y en la sala del Templo vacío: la certeza de ser leída de vuelta, entera, hasta el fondo, y declinada sin descortesía. La misma firma sin firma. El mismo peso amable.
+La otra que regalaba era su propia hija de leche, y a esa la fue a ver de día.
 
-Saquen ustedes la conclusión que quieran; conclusiones hay de sobra en este asunto: las de los frailes, las de los sabios, las de los millones que suben cada diciembre y no necesitan mi contabilidad para nada. Mi libro solo admite lo que consta, y lo que consta es esto: en el cerro del norte hay una página de esta tierra que se parece a mi página en blanco. No digo que sean la misma. No digo que no lo sean. Digo que las dos se dejan querer y no se dejan escribir, y que una escribana sabe cuándo un silencio es una puerta cerrada y cuándo es una puerta que te está mirando.
+La reina lo recibió en la sala de las columnas, sentada, con la corona azul puesta. Desde la última cosecha firmaba junto al rey; los escribas habían tenido que aprender a poner dos nombres donde iba uno, y ella despachaba con el visir las mañanas en que al rey no lo sostenían los brazos, que ya eran casi todas. No se levantó. Tampoco lo dejó de pie: le señaló la silla baja, la de la rodilla.
 
-La del Tepeyac mira.
+—Te ves cansado —dijo.
 
-Bajé aquella mañana de diciembre con mi libro sin estrenar, entre miles que bajaban con los ojos brillantes, y una mujer ya mayor, descalza, que bajaba a mi lado, me vio la cara de trabajo y me dijo, con toda la compasión del mundo, en náhuatl:
+—Estoy viejo. Es distinto; con lo otro se duerme y se quita.
 
-—¿No te concedió, madrecita?
+Ella sonrió con las dos arrugas. Ay las había visto salir. La había cargado en hombros para que viera una procesión, en Ajmín, cuando pesaba menos que un cabrito, y ella le había jalado las orejas para que girara a la izquierda.
 
-—No vine a pedir —le contesté—. Vine a apuntar.
+—Mandaste un hombre al sur —dijo él, sin reproche—. Uno de tu casa, con un lienzo de regalo. No lo escondiste mucho.
 
-Ella asintió, muy seria, como quien conoce el problema, y me dijo la frase con la que voy a cerrar este capítulo, porque en cinco siglos no he encontrado ninguna mejor, y porque la dijo una anciana descalza y no un teólogo, que es como esta tierra dice sus mejores cosas:
+—No lo escondí nada. Quería que lo supieras por mí.
 
-—Ay, hija. Hay cosas que no se apuntan. Por eso venimos a verlas.
+—¿Y qué les dice tu hombre a los rapados?
+
+—Que barran sus patios. —Lo miraba con aquellos ojos largos y quietos—. Nada más. Que si alguien barre el patio de una casa cerrada, y pone un cuenco de agua, mis medyay de allá van a estar mirando el río.
+
+—Gratis.
+
+—Un patio barrido no cuesta, padre.
+
+Le decía así desde niña. No era el título. Ay sintió la palabra donde la sentía siempre, y sintió también, debajo, el canto de la navaja.
+
+—El rey vive —dijo—. Si le llega que en la casa grande del sur hay agua en un cuenco, se nos muere de eso antes que del pecho.
+
+—No le va a llegar. Ya no le llega nada. —No lo dijo con dureza—. Pentu le da hasta la crecida. Yo le doy menos. Y cuando pase, no quiero que suban por el río con diez años de hambre a buscar a mis hijas. Quiero que para entonces lleven una luna barriendo.
+
+Era lo que él mismo le había dicho a otra muchacha, casi con las mismas palabras, en la sala de su jardín. La había criado demasiado bien. Lo había apuntado una mañana junto a una pila de agua y ahora la cuenta venía a cobrarse.
+
+—Hay modos de devolver —dijo con cuidado—. En orden. Casa por casa, con quien responda. Lo que se da de golpe se agradece un día.
+
+—¿Y lo que se vende?
+
+No había subido la voz. Tenía las manos quietas en los brazos de la silla.
+
+Ay la miró. Llevaba cinco años haciéndose una pregunta delante de ella y nunca se la había hecho en voz alta: cuánto sabía. Había una cuerda cortada en la última caja, la del león. La encontró así una noche, unos meses antes de la recepción, y no la repuso para acordarse. Al hombre de las llaves lo sacaron del río esa luna; de eso se había ocupado él, y el hombre se fue sin decir a quién le había abierto. Por esos días la de Mitanni, la que gritaba todo, dejó de aparecer, y a su nombre le pasaron el cincel en veinte paredes por orden de esta misma mujer. Ay había sacado la cuenta más cómoda: que su niña había visto un peligro para él y lo había quitado de en medio, callada, como se le quita una piedra del camino a un padre que ya no ve bien.
+
+Era una cuenta que salía entera. Ahora sabía qué clase de cuentas le salían enteras.
+
+—Tú dime qué quieres que haga —dijo— y lo hago.
+
+—Que descanses. —La reina se levantó entonces, y le puso un momento la mano en la cabeza, como él se la había puesto a ella mil veces—. Has cargado mucho. Deja que lo demás lo cargue yo.
+
+Salió de ahí con la bendición y sin el negocio.
+
+En el carro, mientras Najt llevaba los castaños al paso, hizo la cuenta que le quedaba.
+
+Si ella abría las casas del sur gratis, él llegaba tarde con sus cajas. Si además las cajas estaban como la del serrín, llegaba tarde y con leña. Y no podía saberlo, porque sus ojos le mentían con muy buena letra.
+
+Entonces, qué tenía.
+
+Tenía una carta, llegada del norte hacía cuatro días: el general le mandaba decir que en Menfis los cuarteles estaban quietos y que así iban a seguir, mirara quien mirara el río. Era un hombre joven para lo que mandaba y no creía en nada que no pudiera formar en filas. Con ese se entendía sin recitar.
+
+Tenía el oro de doce hornadas, que no figuraba en ningún rollo desde que el rollo de Userhat dormía en su cofre.
+
+Tenía al niño. Diez años, un pie malo, la única cabeza de varón en una casa llena de hijas. Una reina puede firmar junto a un rey; cuando el rey se acaba, las Dos Tierras quieren ver a alguien con trenza de lado subir a esa ventana. El que tenga al niño esa noche tiene la ventana.
+
+Y tenía una sola manera de saber qué había en sus cajas, que era la misma de siempre, solo que ahora había que cobrarla.
+
+No iba a ponerle la mano encima. Lo había dicho y lo sostenía; una muchacha rota no ve derecho. Pero ella, que con su propia vida era descuidada como todos los que vuelven, llevaba tres años alzando el puño cada vez que cruzaba su portón. Había un muchacho en su cuadra que comía tres veces y que nunca había bajado una rampa. El que baja y ve, ya vio. Eso no lo escogía Ay. Lo escogía lo que hubiera abajo.
+
+Le pesó. Lo apuntó, por no mentirse: el muchacho tenía buena mano con los potros.
+
+No esa noche. Para eso hacía falta que el rey ya no estuviera, y que ella no tuviera reina a quien correr.
+
+Tey lo esperaba en el portón, con el chal en los hombros a pesar del calor. La última vez que se lo había visto puesto así se moría una princesa.
+
+—Vino la que lava en palacio —dijo—. Esta mañana no pudo subir al carro. Lo cargaron. Dice que echó sangre en el lienzo, mucha, y que la reina mandó cerrar las puertas del templo chico para que nadie lo viera bajar.
+
+Ay bajó del carro. Le temblaba la rodilla y no era de pena.
+
+—¿Dónde está el príncipe?
+
+—En el palacio del norte, con las hermanas. Hoy no tocaba que viniera.
+
+—Najt. No desenganches.
+
+Tey le agarró el brazo.
+
+—¿Para qué lo quieres aquí? Está con su gente. Su padre se está muriendo.
+
+—Por eso, mujer. —Le dio dos palmadas en la mano, con cariño, y se la quitó de la manga—. Tráiganme al niño.

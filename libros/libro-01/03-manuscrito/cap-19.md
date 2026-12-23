@@ -1,67 +1,201 @@
-# 19. Nalanda
+# 19. El Oculto
 
-Del registro. India, hace ochocientos años.
+Le sacó el barro de la boca ella misma, antes de que llegaran las que lavan.
 
-Llegué tarde a la India, como todo el mundo occidental, y con los mismos prejuicios de todo el que llega de gremios establecidos: creía que iba a inscribir un panteón más. Pasé dos siglos entendiendo que no había tal panteón sino una contabilidad más honda, y que por primera vez en tres mil años el problema no era que los dioses no quisieran firmar mi libro.
+Salió entero. Por fuera tenía los dos signos; por dentro, la marca de los dientes de su padre, uno por uno, y el hueco de la muela que le faltaba desde el camino de Mitanni. No lo rompió. Lo envolvió en el trapo de la arcilla y lo puso en el fondo del estuche, debajo de las cañas.
 
-El problema era que mi libro, allá, era redundante.
+Lo enterraron al tercer día, en la arena donde enterraban a los extranjeros, del lado del farallón. Meryt cargó de un extremo. Ipu, que no cabía por la puerta de la casa, esperó afuera y caminó detrás, balanceándose, sin decir una palabra en todo el trayecto.
 
-Me lo explicó un monje viejo en Nalanda, la primera vez que pasé, con una amabilidad que todavía me arde:
+Del chambelán Tutu llegó un rollo de lino y un recado: la Casa de la Correspondencia lamentaba al intérprete, y ya no iba a necesitar a quien le amasaba el barro.
 
-—Tu registro apunta qué dioses viven y cuáles mueren, ¿verdad? —Sonrió con sus encías—. Aquí eso lo apunta la doctrina desde hace mil quinientos años, señora. Todos mueren. También los dioses. Sobre todo los dioses: mientras más alto el cielo, más largo el aceite y más segura la lámpara de apagarse. Tu libro es un censo; el nuestro es la ley. ¿Para qué contar ovejas si ya sabes que todas duermen?
+De la casa del sur llegó una caja de madera buena para el cuerpo, dos plañideras pagadas, grano. Y llegó Tey, en persona, a pie desde el carro, con los pies hinchados y la cara deshecha. Abrazó a Naya en mitad de la calle. Olía a pan de dátil. Le dijo «mi niña» y le lloró en el pelo, de verdad, con hipo, y Naya se quedó tiesa entre aquellos brazos buenos, con los suyos colgando, hasta que no pudo más y los levantó.
 
-Nalanda. Cómo la cuento a ustedes, que la conocen por sus cimientos pelones y sus ladrillos rojos alineados para turistas. Era la universidad más grande del mundo y no había segunda: monasterios de nueve pisos, diez mil estudiantes, maestros que venían de Corea, de China, de Java. Y la biblioteca —tres edificios; al mayor le decían "el que toca las nubes"— con cientos de miles de manuscritos: toda la doctrina, y con la doctrina, la descripción más exacta jamás escrita de la fauna de arriba: los cielos por pisos, sus habitantes, la duración de sus vidas en cifras que daban vértigo, y las cinco señales de su muerte, apuntadas con la frialdad de un manual de enfermería.
+Eso fue lo peor de esos días. No el entierro.
 
-Los devas no adoraban esa biblioteca. La *frecuentaban*. Era lo que ninguna otra cosa en el mundo fue nunca para los de arriba: un espejo con buen pulso. Bajaban de noche —yo los vi; los bibliotecarios también, y lo apuntaban con toda naturalidad en sus márgenes— a leerse.
+La caja la usó. Su padre no tenía la culpa de la madera. El grano se lo dio a Ipu.
 
-Por eso, cuando ardió, bajaron todos.
+—El grano tampoco tiene la culpa —dijo la partera, y lo puso a remojar.
 
-—
+Se quedó en la aldea. Fue a dejar el saco y no halló para qué volver a una casa con una mesa. Dormía en la cocina, junto a las jarras. De día molía hierbas al lado de un viejo de cráneo rapado que había aparecido ahí una noche y al que Ipu llamaba «mi primo el sordo». El primo no era sordo. Molía bien y canturreaba cosas del sur entre dientes.
 
-Era el final del siglo doce de ustedes. Los reinos del norte caían uno tras otro ante los jinetes turcos, y una partida al mando de un capitán llamado Bakhtiyar Khalji —los cronistas persas lo apuntaron con orgullo; los tibetanos, con duelo; ambos coinciden en lo esencial— cayó sobre Bihar. A Nalanda la tomaron como se toma un almacén. La crónica persa registra la perplejidad de los propios conquistadores: buscaron el tesoro y encontraron libros; preguntaron qué contenían los libros, y cuando por fin hallaron quién les explicara, ya habían matado a los que sabían leerlos.
+De él supo que no lo habían matado en el embarcadero, y por qué. De Meryt supo lo demás: que al jefe de los medyay lo había mandado llamar el visir, que habían estado gritándole media mañana, que tenía a todos sus hombres río arriba y río abajo buscando a un cervecero, y que él los mandaba a buscar con mucho empeño adonde no estaba.
 
-La biblioteca ardió durante meses. No es figura retórica mía: es la tradición que ustedes conservan, y yo la confirmo con estos ojos. Cientos de miles de manuscritos en hoja de palma arden despacio, con un humo dulzón que no se olvida, y aquel invierno el cielo de Bihar tuvo un segundo atardecer permanente, bajito, al ras de los tejados rotos.
+Naya no escribía. Desde la pella de la mesa no había tocado una caña. Ponía la mano derecha sobre la rodilla y la miraba: flaca, con su callo. Esa mano había hecho, con mucho arte, la cosa que volvió por su padre. No quería saber qué más sabía hacer.
 
-Yo llegué al octavo día, con el libro contra el pecho, por caminos llenos de monjes que huían cargando en bultos lo que se pudo: cada bulto, una astilla de la biblioteca. Y la primera noche, acampada en un huerto quemado a la vista de las torres, vi bajar a los devas.
+—Muchacha —dijo Nebamón una tarde, sin dejar de moler—. La gorda de aquí dice que tú ves.
 
-No bajaron como en sus pinturas, en gloria y mandorla. Bajaron como baja la gente decente a un incendio: callados, en ropa sencilla de luz mal disimulada, quedándose en las orillas para no estorbar. Cientos. Los cielos por pisos, vaciándose de curiosos y de deudos sobre una universidad en brasas. Ninguno intervino. No podían, o no les correspondía, o las dos cosas: el fuego era de la historia de los hombres, y los de arriba, para entonces, ya habían aprendido a fuerza de hambre lo que les tocaba y lo que no.
+—La gorda de aquí habla mucho.
 
-Miraban arder su espejo. Yo he mirado así. Sé lo que se les estaba quemando: no información —la doctrina sobrevivió; había copias, había memoria, había Tíbet—, sino el *lugar*. El sitio del mundo donde constaban con exactitud. Se puede vivir sin que nadie te describa; lo saben los pobres y los dioses chicos. Pero perder la única descripción buena que existía de ti es una segunda muerte adelantada, y los devas, que no mueren de hambre de fe, resultaron mortales de eso.
+—Te oí —dijo Ipu desde el otro cuarto.
 
-Śakra me encontró a mí. Yo no lo busqué; una no le manda recado al rey de los Treinta y Tres. Se sentó en mi huerto quemado, del tamaño de un peregrino, con el resplandor del incendio en la cara, y estuvo callado el tiempo que dura una brasa grande. Después dijo:
+El viejo bajó la voz.
 
-—Tú eres la del censo de los dependientes.
+—Dejé a mi señor en un sótano. En un terrón de lodo del río, sobre un ladrillo. Hace un año que nadie le pone luz. Yo le hablo desde aquí, moliendo, pero no sé si me oye o si le hablo a la piedra. —Tenía los antebrazos pelados metidos hasta el codo en el mortero—. No te pido que le lleves nada. Nada más que me digas si sigue.
 
-—Soy.
+Fue de noche. La cervecería tenía la puerta amarrada con cuerda de los medyay, gris de un año. Entró por el corral. La cebada de los sacos se había podrido y había ratones. La tapa de tablas estaba donde dijo el viejo.
 
-—Vengo de ver el tercer edificio. Ya cayó el techo. —Se miró las manos—. Tenemos memoria perfecta, escribana. Yo puedo recitarte los pisos de los cielos y los años de mis muertos sin equivocarme en una sílaba. Y sin embargo, cuando el techo cayó, todos los que estábamos mirando sentimos lo mismo, y ninguno tenía la palabra. Un bibliotecario moribundo nos la prestó, ahí, en la explanada; dijo: "ya no hay dónde comprobarnos". —Levantó la vista—. Quiero constar en la que quede. Enséñame tu libro.
+Seis escalones. Llevaba una mecha en un cuenco y la tapaba con la mano.
 
-Se lo enseñé todo: las leyes, la costura, las páginas cerradas, opacas y suaves, de los que había ido perdiendo. Leyó como leen los reyes buenos: despacio y sin saltarse los muertos. Al llegar a la página en blanco detuvo el dedo a un milímetro, sin tocarla, y me miró con una pregunta que no hizo, y le agradecí que no la hiciera, y él entendió el agradecimiento. Los dos gremios más viejos del mundo son la discreción y la memoria, y esa noche acamparon juntos.
+El sótano olía a tierra y a cerveza muerta. El ladrillo seguía en su sitio. Encima, el cuenco de la grasa, seco. Un plato con tres cáscaras que habían sido cebollas. Y el terrón: lodo del río, del tamaño de un puño, agrietado, con un carnero rayado a uña al que el tiempo le había borrado medio cuerno.
 
-Juró sobre la ceniza tibia, con la fórmula que él mismo pidió componer: no la de los dioses que piden ser sostenidos, sino otra, suya, que quedó en su página y que copio con su permiso eterno: *Consto. No pido más.*
+Miró de frente. No había nadie.
 
-—
+Miró de lado, como a un perro que no se conoce. Tampoco.
 
-Fue al guardar el libro cuando lo vi.
+Se sentó en el último escalón. No sentía el clavo. No sentía nada: ni el peso de la bóveda ni el vaho de la cocina de Ipu. Pensó en cómo decírselo al viejo.
 
-En la orilla del huerto, donde empezaba el camino, había un hombre parado, mirando el incendio. Llevaba ropa de viaje sin polvo. No supe cuánto tiempo llevaba ahí: era de esas presencias que no llegan, sino que uno descubre que ya estaban. Los devas del huerto lo habían visto también, y no se fueron, pero se *acomodaron*, como se acomoda la gente en una sala cuando entra alguien con quien todos tienen historia.
+—Tapa bien esa luz —dijo alguien—. Con ella me encuentran más fácil.
 
-Se acercó sin prisa. De cerca era un hombre de mediana edad, agradable, con el cansancio amable de los que ayudan en los duelos ajenos. Miró mi libro envuelto, luego el incendio, luego a mí, y me saludó con una inclinación pequeña, correcta, de gremio a gremio.
+No venía del terrón. Venía de detrás, de la parte del terrón que la mecha no alcanzaba, y de los rincones, y de debajo del escalón donde estaba sentada. Era una voz seca, sin edad, como viento en un montón de paja.
 
-—Escribana del censo —dijo. Su voz era la cosa más descansada que he oído: una voz sin ninguna urgencia en ningún siglo—. Gran noche para los archivos.
+Naya puso la palma sobre el cuenco. Quedó un hilo de claridad entre los dedos.
 
-—¿Quién la saluda? —pregunté, con la fórmula vieja, la mano en el libro.
+En lo oscuro, a la altura del ladrillo, se abrió un ojo. Uno solo, amarillo, con la pupila acostada, como la tienen las cabras. La miró sin interés y sin miedo.
 
-—Uno del rubro. —Sonrió apenas, mirando las torres—. Mira eso. Meses va a tardar. Los hombres creen que están quemando doctrina, los devas creen que están perdiendo su espejo, los monjes creen que están salvando astillas. Y todos tienen razón y nada de eso es lo que pasa. Lo que pasa es más sencillo: lo compuesto se descompone. Es la única noticia, escribana, y lleva siendo la única noticia desde antes de tu libro. Todo lo demás son maneras de tardarse en leerla.
+El clavo llegó entonces, fino, apenas.
 
-—Mi libro existe para tardarse —dije—. Es su función.
+—Me manda Nebamón —dijo ella—. Quiere saber si usted sigue aquí.
 
-—Lo sé. —Me miró entonces de lleno, y en sus ojos amables no había fondo, no como abismo: como cielo despejado, que es peor—. Y la respeto, no creas. Tú apuntas lo que se acaba, para que acabarse no sea lo mismo que no haber sido. Es un trabajo fino. Yo hago el otro turno del mismo taller: yo soy lo que se acaba, recordándole a lo que se cree eterno que el contrato tiene letra chica. —Se acomodó la manta de viaje, listo para seguir su camino, y lo dijo sin ninguna amenaza, como se comenta el clima entre colegas, y por eso no lo he olvidado en ochocientos años—: Tú y yo hacemos el mismo trabajo, escribana. Yo no llevo libro.
+—Dile que sí. Dile que las cebollas eran de las chicas.
 
-Se fue por el camino del norte, hacia el resplandor. Los devas lo vieron irse sin odio y sin alivio, con esa cortesía tensa que las familias viejas les guardan a ciertos parientes.
+—Está vivo. Lo iban a matar y lo soltaron.
 
-—¿Quién era? —le pregunté a Śakra, aunque el cuerpo ya me lo había dicho.
+—Ya sé. Lo oigo moler. Canta mal.
 
-El rey de los Treinta y Tres tardó en contestar. Estaba mirando el incendio, y su cara, recién jurada en mi libro, tenía la expresión de quien revisa una cuenta muy larga y la encuentra, contra toda esperanza, correcta.
+No dijo más. Naya esperó. En el templo, el del Disco no la dejaba irse; este parecía dispuesto a que se quedara callada hasta el alba.
 
-—El que discute —dijo—. Anduvo años alrededor del Despierto, poniéndole objeciones. Perdió todas. —Se levantó, sacudiéndose la ceniza—. Es lo que más miedo me da de él, escribana, y te lo digo para tu censo: perdió todas las discusiones, y sigue siendo el que menos se equivoca de todos nosotros.
+—¿No le hace falta? —preguntó al fin—. Él cuenta que usted tenía una casa más grande que el palacio. Un lago. Oro hasta el techo.
+
+—Nunca necesité el oro. Lo necesitaban ellos.
+
+—¿Para qué?
+
+—Para creer que alguien tan grande los oía. —El ojo parpadeó, despacio—. A un sótano venían nueve. Me alcanzaba.
+
+—Ya no viene nadie.
+
+—Viene un viejo, desde una cocina. No tiene que traer los pies.
+
+—Pero usted está aquí. En eso.
+
+—¿Tú crees que quepo en eso?
+
+Naya miró el terrón. Luego lo oscuro de alrededor, que era bastante más.
+
+—Estoy donde me hablan —dijo la voz—. El lodo es para ellos. Para que tengan hacia dónde voltear la cara.
+
+Ella se abrazó las rodillas. Sin haberlo pensado, empezó a contarle lo de la bóveda. Las cajas en fila. La hembra que ofrecía la frente. El de la cabeza de ave, quieto como un perro sin dueño. Y el de la caja angosta, al que se le estaba yendo el cuello.
+
+—Ese comía por diez —dijo el Oculto—. Le llevaban bueyes enteros. Se acostumbró.
+
+—Se está volviendo de los que no pueden tragar.
+
+—Sí.
+
+—¿Y usted?
+
+—También. Más despacio. —Lo dijo como quien dice la hora—. No pongas esa cara. No te pedí lástima y no sabría qué hacer con ella.
+
+—¿Por qué más despacio?
+
+—Porque no ocupo tanto. ¿Cuánto mide el lodo?
+
+—Un puño.
+
+—Me sobra la mitad.
+
+—Ellos están en cajas más altas que yo. Con cuerda y con sello. A oscuras.
+
+—Están donde les enseñaron que vivían. Les dijeron cada mañana, con incienso, durante más años de los que tiene tu lengua: tu casa es así de ancha, tu cuerpo es este de oro, sin esto no eres. —El ojo se cerró y volvió a abrirse—. Uno se lo acaba creyendo. Yo no, pero a mí me pusieron de nombre que no se me ve. Tuve ventaja.
+
+—¿Pueden salir?
+
+No contestó. El ojo siguió abierto, sin prisa.
+
+Naya se contestó sola, a tropezones, porque aquel silencio empujaba.
+
+—A la Grande le quitaron su barro. A la de la partera. Se lo llevaron en una bolsa. —Lo estaba viendo: aquel bulto del tamaño de un cuenco, encaramado en el borde, de malas, y a Ipu picando cebolla y hablándole a la jarra como si nada—. Y no se fue. Se sentó en una jarra. Nadie le dio permiso.
+
+—No.
+
+—Se hizo chica. —Miró el terrón—. Usted cabe en medio puño y ella en el borde de una jarra. No es el barro. Es que Ipu le siguió hablando, y ella se fue a donde le hablaban.
+
+—Sí.
+
+—Entonces los de la bóveda podrían. Si alguien los llamara desde otro lado.
+
+—Tenían un país para eso.
+
+—El país tiene miedo. Les rompen lo que hallan. Les raspan las paredes. —Se le juntaban las cosas más rápido de lo que podía decirlas—. Pero les hallan lo que abulta. Y lo que tiene nombre. A la Grande nadie le dice el nombre de las paredes. «La Grande, no le digas de otro modo», me regañó la partera. Eso no lo pica una cuadrilla, porque no está en ninguna piedra. Es como le decía la abuela de alguien.
+
+—No van a querer —dijo la voz, sin alzarse—. Hacerse chico duele. Pregúntale a la gorda.
+
+—La Grande quiso.
+
+—La Grande nunca tuvo lago.
+
+Naya se quedó con eso un momento.
+
+—Algunos querrán. —Lo dijo terca, como corregía un signo—. Yo no puedo bajar a decírselo. No vuelvo ahí. Pero a mí no tienen que oírme. Tienen que oír que los llaman. Una que muele, una que pare. Como el viejo a usted.
+
+—El viejo lleva cuarenta años. No se le olvida.
+
+—A los demás sí. Con miedo se olvida. —Ahí le faltaba un pedazo, y lo supo. Lo buscó en lo oscuro y no lo halló.
+
+La mecha chisporroteó bajo su mano. Le dolía ya la ceja de verdad, y sintió la gota tibia bajarle al labio.
+
+—Vete —dijo el Oculto—. Me cuesta que me miren. Dile al viejo que lo oigo.
+
+El ojo se cerró. El sótano volvió a ser un sótano con un ladrillo.
+
+Naya subió los seis escalones a tientas.
+
+No durmió. Al amanecer, Meryt entró en la cocina con los ojos como dos higos. Venía del norte.
+
+—Pasó el noveno hace una luna y no se levanta —dijo—. Se le bajó al pecho. Ya no tose: hace un ruido. Y tiene el puño abierto, Naya. El tiesto se le cae y no lo busca.
+
+Ipu dejó lo que hacía. Nebamón dejó de moler.
+
+Naya fue al rincón donde tenían los cacharros rotos. Escogió un pedazo de jarra del tamaño de su palma, liso, sin filo. Sacó el estuche de debajo de la estera. La caña estaba donde la había dejado, encima de un trapo que no desenvolvió.
+
+Tardó en poder agarrarla.
+
+No se escribe con caña en barro cocido. Rayó con la punta de un clavo, apretando, como había hecho Hori con su nombre. La mano le temblaba y las cuñas le salieron derechas. Eran de las de ahora, las de las cartas, pero no decían nada en la lengua de las cartas: las usó por el sonido, igual que aquella tarde en el umbral, para poner palabras de la calle de Egipto con las marcas de su tierra.
+
+Tres.
+
+El apodo, que no era un nombre y no lo podía picar nadie. Lo que se pedía. Y el nombre del que pedía, para que supieran quién.
+
+*Oculto. Mira. Hori.*
+
+—¿Qué dice? —preguntó Meryt.
+
+Se lo dijo. Se lo hizo repetir. Tres palabras caben en cualquier cabeza.
+
+—Se lo pones en la mano y le cierras los dedos. Se las dices tú hasta que las diga él. No tiene que entender las rayas. Nada más saber que ahí están.
+
+—¿Y eso lo cura?
+
+—No sé. —Era la verdad y no tenía otra—. Es para que no se le olvide hacia dónde.
+
+Nebamón se había acercado. Miró el tiesto sin tocarlo, moviendo los labios. No sabía leerlo. Se pasó el antebrazo por los ojos y volvió a su mortero.
+
+Meryt tardó cuatro días en volver. Entró gritando desde la calle.
+
+—¡Se sentó! ¡Pidió pan! ¡Me dijo que el pan estaba duro, el desgraciado! —Reía y lloraba, y abrazó a Ipu, que no se dejaba—. Trae los dos en el mismo puño, el de su nombre y el otro. No deja que se los quiten ni para lavarlo. Dice las palabras él solo, de corrido, como una cuenta.
+
+Naya salió al umbral porque no cabía de pie en la cocina con lo que sentía. Las calenturas se quitan. Pentu lo decía: el que pasa el noveno, casi siempre. Podía ser eso. Se miró la mano derecha y no supo.
+
+Esa tarde vino la madre de Hapu, que vivía en la tercera calle. No pidió nada. Se quedó en la puerta, con las manos en el delantal, hasta que Ipu le preguntó qué se le ofrecía.
+
+—Uno de esos —dijo la mujer—. Para la del parto. Antes yo tenía una en la repisa.
+
+Naya hizo siete antes de que oscureciera.
+
+Volvió a su casa esa noche por la caja de arcilla y por la paleta de su padre. Entró a la ciudad con las últimas luces. En su calle había cal en dos puertas más. Frente a la suya, sentado contra el muro de enfrente, donde había dormido Ruru tantas noches, había un hombre.
+
+Pensó que era el relevo. Los medyay andaban todos en el río.
+
+El hombre se levantó al verla. No traía bastón ni peluca de soldado. Tenía el andar de los que andan entre caballos desde chicos, y aun a diez pasos olía a caballo y a paja. Naya lo conocía. Lo había visto durante un año, cada tres días, cepillando a los castaños en el patio de la casa del sur.
+
+—Buenas noches —dijo el mozo, con respeto, quitándose de en medio para que ella llegara a su puerta—. El Padre del Dios quiere saber que llegas bien.

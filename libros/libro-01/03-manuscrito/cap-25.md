@@ -1,45 +1,163 @@
-# 25. Los que cruzaron el mar
+# 25. Las señales
 
-Del registro. La Habana, 1847. Escrito con permiso, y con las manos lavadas.
+El rey tardó seis días en morirse, y la ciudad los pasó con la cabeza vuelta hacia el palacio como un rebaño hacia la puerta del corral.
 
-Empiezo este capítulo distinto a los demás porque su historia no es mía para contarla entera. Los señores de los que aquí hablo están vivos —vivos hoy, creciendo hoy, con sus casas llenas hoy— y a los vivos no se les hace crónica sin permiso. Lo pedí. La respuesta fue la que era de esperarse de ellos, y la pongo al final, porque es la mejor línea del capítulo y no la escribí yo. Aquí va únicamente lo que me consta de una tarde de 1847, contado con el cuidado con que se toca el altar de otro.
+No hubo carro. No hubo himno. Las panaderas siguieron cargando las mesas del templo pequeño las dos primeras mañanas, por costumbre, y a la tercera nadie les abrió el horno. Pentu no salía del cuarto del enfermo. Meryra tampoco. Los servidores rapados se sentaban en los corredores, de espaldas a la pared, y los que pasaban por la calle los oían cantar bajito la parte de los pollos en el huevo.
 
-—
+Lo demás lo traía Meryt, que lavaba para ocho casas y esos días habría podido lavar para veinte.
 
-Yo cruzaba de Europa a Veracruz, con escala larga en La Habana, y en el puerto —los puertos siempre han sido mi mejor archivo; todo lo que el mundo mueve pasa por sus muelles, incluido lo de arriba— sentí lo que mi oficio no sentía desde hacía siglos: presencia divina *nueva*. No un sobreviviente de mi libro escondido en una costumbre. Algo con la fuerza de los tiempos antiguos, hondo y ancho, viviendo del otro lado de la bahía.
+—Al príncipe lo sacaron del palacio del norte el primer día —contó en la cocina, exprimiendo un lienzo que no estaba mojado—. En el carro del Padre del Dios, con las cortinas echadas. Está en la casa del sur. La reina mandó por él dos veces. Las dos veces le contestaron que el niño amaneció con calentura y que no conviene moverlo.
 
-Crucé en la lanchita de Regla, entre canastas y jornaleros, hacia el pueblo de la ermita, y no tuve que buscar. En la orilla, mirando el agua con las manos en la cintura, había una señora grande vestida de azul y blanco, y el mar de la bahía se movía a su alrededor como se mueven los perros junto a su gente: sin necesidad de órdenes.
+—¿Tiene calentura? —preguntó Ipu.
 
-Supe ante quién estaba porque mi oficio es saber, aunque su nombre no estuviera en mi libro: la madre de las aguas. La señora que los suyos trajeron del otro lado del otro mar.
+—Tiene un potro nuevo. Me lo dijo la que le tiende la cama.
 
-Me presenté con las fórmulas. Ella me miró de arriba abajo, el tiempo justo, y dijo:
+—¿Y Hori?
 
-—La del libro de los muertos de allá. —No era pregunta; las madres no preguntan lo que ya saben—. Te sentí bajar del barco. Cargas pesado, hija. Siéntate.
+—Hori lo pasea en el potro. —Meryt dejó el lienzo—. Lo vi ayer desde el portón. Me alzó el puño. Ya no me dejan pasar del portón, Naya. Antes sí.
 
-Nos sentamos en el muro del malecón de Regla, frente a la ermita de la Virgen que mira la bahía, y ahí, esa tarde, la señora del mar me contó lo que quiso contarme — ni un dedo más — de la travesía de los suyos. Este cuaderno reproduce lo esencial, que ya está, además, en los archivos de los hombres, porque esta historia los esclavizados la escribieron con su memoria y los historiadores de ustedes la han ido documentando letra por letra: cómo cruzaron el océano en las bodegas de los barcos negreros cientos de miles de personas arrancadas de sus tierras; cómo no pudieron llevar nada — ni imagen, ni tambor, ni semilla —; y cómo, en ese nada absoluto, los suyos cruzaron de todos modos.
+Naya no dijo nada. Tenía un tiesto liso en la rodilla y el clavo en la mano, y llevaba un rato sin rayar.
 
-—Los de tu libro viajan en cosas, ¿verdad? —me dijo—. En estatuas, en bultos, en rollos. Los míos no tuvieron cosas. A los míos los cruzaron *cantados*. —Se tocó la sien—. Aquí. En el canto y en el toque y en el nombre dicho bajito. Cada uno de esos barcos, escribana, con todo lo que era, llevaba en las bodegas más cielo que las catedrales de arriba. Y los de arriba de los amos nunca lo supieron, porque a los amos no se les ocurrió jamás que un dios pudiera viajar en tercera.
+Fue al templo pequeño al sexto amanecer.
 
-Me contó —esto también lo tienen los archivos coloniales, con sus sellos y su tinta, que a veces la historia guarda las pruebas de lo que no entendió— de los cabildos: las cofradías "de nación" que la propia ley de los amos permitió, para que los esclavizados y libres de cada tierra se juntaran los domingos con sus tambores, bajo la advocación de algún santo de la iglesia. Ahí, dijo, en esos patios con permiso, pasó el trabajo fino de tres siglos: cada señor de los suyos aprendió a vivir *dentro* del santo que le prestaba la puerta, como vive la mano dentro del guante, sin dejar de ser mano. El del trueno y el fuego, dentro de una santa de espada y torre. Ella misma, la madre del mar, dentro de la Virgen morena de esa ermita a nuestras espaldas, la que miraba la bahía, la patrona de los que trabajan el agua.
+No llevó cesto. No había a quién enseñárselo: en la puerta, donde siempre formaban los medyay, había un solo hombre sentado en el escalón con el bastón atravesado en las rodillas.
 
-—¿Te ofende? —le pregunté, señalando la ermita con la cabeza, porque era la pregunta de mi gremio—. Vivir con el nombre de otra.
+Mahu no se levantó. Tenía los ojos colorados.
 
-—¿Te ofende a ti que te digan Edna? —contestó, y se rio con el pecho entero, y el agua de la bahía se rio con ella en olitas—. Hija, los nombres son puertas, no son casas. Nosotros lo supimos siempre; los tuyos se murieron por no saberlo. La casa es el toque, la casa es el canto, la casa es la hija que le enseña a su hija. Eso no nos lo quitó ni el barco. Lo demás son letreros.
+—Adentro no hay nadie —dijo—. Se fueron todos a los corredores. Puedes pasar; no creo que hoy te saquen.
 
-Al final, como era mi deber, abrí el Registro sobre mis rodillas y ofrecí la inscripción: a ella, a los suyos, al cielo entero que había cruzado el mar cantado. Le expliqué las leyes, la tercera sobre todo, el testimonio garantizado, la página como último creyente.
+—¿Y usted?
 
-La señora del mar escuchó completo, con la cortesía de las que han presidido consejos. Luego puso su mano un momento sobre mi libro —el Registro se quedó quieto y respetuoso, como se queda el oleaje junto a los muelles buenos— y lo declinó con una frase que dejo aquí tal cual, porque es de las tres o cuatro cosas más grandes que me han dicho en cuatro milenios:
+—Yo cuido la puerta. —Miró el bastón—. Dile a la partera que tenga esas barcas amarradas cerca. Y que no se duerma.
 
-—Guarda tus páginas para los que tienen miedo de que los olviden, hija. Nosotros ya nos morimos una vez, allá en el agua grande, y mira: aquí estamos, con casa nueva y los muchachos creciendo. El que ya cruzó esa agua no firma papeles de eternidad. La eternidad se toca los domingos.
+—¿Cuándo?
 
-—
+—Tú sabrás mejor que yo. Me han dicho que tú sabes esas cosas antes que el médico.
 
-Eso fue 1847, y mi libro no tiene una sola página de los suyos, y es la ausencia más honrosa de mi archivo.
+No se lo había dicho nunca. Naya entendió que tampoco se lo estaba preguntando: lo ponía ahí, entre los dos, como había puesto una vez un trapo desdoblado sobre un banco.
 
-Lo que sigue no me consta a mí: consta al mundo. Ciento ochenta años después, los señores que cruzaron cantados están más vivos que casi todo lo que he inscrito: sus casas se multiplican por este continente y los otros, sus hijos les cocinan, sus tambores suenan de La Habana a los barrios de esta ciudad donde escribo. De todos los caminos de supervivencia que registra esta crónica —la mudanza, el disfraz, el mérito propio, el relato— el suyo es el único que no necesitó de mí ni de nadie de mi gremio, y por eso este capítulo es corto y va con las manos lavadas: hay historias que una escribana solo debe señalar, con respeto, diciendo *ahí*. Ahí hay una casa que el peor barco de la historia no pudo hundir. Su crónica completa les pertenece a ellos, y el día que quieran contarla, sobrarán manos mejores que la mía.
+—No lo he visto —contestó—. A él no me dejan verlo. Pero ayer pasé por el muro del palacio, del lado de las cocinas. Sale calor por debajo. Del que no calienta.
 
-Yo nada más doy fe de la tarde del malecón, y de que al despedirse, la madre de las aguas me compuso el rebozo con dos dedos, como se le compone el cuello a una hija que va a un mal clima, y me dijo:
+Mahu asintió despacio. No pidió que se lo explicara.
 
-—Y tú deja de cargar tan apretado, escribana, que el que carga apretado se ahoga con todo y canoa. Los muertos flotan mejor cuando uno los suelta tantito. Pregúntale al mar, que de eso sabe más que tu libro.
+—Entonces hoy —dijo—. O esta noche.
 
-Llevo ciento ochenta años preguntándole. La señora tenía razón: sabe más.
+Se hizo a un lado en el escalón.
+
+Los tres patios estaban vacíos. En las mesas quedaba el pan de hacía tres días, duro, y los flacos seguían encima: se pasaban las hogazas, las empujaban contra el punto de la boca, las soltaban. Pero eran menos. Naya los contó sin querer. Algunos se habían bajado de las mesas y andaban por el suelo, sin rumbo, como perros en una casa de la que se ha mudado la familia.
+
+El sol todavía no pasaba el muro.
+
+Él ya estaba ahí. Eso fue lo primero que la asustó. Antes llegaba con la luz, detrás de ella, puntual. Ahora estaba sobre el altar en la penumbra gris, solo, y se le veía.
+
+Se le veía entero. Ya no era un resplandor que no cabía en los ojos: era algo del tamaño de una casa de dos pisos, y luego de una casa de uno, que respiraba mal. Lo pardo le había ganado casi todo. Lo que quedaba dorado quedaba en parches, como la pintura en un muro viejo. El sudor ya no le bajaba en hilos: le goteaba, espeso, y donde caía no brillaba.
+
+Y se movía. No hacia ella. Se movía en su sitio, de un lado a otro del altar, levantándose y volviendo a asentarse, como alguien a quien le han puesto brasas en la estera.
+
+—No vino —dijo la voz. Ya no era mansa. Era rápida—. Hace cinco mañanas que no viene. Lo trajeron la otra tarde, cuando yo ya me iba, quiso subir y se cayó. Lo vi caerse. Lo quise agarrar.
+
+—No es culpa de usted.
+
+—No tengo con qué agarrar. Nunca tuve. Le puse luz. —Se alzó, se asentó—. ¿Dónde está?
+
+—En su cama. Está enfermo.
+
+—¿Va a venir?
+
+Naya tenía el clavo sobre la ceja, hondo, como hacía años. Sintió la primera gota tibia en el labio y no buscó las hilas.
+
+—No —dijo.
+
+Las luces menudas se le habían juntado todas en lo alto, apretadas, igual que se aprietan los pájaros en una rama antes de que cambie el tiempo. Eran menos de las que ella recordaba. Mientras miraba, una se soltó. No se apagó: se fue. Cruzó por encima del muro hacia el río, ligera, sin volverse, y detrás de ella se fue otra.
+
+—No —dijo él—. No, no. Esas son mías. Vinieron conmigo del agua.
+
+Una tercera. Dos juntas.
+
+—Son lo único que traje. Antes de la casa, antes de él. Andaban conmigo en la orilla. —La voz se le adelgazó—. Diles que no.
+
+—No me oyen.
+
+—A mí tampoco.
+
+Se fueron todas. No tardaron lo que tarda en hervir una olla. Se iban como se van los reflejos del techo cuando alguien saca la tina del cuarto: de golpe, sin maldad, porque ya no hay de dónde. La última dio una vuelta sobre el altar, corta, y a Naya le pareció que dudaba. Luego pasó el muro.
+
+Encima de él quedó el aire, gris.
+
+Él se quedó quieto por primera vez. Fue peor que verlo moverse.
+
+—Me dejaron —dijo, con asombro, como un niño al que le sueltan la mano en un mercado.
+
+El sol tocó el borde del muro. La raya bajó por el tercer patio, por el segundo, llegó al altar, y Naya esperó, sin darse cuenta, que al darle encima se encendiera como antes. La luz pasó a través de él y alumbró la piedra. Nada más.
+
+Entonces él vio algo.
+
+No fue en el patio. Ella le siguió la mirada, o lo que en él era mirada, y allá no había más que la pared del fondo. Pero él lo veía. Se echó hacia atrás con todo el cuerpo, de un tirón, y por un momento se salió del altar: una parte de aquel bulto quedó colgando sobre los escalones, sin apoyo, y tuvo que recogerse.
+
+—¿Qué es eso?
+
+—¿Qué ve?
+
+—Está oscuro. No oscuro de noche. Oscuro de adentro. —Hablaba a tirones—. Es chico. Es muy chico, no quepo, me aprieta de todos lados. Hay un golpe. Uno y otro y otro, todo el tiempo, no para. Hay agua pero no es la mía, no le da el sol. No hay arriba.
+
+—¿Dónde es?
+
+—No sé. Es adonde voy. —Se alzó, se asentó, volvió a alzarse—. Lo veo como te veo a ti. No lo estoy pensando. Está ahí. Voy a tener una boca.
+
+A Naya se le cerró el pecho, y no era la tos.
+
+—Voy a tener hambre —siguió él—. De la de verdad. Yo nunca tuve. Los veo a esos todos los días, a los de las mesas, cómo empujan. ¿Voy a ser de esos? ¿Eso es?
+
+—No sé.
+
+—Tú ves. Dime.
+
+—Veo lo que hay aquí. Lo de allá no lo veo.
+
+—¡Entonces para qué ves!
+
+Era la primera vez que le alzaba la voz. No tronó; no le alcanzaba. Sonó como una cuerda que se rompe en un cuarto vacío, y él mismo se asustó de oírla.
+
+—Perdón —dijo enseguida—. Perdón. No te vayas. No es contigo. Es que no aguanto aquí. No sé qué me pasa, esto era mi sitio, él me lo hizo, y no lo aguanto, me quema estar, quiero bajarme y no sé bajar.
+
+—Bájese.
+
+—No sé adónde.
+
+Ella había dado dos pasos hacia el altar sin pensarlo. Estaba en mitad del primer patio, con la sangre goteándole de la barbilla al vestido, y los flacos del suelo se apartaban a su paso sin mirarla. No sabía qué iba a hacer cuando llegara. No se le puede poner la mano a algo así. Había pasado tres años enseñando a media ciudad a llamar a los suyos por el apodo de la abuela, y delante de este no tenía ninguno. Nadie le había puesto apodo. Le habían puesto himnos.
+
+—Haz algo —dijo él.
+
+Era lo único que no le había pedido nunca.
+
+Naya tenía un tiesto en el cinto. Lo traía liso desde hacía días. Sacó el clavo, se hincó en la losa, apoyó el barro en la rodilla. La mano le temblaba y esta vez las cuñas no iban a salir derechas.
+
+No salió ninguna. No sabía qué poner arriba. Probó, en la cabeza, las palabras que conocía: el padre del rey, el del disco, el único. Eran las de otro. Eran la casa que le habían hecho, y era esa casa lo que lo quemaba.
+
+—No sé cómo decirle —confesó.
+
+—Yo tampoco. —Se movía, se movía—. Ya no me acuerdo cómo me decían. No me decían. Metían los pies.
+
+Volvió a ver aquello. Naya lo supo porque se encogió.
+
+—Está más cerca.
+
+Ella se quedó de rodillas, con el clavo en el aire. Tosió. Le vino larga, de las malas, y cuando se le pasó tenía el trapo rojo y no sabía cuánta de esa sangre era de la nariz.
+
+—Aquí estoy —dijo. Era muy poco—. No me voy.
+
+—¡Naya!
+
+No era él. Venía de atrás, de la puerta, y eran pasos de alguien grande que corre con sandalias flojas.
+
+Meryt cruzó el primer patio sin ver a los flacos, sin ver el altar, pasando por en medio de todo. Traía el pelo suelto y un lado de la cara hinchado, del color de un higo. Mahu venía detrás, con el bastón en la mano; la había dejado entrar o no había podido detenerla.
+
+—Naya. —La agarró de los hombros y la levantó del suelo como un bulto de ropa—. Fui a la casa del sur. Antes del sol, por la barda de las cuadras, porque en el portón ya no. Su estera está fría. Sus sandalias están ahí. El potro está sin cepillar.
+
+—Meryt, ¿quién te pegó?
+
+—Un mozo. El de las piernas chuecas. Me dijo que el muchacho ya no era asunto mío, que anoche lo subió al carro el cochero, el grandote, el que no habla. —Le clavaba los dedos—. Le pregunté adónde. Me dijo que a cargar unas cajas.
+
+En el altar, lo que quedaba de la luz se alzó y se asentó, solo, sin que nadie lo mirara.
+
+—Se llevaron a Hori —dijo Meryt.

@@ -1,85 +1,167 @@
-# 5. El censo de los vivos
+# 5. La fundición
 
-La lista me tomó la noche entera, y no por larga.
+En el taller de Tutmose había más caras que en un mercado, y ninguna parpadeaba.
 
-Siete mil doscientos tres nombres tiene mi libro. Vivos, al amanecer de ese jueves, quedaban seis. Los pongo aquí como los puse en mi papel, en el orden en que juraron, porque el orden va a importar más que ninguna otra cosa en esta historia:
+Estaban en repisas, de la altura de la rodilla al techo: caras de yeso, de arcilla, de piedra a medio desbastar. Mahu contó once del rey, largas, con el mentón caído. Siete de la reina. Princesas, muchas, con la cabeza como un huevo. Y otras que no eran de nadie de palacio: un viejo con bolsas bajo los ojos, una mujer de boca torcida, un muchacho. Gente. El escultor las sacaba de la gente viva con yeso mojado y luego las tenía ahí, mirándolo trabajar.
 
-*Hestia*, fuego del hogar, jurada en Grecia cuando Grecia era aldeas. Vive —vivía— en la colonia Juárez, de portera de un edificio al que le enciende las estufas a los solos.
+—No toques esa —dijo Tutmose sin volverse—. Está fresca.
 
-*El Lar*, último de los lares de Roma, dios de umbral y de despensa, jurado bajo el Imperio. Portero también —los dioses domésticos entienden de porterías; son el mismo oficio— en una vecindad del Centro, calle de Mesones.
+Mahu no la había tocado. Había acercado un dedo.
 
-*La página en blanco.* No es un nombre. Es un lugar en el libro. De esa página hablaré cuando me toque, no antes.
+El escultor era un hombre pequeño, de antebrazos gruesos, blanco de polvo hasta las pestañas. Lijaba la oreja de una reina con un trozo de piedra arenisca y soplaba cada tres pasadas. No dejó de hacerlo mientras hablaban.
 
-*Śakra*, señor de los Treinta y Tres, rey de los devas, jurado la noche en que ardió Nalanda. El único de mi libro que no vive de ustedes: vive de su propio mérito acumulado, como una lámpara de aceite propio. Por eso ha durado. Por eso, también, su morir es distinto, y de eso tampoco quiero hablar todavía.
+—Vengo por el oro —dijo Mahu.
 
-*Huehuetéotl*, el fuego viejo, señor del centro del hogar, jurado en 1521 entre los escombros. Vive en las brasas de un comal del mercado de San Cosme, y digo *vive* con generosidad: hace décadas que es más recuerdo que fuego.
+—Todos vienen por el oro. Yo también quisiera saber dónde está.
 
-*Tláloc.* Jurado en 1521, después del fuego viejo, porque así lo quiso: "el agua entra después de la lumbre, para no apagarla". El más vivo de todos los que quedan. El único al que todavía le rezan por su nombre.
+—Explícame eso.
 
-Seis vivos, un asesino que iba en el número dos de la lista, y una escribana que llevaba ciento once años sin hacer una visita.
+Tutmose sopló la oreja.
 
-Empecé por el final de la fila, y no me da vergüenza explicar por qué: Hestia y el Lar estaban primeros en el orden del peligro, pero Tláloc era el único que podía decirme algo que yo no supiera. Los dioses chicos ven su calle. Tláloc ve el ciclo del agua.
+—Hace cuatro meses vino un escriba del tesoro. Userhat, uno flaco, con tos. Me dijo: prepara madera para dos figuras del rey de tamaño de hombre y para un altar de casa, que va a llegar oro del sur, mucho, de lo que el rey manda fundir. Preparé la madera. Contraté a dos batidores más. —Dejó la piedra—. Me ha llegado oro para una figura. Una, y mal contada. Lo demás de mi encargo está ahí atrás criando polilla.
 
-—
+—A lo mejor fundieron poco.
 
-Para llegar con él hay que salir de la ciudad por el sur, dejar que la urbe se deshilache en talleres y tlapalerías, y subir. Hay un punto en la carretera del Ajusco en que el aire cambia de dueño: abajo es de los coches; arriba, del zacatón y del oyamel. Ahí me bajé del colectivo, en un paraje sin nombre para el chofer y con tres nombres para mí, y caminé.
+—Fundieron doce. Lo sé porque el oro viene en tejos y cada hornada tiene su marca, y yo he recibido de doce hornadas. —Se limpió las manos en el mandil y por primera vez lo miró de frente—. ¿Tú sabes cómo es por dentro una de esas figuras, jefe?
 
-Lo encontré donde siempre, en el claro de las peticiones, con la gente del agua.
+—No.
 
-A esa gente los estudiosos de Val les dicen graniceros, y han escrito sobre ellos tesis enteras, casi todas respetuosas, casi ninguna suficiente: hombres y mujeres tocados por el rayo, que sobrevivieron, y que desde entonces trabajan el temporal — piden la lluvia, mueven el granizo, negocian con los aires en los cerros altos, con cruces vestidas y comida de ofrenda. La antropología los archiva como "sobrevivencia de cultos prehispánicos con sincretismo mariano". Yo los archivo de otro modo: son la última nómina activa de mi libro. El clero que queda.
+—Las chicas son de metal macizo. Las grandes, las que vivían en lo más hondo de aquellas casas, son de madera buena forrada de lámina, con los ojos de piedra. No se funden. Se les arranca la lámina, se raspa, y la madera va al fuego aparte. De una grande sale más oro que de diez chicas. —Hizo una pausa—. A mí me ha llegado oro de chicas. Doce chicas. Ni una lámina. Y me habían dicho que venían cuarenta.
 
-Eran nueve ese día, subiendo flores y mole en bolsas del mandado, y entre ellos, cargando dos redes de cempasúchil como un peón más, iba un señor bajo, macizo, de sombrero de palma, con el paso de quien no se cansa.
+—¿Quién te lo dijo?
 
-Ninguno de los nueve sabía a quién le andaban ayudando a cargar las flores. Así trabaja él ahora. Los grandes de antes exigían la cara del creyente vuelta hacia arriba; los sobrevivientes aprendieron la humildad logística de los repartidores.
+—Userhat. El día del encargo. Luego ya no quiso hablar de números.
 
-Me vio desde lejos, como me ve siempre: sin sorpresa. Dijo algo a la mayora del grupo, le entregó las redes y vino a mi encuentro por la ladera, y el zacatón se enderezaba detrás de su paso, que es de las pocas vanidades que se permite.
+Mahu apuntó el nombre donde apuntaba las cosas, que era detrás de la frente.
 
-—Escribana.
+—¿Viste alguna?
 
-—Señor del agua.
+—Pedí ver una. Antes de que la rasparan. —Tutmose se encogió de hombros, y por un momento pareció avergonzado—. Por oficio. Las hicieron manos mejores que las mías, hace más años de los que tú y yo podemos contar. Uno quiere ver cómo resolvieron los ojos. Me dijeron que no.
 
-De cerca huele a tierra mojada. No "como" a tierra mojada: es el olor original, del que el de ustedes es la copia que el suelo hace cuando lo toca la lluvia. Los químicos de este siglo le pusieron nombre de laboratorio al fenómeno. Está bien. Nombrar es empezar a despedirse.
+—¿Quién?
 
-—Ciento once años —dijo. No era reproche. Era una medición, de las suyas: él cuenta el tiempo en temporales—. Y vienes con el libro en la bolsa y la muerte en la cara. ¿Quién?
+—Los del templo. Uno de los que cargan las llaves del sumo sacerdote. Me dijo que aquello ya no eran figuras, que era leña con dueño.
 
-—Kulla.
+En la repisa, el viejo de yeso con bolsas bajo los ojos miraba hacia la puerta. Mahu salió por ella.
 
-Se quitó el sombrero. Se quedó un momento mirando el valle, allá abajo, la mancha parda de la ciudad que fue lago, y yo respeté el silencio porque sabía lo que estaba haciendo: estaba buscando en su memoria todos los muros que el ladrillo y el agua levantaron juntos, que son todos los muros.
+El patio de los crisoles estaba detrás de los almacenes del Gran Templo, pegado al muro del sur, donde el viento se llevaba el humo hacia el desierto. Esa mañana no había humo. Había cuatro hornos de adobe fríos, un montón de ceniza cernida, y un maestro fundidor con medio brazo quemado de antiguo que contestó a todo con la misma frase: que él fundía lo que le traían y que no contaba lo que no le traían.
 
-—¿Cómo? —preguntó al fin.
+—¿Cuántas hornadas?
 
-Se lo conté todo: el cemento, la página arrancada, las fibras en la mano. Escuchó como escuchan los suyos, sin interrumpir, dejando que el relato termine de llover antes de decidir qué se siembra.
+—Doce.
 
-—Arrancada —repitió—. La página. —Me miró de frente por primera vez—. Eso no puede hacerlo cualquiera. Ese libro tuyo no se deja, escribana. Yo lo vi rechazar el fuego de un templo entero. ¿Quién tiene mano para eso?
+—¿Desde cuándo no enciendes?
 
-—No lo sé. Vine a preguntarte si tú sí.
+—Desde antes de la luna.
 
-Negó despacio.
+—¿Y lo que falta por fundir?
 
-—Los que tenían esa fuerza están todos en tus páginas cerradas. —Y luego, sin cambiar el tono, con la misma calma con la que se anuncia el temporal—: Pero la fuerza no es lo primero que hay que explicar, y tú lo sabes. Lo primero es la puerta. Para arrancar una hoja, el libro tiene que estar cerrado. Abierto, se defiende. Cerrado, es un libro. —Se puso el sombrero de nuevo—. Tú lo cerraste, Enheduanna.
+El hombre miró por encima del hombro de Mahu, hacia los almacenes.
 
-Mi nombre. El de verdad. No lo pronunciaba nadie desde 1915.
+Eran veinte, en dos hileras de diez: naves largas de adobe, sin ventanas, con puertas de madera selladas con cuerda y barro. Mahu había pasado mil veces por delante y nunca se había fijado en ellas, porque en un almacén sellado no hay nada que un policía tenga que cuidar. Ahora se fijó. Diecinueve puertas tenían el barro del sello gris y agrietado, de meses. La última de la segunda hilera lo tenía oscuro. Frente a esa puerta la tierra estaba marcada de rodadas, y las rodadas eran hondas.
 
-—Lo cerré —dije. Ante él y con el libro en mi bolsa no había manera de decirlo de otro modo, y de todas formas no la busqué.
+Dio seis pasos hacia allá.
 
-—Ya lo sabías —dijo, y no era pregunta—. Nos estamos apagando desde que cerraste. Despacio, parejo, en orden, como se apagan las velas de un altar cuando la fiesta terminó y el sacristán va pasando. Yo lo siento en las lluvias desde hace un siglo: cada año me cuesta un poco más lo que antes no costaba. Se lo dije al fuego viejo y me dijo: así es la edad. Los dioses también nos mentimos con eso, ¿ves? En algo teníamos que parecernos a ustedes.
+—Jefe de los medyay.
 
-El viento subió del valle con olor a asfalto lejano. Los nueve del agua, arriba, empezaban a acomodar la ofrenda en el claro, y una de ellas, la mayora, silbó bajito hacia el cielo, un silbido de trabajo, como quien le avisa al patrón que ya está la mesa.
+Meryra venía del templo con cuatro servidores detrás. Era un hombre grueso y limpio, de unos cincuenta años, con el cráneo aceitado y un manojo de llaves de madera colgado del cinto que le sonaba al andar como un collar de huesos. Sumo sacerdote del padre del rey. No tenía por qué apurarse y no se apuró.
 
-—¿Por qué no me lo reclamaste? —pregunté—. Cien años, y ninguno vino a decirme nada.
+—Me dicen que haces preguntas a mi gente.
 
-—¿Reclamarte qué? ¿Que estabas cansada? —Se encogió de hombros—. Escribana: nosotros te hicimos la condena. No te vamos a cobrar además el desgaste. El que te hizo el libro sin puerta de salida fuiste... —se detuvo, buscó la palabra con cuidado de viejo— fuimos. Además —y aquí, lo juro sobre estas páginas, sonrió, con esa sonrisa mineral que le he visto tres veces en quinientos años—, morirse de a poco no está tan mal cuando ya se vio todo. Lo malo es lo otro. Lo de Kulla. Que te maten antes de tu agua es una grosería.
+—Tengo dos muertos, sumo sacerdote. Uno apareció debajo de una mesa tuya.
 
-—Voy a averiguar quién es.
+—Esa mesa se lavó con natrón y se volvió a cargar antes de la ofrenda. El padre del rey no se quedó sin su pan.
 
-—Vas a averiguarlo —concedió, como quien confirma el pronóstico—. Y cuando lo averigües, vas a tener que decidir algo más difícil que un nombre. —Se ajustó el gabán—. Ese día, sube. Lloverá para que pienses mejor. Pensar con secas se le da mal hasta a los dioses.
+—Me alegro por el pan. El muerto cargaba bultos del embarcadero a estos almacenes. El otro muerto era su capataz y llevaba la cuenta. Cuarenta bultos entraron. Doce salieron hacia esos hornos. —Mahu señaló la puerta del sello oscuro—. Quiero contar los que quedan.
 
-Dio media vuelta y subió hacia su gente, un señor bajito de sombrero entre nueve personas con bolsas del mandado, el último gran dios de este continente yendo a acomodar flores con su clero de a pie.
+Meryra miró la puerta y luego lo miró a él con una paciencia que tenía ensayada.
 
-Y yo bajé la montaña con lo que había venido a buscar y hubiera preferido no encontrar: el asesino no había abierto una puerta.
+—Lo que el rey mandó fundir se fundirá. Cuándo y en qué orden lo dispone el tesoro, no yo. Yo guardo.
 
-La puerta llevaba ciento once años abierta. La abrí yo.
+—Entonces ábreme y cuento yo.
 
-En el colectivo de vuelta, apretada entre un muchacho con una mochila de gas y una señora con gladiolas, saqué mi papel e hice lo que hago: pasé el censo en limpio y le puse fecha. Luego, en la línea de abajo, escribí la frase que me iba a acompañar el resto de esta historia, y que copio aquí sin corregirle nada, porque así se escribió:
+—No.
 
-*Orden de los hechos: primero cerré. Después alguien decidió que cerrar era permiso.*
+—Es una palabra corta para dos muertos.
+
+—Es la única que tengo. —El sacerdote puso la mano sobre las llaves, sin darse cuenta o dándose mucha—. Ahí dentro hay grano, lino, incienso, vasos del servicio, y cosas que nadie debe ver hasta que dejen de ser lo que son. Un bastón no abre los almacenes del padre del rey. Los abre la palabra del rey. Tráemela y te sostengo yo la lámpara.
+
+—El rey está recibiendo al mundo entero.
+
+—Por eso mismo no voy a dejar que un policía revuelva su casa estos días.
+
+Mahu contó a los servidores: cuatro, sin armas. Contó a los suyos: Ineni y dos más, en la esquina. Le habría alcanzado. También contó lo que venía después, y eso no le alcanzaba.
+
+—Qué voces —dijo alguien a su espalda—. Se les oye desde el camino, y eso que el camino está lleno de libios.
+
+Mahu se volvió.
+
+Lo conocía, como lo conocía toda la ciudad: el Padre del Dios, el que iba en las fiestas a la derecha del rey con el abanico de pluma. Tendría sesenta años. Venía a pie desde un carro detenido junto al muro, sin escolta, con una túnica buena y arrugada y las manos manchadas de tinta en los mismos dedos en que se las manchaban los escribas. Olía a caballo. Debajo del caballo olía a algo caro, a madera de cofre.
+
+—Ay —dijo Meryra, y se le aflojaron los hombros.
+
+—Meryra. Te ves cansado; no te dejan dormir esos enviados. —Le tocó el brazo al pasar—. Y Mahu. ¿Todavía corres junto a la rueda con ese costado? Te vi ayer desde el puente. Te lo agarrabas.
+
+Mahu tardó en contestar. No sabía que alguien lo mirara correr.
+
+—Todavía corro, señor.
+
+—Haces bien. Yo dejé de llevar las riendas tres meses, por una rodilla, y cuando volví los caballos ya querían más a mi cochero. —Sonrió con toda la cara—. A ver. Cuéntenme. Primero tú, Meryra, que estás en tu casa.
+
+Meryra contó. Luego contó Mahu, y Ay lo dejó llegar hasta el final sin interrumpirlo ni una vez, con los ojos puestos en él, asintiendo en los sitios donde había que asentir. Preguntó cómo se llamaban los muertos. Repitió los nombres: Hapu, Senbi. Preguntó si el cantero tenía mujer. Mahu no lo sabía, y le dio vergüenza no saberlo.
+
+—Bueno —dijo Ay—. Los dos tienen razón, que es lo peor que puede pasar. Meryra no puede abrir sin una palabra de arriba y tú no puedes dejar de preguntar. Hagamos esto. Tú, Meryra, le enseñas mañana al jefe el registro de entradas de ese almacén; el registro, no la puerta. Yo le hablo al visir hoy mismo para que no parezca que nadie esconde nada. Y cuando se vaya el último extranjero pedimos la palabra del rey como se debe, y se abre con luz y con testigos. ¿Pueden vivir con eso unos días?
+
+Meryra dijo que sí demasiado pronto. Mahu dijo que sí porque no tenía otra cosa.
+
+—Acompáñame al carro —le pidió Ay—. Estoy viejo para hablar parado.
+
+Caminaron a lo largo del muro. Ay andaba despacio, con las manos a la espalda.
+
+—No es mal hombre —dijo, cuando ya no podían oírlos—. Tiene miedo. Le dieron las llaves de la casa más grande del mundo y vive pensando que un día alguien va a contar y va a faltar un vaso. Los que guardan cosas acaban todos así. No se lo tomes a mal.
+
+—Falta más que un vaso, señor.
+
+—Eso parece. —Ay dio unos pasos en silencio—. ¿Me dejas pensar en voz alta? Llevo más años que tú viendo cómo se roba en las casas grandes, aunque tú sepas más de muertos.
+
+—Piense.
+
+—Esos cuarenta bultos eran el sustento de mucha gente en el sur. Familias enteras que comían de ellos desde hace más generaciones de las que tienen nombre. Les cerraron las casas, los dejaron sin oficio, y un día ven cómo embarcan río abajo, cosido en una estera, aquello a lo que le han lavado la cara cada mañana de su vida. ¿Tú crees que lo dejaron ir solo?
+
+Mahu no dijo nada.
+
+—Yo no lo creo. Yo creo que mandaron gente detrás. Gente rapada que ahora lleva peluca y hace otra cosa: vende, carga, hornea. Se acercan a una cuadrilla. Pan triple en lugar de pan doble. Un bulto que no llega adonde debía, otro que se cambia en la orilla por un tronco bien envuelto. Y cuando un cantero se asusta o pide más… —Abrió una mano—. Dime una cosa. ¿Qué les hacen los de ese oficio a sus muertos, antes de enterrarlos?
+
+Mahu lo sabía. Lo había pagado una vez.
+
+—Les abren la boca. Con una azuela. Para que allá puedan comer y hablar.
+
+—Para que puedan hablar —repitió Ay con suavidad—. Y a estos dos se la cerraron.
+
+El costado izquierdo le dio un tirón a Mahu, y no era de correr.
+
+Era limpio. Lo explicaba todo: los bultos, el pan doble, el miedo de Senbi, el barro. Explicaba incluso por qué en una mesa de ofrendas y no en un callejón. Llevaba dos días con un montón de piezas sueltas en la cabeza, como los tiestos de una jarra rota, y aquel hombre las había juntado caminando, sin levantar la voz.
+
+—El barro tiene escritura —dijo—. No de aquí. Cuñas.
+
+—¿Cuñas? —Ay se detuvo. Parecía sorprendido de verdad—. ¿En un cantero?
+
+—Dos signos. Dicen «rey» y «cielo». O «rey» y la otra palabra.
+
+Ay se quedó mirando el suelo un rato largo.
+
+—El rey de los otros —dijo al fin, muy bajo—. Ese era el título del que vivía en la casa grande del sur. Lo cantaban así. Tú eres joven, pero lo habrás oído de niño. —Alzó la vista—. En cuñas, para que nadie de aquí lo lea y todos miren hacia el patio de los extranjeros. No son tontos, Mahu. Nunca lo fueron.
+
+Habían llegado al carro. Era un carro ligero, de los de casa, con dos caballos castaños que brillaban como muebles. El cochero los tenía de la brida: un hombre de espalda ancha, callado, que no levantó los ojos.
+
+—Gracias, Najt —dijo Ay, y subió con más agilidad de la que anunciaba la rodilla—. Tengo mozos de cuadra que beben en todas las cervecerías de esta ciudad y oyen lo que no deberían. Si alguno sabe de gente del sur que se junta de noche, te lo mando decir. Tú cuida ese costado.
+
+—Sí, señor.
+
+—Y no pelees con Meryra. Déjamelo a mí.
+
+Najt soltó la brida, subió a su lado y recogió las riendas. Mahu dio un paso atrás para dejar sitio a la rueda. Se sentía, por primera vez en dos días, como un hombre al que le han quitado un saco de encima.
+
+Ay ya tenía una mano en la baranda. Se volvió a medias, como quien se acuerda de un recado sin importancia.
+
+—Por cierto. Esas cuñas. —Le sonreía igual que antes—. ¿Quién te las leyó?

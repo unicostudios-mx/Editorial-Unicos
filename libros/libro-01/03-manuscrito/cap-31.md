@@ -1,81 +1,151 @@
-# 31. El pacto
+# 31. Tebas
 
-Vino un jueves, a la hora de cerrar, cuando la calle se queda en ese ámbar de los arbotantes que perdona todo. Yo estaba bajando la cortina y una mano me la detuvo desde afuera, sin fuerza, con la cortesía de quien detiene una puerta en un velorio.
+En Tebas los patios estaban barridos y nadie sabía qué poner en ellos.
 
-—¿Todavía atiende, escribana?
+Así los halló Naya al llegar, dos crecidas atrás, y así seguían. La casa grande del sur tenía las puertas atrancadas desde hacía más de diez años y los nombres picados hasta donde alcanzaba una escalera. Pero alguien barría el primer patio cada mañana. Alguien dejaba un cuenco de agua en el umbral. Los medyay de allá miraban el río, como estaba mandado, y la gente pasaba por delante del cuenco con la cabeza baja, apurada, sin atreverse a más.
 
-Supe quién era antes de verlo, por el cuerpo: el cuerpo se me quedó tranquilo. Ese fue el dato. Frente al peligro, la carne más vieja del mundo se eriza como la de cualquiera; frente a él, nada. El cuerpo lo clasificó de inmediato en la categoría que le corresponde, la que no tiene remedio y por lo tanto no tiene alarma: la lluvia, la noche, la cuesta abajo.
+Nebamón había vuelto a hacer cerveza a dos calles de ese muro. No le salía mal. En el fondo del local, donde antes de la clausura había tenido otro oficio, puso un ladrillo, y sobre el ladrillo el terrón del carnero, que se había traído envuelto en su propia peluca.
 
-—Atiendo —dije, y subí la cortina, y lo dejé pasar, porque llevaba semanas esperándolo y porque a lo inevitable, mi gremio lo sabe bien, se le recibe: no se le da además el gusto de tener razón en la escena.
+Ahí enseñaba ella.
 
-De cerca, en la luz del taller, era el hombre de Nalanda sin un día más: mediana edad, ropa sencilla y sin polvo, el cansancio amable de los que ayudan en los duelos ajenos. Miró mis estantes con interés genuino, como miran los del oficio los talleres del oficio.
+No a escribir. Para eso no le alcanzaba el pecho y a ellos no les hacía falta. Enseñaba la forma: tres palabras. El apodo que decía tu abuela, lo que pides, tu nombre. Las mujeres llegaban por cerveza y se quedaban sentadas en el suelo; ella les decía las palabras, se las hacía repetir, y Hori, en un rincón, rayaba el tiesto.
 
-—Bonito lugar —dijo—. Huele a durar.
+Había aprendido solo, en la barca, de tanto mirarla. Tenía dieciocho años, los hombros de un remero y la lengua de fuera cuando apretaba el clavo.
 
-—Huele a cola de conejo. ¿Qué se le ofrece, Māra?
+—Te quedó chueco —le decía Naya, desde su estera.
 
-Sonrió apenas al oír su nombre, sin sorpresa, y le señalé la silla de los clientes, y se sentó como se sientan los que han esperado mucho: sin gastar el momento. Sobre la mesa, entre los dos, estaba el Registro envuelto en su lino. No lo miró más de lo educado. Lo educado, en él, era exactamente el problema.
+—Así se entiende.
 
-—Vengo a hacerle una propuesta de trabajo —dijo—. Pero usted es escribana: querrá primero las actas en orden. Pregunte. Me pongo donde usted diga.
+Ya no se lo corregía con la mano. No podía. Hacía tres lunas que el clavo se le caía de los dedos, y dos que no se paraba sin que Meryt le metiera el brazo por la espalda. Tenía veinticinco años. Tosía de día y de noche, y lo que dejaba en el trapo ya no se quitaba ni con sal.
 
-Y él mismo extendió la mano abierta hacia el libro, ofreciéndose al juramento, con la naturalidad de quien conoce el instrumento mejor que su dueña.
+El escriba vino por primera vez con el calor, a la hora en que la cervecería estaba sola.
 
-Desenvolví el lino. Puso la palma en la piel del Registro —el libro no se inmutó; lo anoto porque lo esperaba todo menos esa indiferencia: mi libro, que tiembla ante una página en blanco, recibió al señor de la impermanencia como se recibe al cartero— y yo puse la mía junto.
+Era un hombre limpio, ya no joven, con tinta en los dedos y la cabeza rapada de los que sirven en una casa. Pidió una jarra. No la tocó. Estuvo mirando a Hori rayar, y luego el tiesto, del derecho y del revés.
 
-—¿Mataste a Kulla, a Hestia y al Lar?
+—Esto no es escritura de aquí —dijo.
 
-—Arranqué sus páginas —dijo. La verdad salía de él como de mí: plana, sin esfuerzo—. Sus páginas eran lo último que los sostenía. En ese sentido que a usted le importa: sí. Los tres me recibieron, sabían quién era, y ninguno me pidió que no. Eso no me absuelve; se lo ofrezco como dato, no como descargo. El del ladrillo me pidió cinco minutos para acabar de nivelar una hilada. Se los di. Trabajaba bien.
+—Es de mi tierra —contestó Naya—. Dice palabras de aquí.
 
-Cuatro mil años de interrogatorios, y ninguna respuesta me había dolido así de limpio.
+—¿Qué dice?
 
-—¿Por qué?
+Se lo dijo. Él las repitió, moviendo los labios, y frunció la frente.
 
-—Porque llevo un siglo mirando lo que usted no quiso mirar. —No había reproche en la voz; había algo peor: paciencia—. Usted cerró su libro y se fue a restaurar misales. Yo me quedé con ellos, escribana. Es mi oficio: yo soy el que se queda hasta el final, en todos los finales, desde antes de su libro. Y lo que el cierre puso en marcha yo lo vi de cerca, década por década: el fuego del hogar olvidando nombres de inquilinos que había cuidado por años y llorando de vergüenza en su portería; el lar revisando sus cerrojos cuarenta veces por noche porque ya no se acordaba de si había cerrado; el del ladrillo, al final, parándose frente a las obras sin acordarse de qué se hacía primero, si el muro o la zanja. —Hizo una pausa exacta—. Usted los cosió a su libro. Su libro era su última comida. Usted la retiró. Yo solo estoy sirviendo el vaso de agua que se le da al que ya no va a comer. En mi tierra a eso no se le dice matar. Se le dice compasión con calendario.
+—Tres.
 
-—Se le dice eutanasia sin consentimiento.
+—Tres caben en cualquier cabeza.
 
-—Consentimiento. —Repitió la palabra sopesándola, como un objeto de museo—. Pregúntele al libro, aquí estamos los dos: ¿alguno de los tres me cerró su puerta? ¿Alguno pidió auxilio, corrió, la llamó a usted, que seis noches durmió a tres metros del catre del lar? —Esperó. El libro, tibio, callaba con nosotros dos adentro—. No la llamaron porque ya estaban listos, escribana, todos menos usted. La agonía larga les había hecho el trabajo que a los mortales les hace la vejez buena: los había despedido de todo. Faltaba el trámite. Yo hago trámites.
+—En la mía cabe más. —No lo dijo por presumir. Lo dijo como una queja—. Me llamo Pawah. Soy escriba de las ofrendas del Oculto, en la casa nueva que la reina tiene aquí. Le dejan un altar al fondo y a mí me dejan pesarle el pan. La casa grande sigue atrancada. Antes de eso pesaba pan en la casa de enfrente, de muchacho, cuando había a quién pesárselo. —Señaló con la barbilla hacia el muro de las puertas atrancadas—. Paso todos los días. Veo el cuenco.
 
-—Y les dejas recados con alfiler. A mí. —Me incliné hacia él—. Eso no es trámite, Māra. Eso es correspondencia. Un ser sin urgencias inventándose una prisa y firmándola. ¿Qué quieres de mí de verdad?
+—¿Y?
 
-Y entonces, por primera vez, el señor de la impermanencia tardó en contestar. Miró nuestras manos juntas sobre el libro, la suya y la mía, el mismo cuadro que había visto este taller con Valeria, con qué distinta guerra. Y cuando habló, la voz amable tenía debajo su edad completa, que no es una edad: es la edad de todo lo demás.
+—Y tres palabras no me alcanzan. Las mujeres piden que les sane el hijo, y está bien. Yo no quiero pedirle nada. Yo quiero decirle que hace más de diez años que no lo veo y que no sé vivir así. Eso no cabe en un pedazo de jarra.
 
-—Quiero que lo digas —dijo, y me tuteó por primera vez en ochocientos años, y el tuteo era el mensaje—. Con la mano donde la tienes. Una frase, escribana. Que cerrar fue una elección. No un cansancio, no un accidente, no un duelo que te desbordó: una elección, tuya, con consecuencias que otros pagaron. Llevo un siglo oyéndote decir "me cansé", "no sabía", "las leyes que no me dijeron". —Se inclinó él ahora, y el taller entero pareció escorarse un grado—. Yo perdí todas mis discusiones con el Despierto, ¿te contaron? Todas. Menos una que no fue discusión: le pedí que soltara la vida y la soltó cuando quiso, no cuando yo dije. Ahí aprendí lo único que me faltaba: no hay victoria sobre el que asume. Solo hay victoria sobre el que se cuenta cuentos. Todos ustedes, arriba y abajo, se cuentan el mismo: que las cosas se les acabaron, y no que las dejaron acabar. Tú eres la memoria de los dos mundos. Si tú lo dices, con la mano en tu libro, queda dicho para todos. Es todo lo que quiero. Dilo, y me detengo.
+Nebamón había dejado de remover la tinaja.
 
-Y ahí estaba el pacto, entero, servido como el segundo pocillo de Hestia:
+Naya miró al escriba. Tenía la cara de un hombre que ha estado mucho tiempo comiendo con la boca cerrada.
 
-—Dilo —siguió, suave—, y las páginas que quedan no las toco. Escribes tú las muertes, a su paso, como el deva te pidió: con la mano puesta, renglón a renglón. Los acompañas hasta su agua a todos, sin mí, sin prisa, sin alfileres. Terminas tu libro con dignidad, que es lo que ambos sabemos que viniste a hacer a este siglo. Solo que lo terminas *habiendo dicho la verdad*. Me parece un precio de escribana.
+—Entonces no lo ponga en un pedazo de jarra —dijo.
 
-Lo peor de Māra no es que argumente bien. Es que no miente ni necesita: te ofrece tu propia verdad, con intereses. Porque tenía razón en el hecho: cerré eligiendo. Aquella tarde de abril, con el asco y las dos sílabas: elegí. Toda esta historia había sido mi manera de irlo sabiendo. Y sin embargo, con la mano en mi libro y su mano al lado, entendí también por qué no iba a dárselo, y se lo dije como se dictan las actas, despacio, para que constara:
+—¿Dónde?
 
-—Fue una elección. —Su cara no celebró; escuchaba, y eso confirmó lo que yo ya sabía: la frase a secas no era la victoria; la victoria era la frase *entregada a él*—. La hice mal, a solas y sin testigos, y la he pagado en la única moneda que tengo, que es saberlo. Pero te equivocas de acta, Māra. Tú quieres que firme que elegir cerrar es lo mismo que elegir sus muertes. No lo es. Entre mi puerta cerrada y tu alfiler hay un espacio, angosto, del ancho exacto de una persona, y en ese espacio cabe todo lo que a ti te falta: cabe volver. Cabe abrir tarde. Cabe pedir perdón con las manos ocupadas. Los mortales lo hacen todos los días, con menos siglos y menos culpa que yo. Se llama responder por lo hecho, y no se te va a firmar nunca, porque responder es lo contrario de tu oficio: tú cierras cuentas; yo las cargo.
+—Usted sabrá. Yo no leo lo de aquí. Lo mío es corto porque es para la que lava y para el que carga, y porque un tiesto cabe en el puño cuando registran. Lo que importa no es que sea corto. —Tosió; esperó—. Es que lo diga usted.
 
-Nos quedamos mirándonos sobre el libro, el señor de todos los finales y la señora de todas las actas, y en el taller no se movía ni el polvo.
+—Eso no se usaba, aun antes de que cerraran. Adentro le hablaban los grandes; uno lo veía pasar en su barca los días de fiesta, y pagaba el recado.
 
-—Voy a terminar el libro —dije—. Voy a escribir sus muertes mientras ocurren, porque me lo pidieron ellos, no tú. Voy a acompañarlos hasta su agua. Y cada renglón va a decir lo que fue: que se apagaron por una puerta que yo cerré, y que se fueron en paz por una mano que yo tendí. Las dos cosas. Esa es mi acta, Māra. No a tu modo. Al mío.
+—Ya sé. A mí me lo contó un hombre que pagó una vez y nunca supo si había llegado.
 
-Māra retiró la mano del Registro con el cuidado con que se retira una flor de un féretro. Se puso de pie, se acomodó la ropa sin polvo, y en la puerta, con la cortina a medio bajar recortándolo contra el ámbar de la calle, se volvió con la primera y única expresión que no le he sabido leer en ochocientos años. Podía ser respeto. Podía ser lástima. En él, sospecho desde entonces, son la misma cosa mirada de dos lados.
+Pawah se quedó callado. Luego se bebió la cerveza de un trago, dejó en el banco más grano del que valía, y se fue sin despedirse.
 
-—Vas a escribir la primera muerte con tu mano —dijo—, y a la mitad del renglón vas a entender que era mi oferta con otro nombre. Ese día no vengas a buscarme para decírmelo. Voy a estar ahí.
+No volvió en veinte días.
 
-Y se fue calle abajo, sin prisa, el único ser del universo que nunca ha necesitado tenerla, dejándome en la mano derecha —la de escribir— un frío que no era suyo.
+Cuando volvió no pidió nada. Traía los ojos colorados y la voz gastada, de haber dictado.
 
-Era mío. Los diagnósticos de Māra siempre son de uno. Es lo que lo hace serio.
+—Ya lo puse —dijo—. No en un tiesto.
 
-—
+—¿Dónde?
 
-Valeria llegó veinte minutos después, con una bolsa de tacos de canasta que había comprado "por instinto" en la esquina, y me encontró sentada en el banco de los clientes, que no es mi banco, con las manos en las rodillas.
+—En una tumba, del otro lado, en el cerro. La de un sacerdote suyo, del tiempo del rey viejo; tiene una jamba lisa al fondo de la sala que nadie pintó. La escogí porque ahí no registran y porque el muerto no se va a quejar. —Le temblaba la boca—. Me salió larga. Muchos renglones. Lo dije yo; lo escribió mi hermano Batjay, que dibuja contornos en la misma casa. Le pusimos el año, el tres de la reina, para que conste cuándo. Y el nombre. El de él. Entero, con sus signos. Es la primera vez que lo pongo para mí y no para una cuenta de panes.
 
-No preguntó qué había pasado. Puso los tacos en la mesa, apartó el Registro con el hueso de la muñeca, como le enseñé, sirvió los dos cafés, y comimos sin hablar, ella en su banco y yo en el de los clientes, con el taller oliendo a papel viejo y a guisado de papa, que es una combinación que ningún incienso de mis cuatro milenios ha mejorado.
+Nebamón se sentó en un saco. Despacio, como un hombre al que le fallan las rodillas.
 
-—¿Sabes qué es lo más raro de todas estas semanas? —dijo al final, limpiándose los dedos con una servilleta—. Que ya nada me parece raro. Hoy en la mañana catalogué la firma de un dios del año 3000 antes de Cristo, en la tarde mi mamá me mandó mole por tupper, y ahorita vengo a cenar tacos contigo después de que rechazaste un pacto con la impermanencia del universo. Y mi cabeza ya lo archiva todo en el mismo cajón: martes.
+—Quiero que venga —le dijo Pawah a Naya—. Usted empezó esto.
 
-—Bienvenida al gremio —le dije—. Así se siente durar.
+—Yo no empecé nada. Yo rayé un tiesto para un muchacho con calentura.
 
-Se quedó esa noche también, en el sillón, con las llaves del taller ya en su llavero — no recuerdo cuándo se las di; recuerdo que no me costó, y a mí me cuesta todo—. Y antes de apagar la lámpara buena me llegó, desde el sillón, su voz de método con la última pregunta del día:
+—Venga.
 
-—Edna. Cuando esto acabe... el taller va a necesitar dos bancos buenos, ¿no? El de los clientes cojea.
+La cruzaron de noche. Hori la bajó a la barca en brazos, y del otro lado se la echó a la espalda. Meryt iba delante con la mecha tapada. Nebamón detrás, sin peluca, resollando; llevaba algo apretado en el puño.
 
-Apagué la lámpara para que no me viera la cara. Hay preguntas que son planes de quedarse, y a las escribanas nos conmueven en proporción directa a lo poco que las esperábamos.
+El cerro olía a piedra caliente y a murciélago. Subieron entre puertas negras. Naya, con la cara en la nuca de Hori, contó los pasos del muchacho porque no podía contar los suyos.
 
-—Cojea desde 1943 —dije en la oscuridad—. Mañana lo arreglamos.
+La tumba tenía un patio chico y una entrada baja. Adentro cabían diez personas de pie. Había otras: seis o siete, hombres y mujeres, pegados a los muros, con la cara de los que rezan en un sótano. A una la conocía de la cervecería.
+
+Pawah alzó la lámpara.
+
+Estaba en la jamba de una puerta, al fondo. Naya no lo leía. Vio lo que ve el que no lee: renglones, muchos, de tinta negra, bajando por el yeso, unos más cargados que otros. La mano del hermano tenía prisa. Se le notaba en los finales de línea, que se iban hacia arriba, de alguien que escribe oyendo y no quiere que el otro se arrepienta.
+
+—Léala —dijo.
+
+El escriba puso el dedo en el primer renglón y no lo miró. Lo traía de memoria. Se aclaró la garganta dos veces.
+
+Leyó en el habla de Egipto, la buena, la de las casas grandes, con palabras que Naya solo había oído en los himnos del otro. Pero esto no era un himno. Hablaba un hombre. Decía que tenía ganas de verlo. Decía, si ella entendía bien, que qué bueno era decir ese nombre, que sabía a pan para un niño, a ropa para el que no tiene. Decía que lo habían hecho mirar lo oscuro.
+
+Y en un sitio, hacia la mitad, alzando la voz sin darse cuenta:
+
+—Vuelve a nosotros.
+
+Y volvió a decir el nombre. Lo había dicho al empezar, tan quedo que ella no lo pescó.
+
+Ahora lo dijo entero. Dos golpes, cortos. Naya lo conocía solo metido dentro de otro, el de un viejo que hacía cerveza, y dicho siempre bajito. Nadie de su edad lo había oído suelto, en voz alta, en una boca que no tuviera miedo.
+
+*Amón.*
+
+Detrás de ella, Nebamón hizo un ruido que no era palabra. Las mujeres del muro se habían tapado la cara.
+
+Pawah siguió leyendo. Naya ya no lo oía.
+
+El clavo le había entrado sobre la ceja. Fino, apenas, como en un sótano hacía mucho.
+
+No estaba en la pared. Estaba detrás de la lámpara, donde la luz no llegaba, y en el corredor que bajaba hacia el muerto, y debajo de las palabras según iban saliendo. Lo oscuro de aquella tumba se había espesado. A la altura del renglón más alto se abrió un ojo.
+
+Uno solo. Amarillo, con la pupila acostada.
+
+Era más grande que en el terrón. Mucho más. Venía entrando en aquellos renglones como entra un hombre en una casa de la que se fue hace años: sin prisa, tocando los marcos.
+
+Y estaba viejo.
+
+Naya lo vio con toda claridad y no quiso verlo. El amarillo se le había puesto turbio. Detrás de la pupila había una nube, quieta, de las que no se van; ella había tenido una igual enfrente durante tres años, en la cara de un hombre que tanteaba las paredes. El ojo tardó en dar con ella. Cuando parpadeó, parpadeó despacio.
+
+—Tapa esa luz —dijo la voz de paja—. O no. Ya me hallaron.
+
+—Volvió —dijo Naya, sin mover casi la boca.
+
+—Me llamaron por el nombre. A eso sí hay que venir. —Una pausa—. No pongas esa cara.
+
+—Está cansado.
+
+—Me sobraba medio terrón. Diez años comiéndome lo que me sobraba. Ya no me sobra. —Lo dijo sin queja—. Y ahora esto. Una pared. Luego van a ser dos. Luego las puertas, el lago, el oro hasta el techo. Me van a hacer grande otra vez.
+
+—¿No quiere?
+
+—Tampoco me preguntaron la vez pasada.
+
+El ojo se fue hacia Nebamón, que se había hincado delante de la pared y abría por fin el puño. Tenía veintitrés uñas de loza azul. Las fue poniendo en el suelo, en fila, al pie de los renglones.
+
+—Ese canta mal —dijo el Oculto—. Pero vino.
+
+Volvió a Naya. La midió, igual que la primera vez: el trapo, los huesos, el muchacho que la sostenía por las axilas para que no se fuera al suelo.
+
+—Tú viste en qué acaba uno al que lo hacen grande.
+
+—Lo vi.
+
+—Entonces que no dejen de rayar los chicos. Cuando yo tenga oro hasta el techo, que en las cocinas siga habiendo un tiesto. Por si acaso.
+
+—Ya no puedo con el clavo.
+
+—Ya sé. Me cuesta que me miren y a ti te cuesta mirar; no nos queda mucho a ninguno. —El ojo se entornó—. No te dije que lo hicieras tú. ¿Tú qué haces?
+
+—Escribo.
+
+—Pues deja dicho cómo.

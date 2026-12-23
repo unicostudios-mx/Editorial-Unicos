@@ -1,87 +1,167 @@
-# 3. La morgue de los imposibles
+# 3. El signo
 
-El Instituto de Ciencias Forenses queda en Niños Héroes y huele a lo que huelen todos los templos: a producto de limpieza ganándole apenas a lo que se quiere limpiar. Valeria me metió como "perito externo en documentos y materiales históricos", que es un título que existe cuando ella lo pronuncia con suficiente fastidio ante el funcionario correcto. La vi trabajar el trámite con una admiración que no le confesé: la burocracia es el último ritual que le queda a esta ciudad, y Val ofició como sacerdotisa.
+El rey salía del palacio del norte cuando todavía quedaban estrellas, para que su padre lo encontrara ya en camino.
 
-—Diez minutos —dijo el médico de guardia, un muchacho con ojeras de tres turnos—. Y no toquen nada, porque este ya nos hizo suficientes milagros.
+Mahu lo esperaba al pie de la rampa con veinte hombres. Los contó, como todas las mañanas, y como todas las mañanas eran veinte: diez a cada lado del Camino Real, descalzos, con el bastón cruzado a la espalda. Olía a estiércol fresco y a la grasa de los ejes. Los caballos golpeaban la tierra con ganas de irse.
 
-Lo dijo sin saber lo que decía. Así hablan siempre.
+El rey subió al carro sin ayuda. Tomó las riendas él mismo. No miró a nadie, y eso estaba bien: un hombre que va a encontrarse con su padre no tiene por qué mirar a los que le cuidan la puerta.
 
-Kulla estaba en la plancha cuatro, bajo una sábana que alguien había doblado con más cuidado del reglamentario. El muchacho de las ojeras la retiró y se quedó a distancia, con los brazos cruzados, como quien le da la espalda a una ventana abierta sin decidir cerrarla.
+—Ya —dijo Mahu, y echaron a correr.
 
-Cuatro mil años conociéndolo y nunca lo había visto dormido. Los dioses no duermen; ahora sé que les faltaba esto para aprender. Tenía las manos sobre el pecho, esas manos anchas con las que me enseñó a estampar un sello en arcilla fresca la noche en que juró. La cara en esa paz cansada que la foto ya me había dicho. Era del tamaño de un hombre pequeño y de una densidad que la plancha acusaba: el metal cedía un milímetro de más, como bajo una piedra.
+Tenía cuarenta y cuatro años y corría junto a la rueda derecha. Había jefes que a su edad miraban la carrera desde una silla. Él sabía lo que pasaba con esos: un día alguien más joven notaba la silla. Así que corría, y contaba. De la rampa al primer pozo, ochocientos pasos. Del pozo a las casas de los grandes, mil doscientos. A partir de ahí dejaba de contar pasos y contaba azoteas, esquinas, puertas abiertas que la víspera estaban cerradas.
 
-—Los resultados —dijo Val, hojeando un expediente que no le habían dado permiso de hojear—. Cuéntale, doctor.
+Esa mañana contaba otra cosa.
 
-El muchacho suspiró.
+Dos muertos en un día. El asirio se había acabado a medianoche; el médico del rey, Pentu, le había mandado el aviso con un criado, y el aviso decía que no hubo modo de que volviera a sudar. Ese no era suyo. De un enviado que se muere al sol responden los que escriben cartas. El otro sí era suyo.
 
-—No hay perfil genético. No es que esté degradado: no hay. Las células tienen núcleo y el núcleo tiene... nada que mis aparatos reconozcan. Radiocarbono de tejido: entre cuatro mil y cuatro mil quinientos años, en un cuerpo con lividez de ayer. Isótopos de estroncio en los dientes: este señor bebió toda su vida agua de un río que, según el mapa que me dieron, es el Éufrates. —Cerró su carpeta—. Y el cemento. ¿Le contaron del cemento?
+Se llamaba Hapu. Cantero, veinte años o poco más, de una cuadrilla de las que andaban quitando nombres de las piedras. El capataz, un tal Senbi, lo había reconocido por la tarde sin acercarse mucho. Buen trabajador. Sin pleitos. Sin deudas que él supiera. Senbi había jurado por el padre del rey que no tenía idea de qué hacía su hombre debajo de una mesa del templo, y mientras juraba no había dejado de mirar el trapo donde Mahu guardaba el barro.
 
-—Los ladrillos —dije.
+Mahu sabía reconocer a un hombre con miedo. Lo que no sabía todavía era de qué.
 
-—Ya no están. Esta mañana el colado amaneció normal. Concreto corriente, fraguado corriente. Tenemos las fotos de anoche y el material de hoy, y no coinciden, y el perito de campo está pensando seriamente en decir que las fotos se corrompieron, porque es la única palabra que le cabe en el formato.
+El cuerpo decía poco. Ni un golpe en la cabeza, ni una cuerda en el cuello. Las uñas enteras. Lo habían sentado ahí ya muerto o lo habían matado tan cerca y tan rápido que no alcanzó a arañar a nadie. Entre la ofrenda de la víspera y la de la mañana, las mesas del borde se quedaban solas media noche, con un guardia cada cien pasos. Cualquiera que conociera las horas podía entrar con un bulto al hombro. Eso dejaba fuera a muy poca gente.
 
-Eso también lo sé de siempre: las huellas de los dioses son como ellos. Sin testimonio fresco, se deshacen. Para el viernes, el expediente entero empezaría a dar vergüenza a quienes lo escribieron, y en un mes sería una anécdota que nadie contaría sobrio. El olvido no necesita conspiraciones. Es la pendiente natural del mundo, y esa mañana la sentí entera en las rodillas.
+Y luego estaba el barro.
 
-Me acerqué a la plancha. El muchacho hizo el gesto de impedirlo y no lo terminó; hay gestos que se disuelven cerca de ciertos muertos.
+Se lo había enseñado a tres escribas antes de que se pusiera el sol. Uno del visir, uno del granero, uno del propio templo. Los tres lo habían mirado igual que mira un burro una escalera. El del visir fue el único que dijo algo útil: que aquello no eran signos de Egipto sino rayas de extranjeros, de las que se hacen con una caña en el lodo, y que en toda la ciudad solo había una casa donde se leyeran.
 
-—¿Puedo? —pregunté de todos modos, porque los rituales importan.
+La Casa de la Correspondencia. La casa del chambelán Tutu.
 
-Le tomé la mano derecha. Fría, con esa textura de barro pulido que jamás dejó, ni en sus mejores siglos. Le habían limpiado la obra de las uñas y eso me dolió de un modo específico: era la primera vez en cuatro milenios que Kulla no traía obra en las uñas. Entre el pulgar y el índice, donde el forense joven no había mirado porque su formato no tiene casilla para eso, encontré lo que el Registro ya me había dicho a su manera.
+Mahu no había ido a ver a Tutu. Lo había pensado junto a la rueda la tarde anterior y lo volvió a pensar ahora, con el polvo del carro en los dientes. Un muerto con rayas de extranjero en la boca, el día en que todos los extranjeros del mundo estaban de pie en el patio. Tutu le pediría el barro, se lo quedaría, y a la mañana siguiente habría un informe muy bien escrito que diría lo que le conviniera a la Casa. No porque Tutu fuera un mal hombre. Porque era un hombre con un puesto.
 
-Fibras. Tres, cuatro. Cortas, retorcidas, de un beige que no es de este siglo. Papel de trapo, lino y cáñamo, apresto de una receta que se dejó de usar cuando se dejó de creer en que un libro debía durar más que su dueño.
+En cambio él había visto una cosa. Una muchacha arrodillada en la cal, con un dedo en el suelo, escribiendo sin mirar.
 
-Papel del Registro. Su propia página.
+Había pedido la tablilla al portero de la Casa al caer la tarde, cuando ya no quedaba nadie más. El portero no supo decirle que no a un bastón. Era la última que había entregado el intérprete Kelia. Mahu no leía cuñas, pero sabía mirar renglones: iban derechos y parejos, hundidos todos lo mismo. Y la víspera, en el patio, había visto las manos del intérprete. Le temblaban como las de un viejo con fiebre.
 
-Se la habían puesto en la mano, o él la había alcanzado a agarrar. No sé cuál de las dos posibilidades era peor: el asesino como oficiante que entrega al muerto su acta, o mi amigo, en el último segundo, agarrándose de la única fe que le quedaba, que era un renglón con mi letra.
+Las casas de los grandes quedaron atrás. El cielo se puso del color de la leche aguada. Adelante blanqueaban ya los muros del centro, y el puente que cruzaba sobre el camino.
 
-—¿Qué es? —Val, a mi lado, con el teléfono en la mano, la lámpara encendida. No se le va nada. Nunca se le va nada, y ese es su valor y era mi problema.
+El rey frenó los caballos justo antes del puente, donde frenaba siempre. Los veinte se detuvieron sin que nadie lo ordenara. Detrás del farallón del este, la primera raya de luz.
 
-Miré las fibras. Miré a mi amiga —porque lo es; a mi edad uno ya no confunde las palabras—, su cara de historiadora oliendo un documento a punto de cambiar una bibliografía. Y mentí.
+Mahu respiraba por la boca. Le dolía el costado izquierdo, como desde hacía tres inviernos. Vio al rey soltar las riendas y abrir las manos, y vio la luz bajar por la pared del palacio, despacio, hasta tocar el carro, los caballos, las cabezas de sus hombres.
 
-—Celulosa moderna —dije—. De la sábana, probablemente.
+Él también levantó la cara. Un momento nada más.
 
-Salió de mi boca con la facilidad de un oficio antiguo. Puedo mentir en todas partes menos en dos: sobre las páginas del libro, y a quien me pregunta jurando sobre él. En el resto del mundo, cuatro mil años dan una fluidez que ningún polígrafo alcanzaría. No me enorgullece. Digo cómo es.
+No sabía himnos. No le hacían falta. Su padre había cuidado de noche un granero ajeno, en una ciudad donde los dueños de las casas grandes vivían en cuartos cerrados y había que pagarle a un hombre rapado para que les llevara el recado. Mahu había enterrado a su mujer en esa ciudad y había pagado el recado, y nunca supo si llegó. Aquí no había cuartos. Aquí el padre del rey salía para todos a la misma hora, alumbraba lo mismo la casa del visir que el corral de los burros, y a él le había dado un bastón, veinte hombres y unas calles que se podían contar. Con eso le bastaba.
 
-Val me sostuvo la mirada un segundo de más. Lo registré, porque registrar es lo mío, y en su columna anoté: *no me creyó; decidió esperar.* En la mía: *le mentí; decidí que fuera la última.* De las dos anotaciones, ya sabía cuál me iba a cobrar más caro.
+Bajó la cara.
 
-—Doctor —dijo ella sin voltear—, ¿y ahora qué sigue con él?
+—Ineni —dijo—. Te quedas con ellos.
 
-—Nada bueno. Nadie lo reclama, nada identifica. Setenta y dos horas y va a la fosa común con número.
+Ineni, que era su segundo y no preguntaba, asintió.
 
-La fosa común. Kulla, señor del ladrillo, alarife del primer muro, iba a entrar a la tierra de esta ciudad como entra el escombro.
+La casa del intérprete estaba a trescientos pasos del puente, en una calle de extranjeros pobres. Ruru había dormido enfrente, sentado contra un muro. Se puso de pie de un salto cuando lo vio venir.
 
-—Yo lo reclamo —dije.
+—La muchacha salió antes del sol, jefe. Con un estuche. El viejo está dentro.
 
-Los dos me miraron.
+—¿Sola?
 
-—¿Con qué parentesco? —preguntó el muchacho, buscando ya el formato.
+—Sola.
 
-—Conocido. Sé que no basta. —Me abroché el abrigo—. Doctor: nadie más va a venir. Usted lo sabe con esa certeza rara que le anda molestando desde ayer en el estómago, y que no le cabe en ningún papel. Cuando venza el plazo y el juez pregunte, diga que había una señora mayor dispuesta a pagar un entierro. Los jueces entienden eso. Es de las pocas cosas que este siglo todavía entiende.
+—Quédate en la puerta.
 
-Afuera, en el estacionamiento, Val me alcanzó. Se plantó entre mi persona y la avenida, que es su manera de hacer preguntas.
+Lo demás fue rápido. El viejo era digno y mentía mal. Dijo que la tablilla era suya, renglón por renglón; lo dijo tres veces, cada vez con más palabras. Mahu le puso delante una pella blanda y una caña y le pidió su nombre. Nada más que su nombre. El viejo buscó la caña a tientas sobre el banco, la tomó por la punta y apretó el barro con el cabo. Después se quedó muy quieto, con la cara vuelta hacia la puerta, como un perro que espera a alguien.
 
-—Edna. Un cuerpo con agua del Éufrates en los dientes aparece ahogado en cemento a diez cuadras de tu taller, cuajado en ladrillos con un sello que tú identificas a la primera, y tú lo reclamas para enterrarlo. Yo cuento historias de religiones muertas para ganarme la vida. Reconozco una cuando la tengo enfrente.
+Mahu se sentó a esperar con él.
 
-—Entonces sabes que las historias tienen orden —dije—. Y que contarlas antes de tiempo las mata.
+Cuando la muchacha entró, lo primero que contó fue la sangre. Una mancha en la pechera del vestido, larga, todavía roja, y un rastro seco debajo de la nariz. Nadie le había pegado: no traía la cara hinchada ni la ropa revuelta. Venía corriendo y venía de ver algo. Eso lo apuntó aparte.
 
-—¿Eso es un "luego te digo"?
+Le dijo lo que tenía que decirle. Ella cerró la puerta.
 
-—Es un "luego te digo".
+Era flaca, de ojos grandes, con las uñas negras de arcilla. Miró a su padre, miró la tablilla en el banco, y Mahu vio cómo hacía sus propias cuentas. No tardó mucho.
 
-Me dejó pasar. Ya dije: decidió esperar. La gente cree que la paciencia es una virtud suave. La de Val es un instrumento con filo, y yo caminé hasta la parada del metrobús sintiéndolo en la nuca.
+—Si digo que las escribo yo, mi padre pierde el puesto —dijo. Hablaba el egipcio de la calle, sin acento casi—. Si digo que no, también, porque usted ya lo sabe.
 
-En el camino de vuelta hice mis cuentas, que es lo que hago en lugar de rezar.
+—Tu padre conserva el puesto mientras yo no abra la boca. —Mahu sacó el trapo del cinto y lo desdobló sobre el banco—. Yo no abro la boca mientras tú leas para mí. Esto y lo que venga. No es difícil de entender.
 
-Alguien había llegado al Registro sin forzar mi caja: eso pedía explicación y no la tenía. Alguien había arrancado la página de Kulla: eso pedía fuerza, y de un orden que no quería nombrar todavía. Y alguien le había dejado —o devuelto— a Kulla su página en la mano: eso pedía algo peor que fuerza. Eso pedía *ceremonia*. Los ladrones no ofician. Los locos no doblan la sábana.
+—Jefe —dijo el viejo—. Es una niña. Si alguien tiene que responder…
 
-Quien mató a mi amigo entendía de muertes divinas. Las había visto. Las había, quizá, acompañado.
+—Tú no ves, intérprete. Yo necesito a alguien que vea.
 
-Y quedaban seis páginas vivas en mi libro, en un orden que yo conocía de memoria porque lo cosí con mis manos: después del ladrillo, el fuego del hogar.
+El barro se había secado durante la noche. Tenía la forma de lo que había tapado: por un lado la marca de los dientes, por el otro la cara lisa con las rayas. La muchacha no lo tocó. Se inclinó sobre él con las manos a la espalda, y Mahu notó que la derecha se le cerraba sola, como la de quien aguanta las ganas de rascarse.
 
-Hestia.
+—Son dos signos —dijo ella.
 
-Esa noche no cené. Saqué papel y tinta de los buenos, los del trabajo fino, y empecé la lista que no había hecho en un siglo: dónde estaba cada uno de los que quedaban. A la mitad me detuve, fui por el Registro a la trastienda y lo puse junto al papel, abierto en el talón roto de la página once.
+—Eso lo cuento yo también.
 
-—Voy a averiguar quién fue —le dije, porque después de cuatro mil años uno le habla a su condena con confianza—. Pero primero voy a avisarles. Eso también me lo enseñaste tú, Kulla: primero se apuntala, luego se investiga el derrumbe.
+—El primero quiere decir «rey».
 
-El libro, tibio, no dijo nada. Afuera pasó el camión de la basura con su campana, que es lo más parecido a un templo sonando que le queda a mi calle.
+Mahu no se movió.
+
+—¿Cuál rey?
+
+—Ninguno. Rey. Cualquiera. Es la palabra. —Tragó saliva—. El segundo es «cielo». O puede ser… depende de lo que lleve al lado. Puede ser la otra palabra.
+
+—¿Qué otra palabra?
+
+La muchacha miró a su padre. El viejo había cerrado los ojos, que para el caso era lo mismo.
+
+—La que aquí no se dice sola —dijo ella.
+
+En la calle pasó un aguador gritando su precio. Mahu esperó a que se alejara.
+
+—Rey y cielo —dijo—. En la boca de un cantero.
+
+—O rey y lo otro.
+
+—¿Y eso junto qué es? ¿Un insulto? ¿Un rezo?
+
+—No sé.
+
+—Muchacha.
+
+—No sé. De verdad no sé. Así, los dos pegados, sin nada antes ni después… —Negó con la cabeza—. Y no están escritos como se escriben. Nadie los hace así. Ni en Babilonia, ni en mi tierra, ni en la Casa. Tienen cuñas de más. Es como si usted oyera a alguien hablar como hablaban los abuelos de sus abuelos.
+
+—Pero tú los lees.
+
+—Se parecen a los de ahora. Se adivinan.
+
+—Ayer no adivinaste. Ayer escribiste uno en el suelo. Te vi la mano.
+
+Ella no contestó. Tenía otra vez el puño cerrado detrás de la espalda.
+
+—¿Quién te enseñó a hacerlos así?
+
+—Nadie.
+
+—Tu padre.
+
+—Yo no sé hacerlos así —dijo el viejo, sin abrir los ojos—. Mi maestro tampoco sabía. Lo juro por lo que usted quiera.
+
+Mahu los miró a los dos. Mentían distinto. El viejo, cuando mentía, añadía palabras. La muchacha las quitaba. Y ahora ninguno de los dos estaba haciendo ni una cosa ni la otra, y eso le gustaba menos que una mentira.
+
+—Al primero le falta una cuña —dijo la muchacha de pronto, como si no pudiera aguantárselo—. Arriba, a la izquierda. Una corta. El que lo hizo no lo sabe hacer bien. O lo copió de algún lado y lo copió mal.
+
+—Y tú sí lo sabes hacer bien.
+
+—Yo sé que le falta.
+
+Golpearon la puerta. Tres golpes, con el puño de un bastón.
+
+Era Ruru, y detrás de Ruru un corredor de los de Ineni, doblado, con las manos en las rodillas.
+
+—Jefe —dijo el corredor—. Abajo del embarcadero de la piedra. En los carrizos. Lo encontraron unas lavanderas.
+
+—¿Cuántos?
+
+—Uno. —El corredor se limpió la boca—. Tiene lo mismo. En la boca. Lo mismo.
+
+Mahu dobló el trapo sobre el barro y se lo metió en el cinto.
+
+—Tú vienes —le dijo a la muchacha.
+
+—Mi hija no va a ver a un muerto —dijo Kelia, poniéndose de pie. No encontró la pared a la primera.
+
+—Tu hija ya vio uno ayer y no gritó. Siéntate, intérprete. Cómete el pan. Te la devuelvo antes de que tengas que ir a tu Casa.
+
+Fueron seiscientos pasos hasta el río. La muchacha los hizo detrás de él sin quedarse atrás y sin hablar. Mahu la oyó sorber una vez, y cuando se volvió ella se estaba apretando la nariz con los dedos, pero no sangraba.
+
+Las lavanderas estaban sentadas en la orilla, cinco, con la ropa todavía en los cestos. Dos de sus hombres habían abierto un pasillo en los carrizos a golpes de bastón. Al fondo del pasillo el agua llegaba a media pantorrilla y era del color de la cerveza.
+
+Estaba boca arriba, encajado entre las cañas para que la corriente no se lo llevara. No lo habían tirado: lo habían puesto. Un hombre de cincuenta años, ancho, con una cicatriz vieja de cincel en el antebrazo. La noche anterior, a la luz de una lámpara, esa misma cara le había jurado por el padre del rey que no sabía nada.
+
+—Senbi —dijo Mahu.
+
+Dos. Y esta vez los dos eran suyos.
+
+Tenía los labios abiertos alrededor de una pella de arcilla fina, alisada, todavía húmeda por la orilla. La muchacha se había metido en el agua sin que nadie se lo pidiera. Se inclinó sobre la cara del capataz con las manos a la espalda, igual que antes sobre el banco.
+
+—Son los mismos dos —dijo—. Y le falta la misma cuña.

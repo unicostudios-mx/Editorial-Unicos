@@ -1,71 +1,143 @@
-# 10. La confesión
+# 10. La reina
 
-Valeria llegó al taller un martes a las ocho de la mañana, sin cafés, que era su manera de declarar la guerra, y puso sobre mi mesa de costura una carpeta beige de las que usa para sus artículos.
+La hicieron esperar de pie hasta que el cielo empezó a ponerse gris.
 
-—Te voy a contar una historia —dijo— y me vas a decir en qué me equivoco.
+No sabía bien dónde estaba. La habían traído por la orilla, a oscuras, en una barca de dos remos, y luego por una puerta de servicio, un patio de cocinas, una escalera. Era la Casa del Rey o era el palacio: algún sitio del centro con los techos altos y el suelo pintado. En el cuarto había un brasero, una silla de patas de león y un aguamanil de bronce sobre su pie. Nada más. Los dos guardias de la puerta no la miraban. El vestido se le había secado encima y le picaba.
 
-Llevaba diez años, me contó, coleccionando expedientes imposibles. Discretamente, como colecciona una historiadora seria: sin publicarlos, sin creerles, apuntándolos en una libreta con el rótulo irónico de *Milagros*. El hombre de Iztapalapa, 2019, cuyo cuerpo dio una edad de novecientos años y cuya acta se extravió tres veces. La mujer de Oaxaca que los forenses describieron una semana como "de identidad imposible" y a la siguiente ya nadie del turno recordaba haber procesado. Un patrón de cuerpos que aparecían, escandalizaban a un laboratorio, y se iban desdibujando del papeleo como se desdibuja un sueño a media mañana, hasta quedar en anécdota y luego en nada.
+No la habían golpeado. No le habían hablado. Eso la asustaba más.
 
-—Siempre pensé que el patrón era burocrático —dijo—. La incompetencia parece sobrenatural si la miras con cariño. Pero llevo dos semanas revisándolo todo junto, y el patrón no es de trámite. Es de *disolución*. Los expedientes no se pierden, Edna: se evaporan con calendario, como si la realidad tuviera un plazo para dejar de constar. —Abrió la carpeta—. Y luego está mi restauradora favorita.
+Cuando por fin se abrió la otra puerta, la del fondo, entró primero una camarera con una lámpara, y detrás una mujer con una túnica de dormir y la cabeza descubierta.
 
-Fue poniendo fotos sobre la mesa como quien pone cartas: yo en el Incifo, tomándole la mano al cuerpo de Kulla. Yo en la banqueta de Marsella, la noche de las dieciocho ventanas doradas, interrogando a la vecina de la bata. Yo entrando a la vecindad de Mesones a las once y media de la noche, con mi bolsa contra el pecho.
+Naya tardó en entender quién era. La había visto cien veces, siempre de lejos, siempre debajo de la corona azul y alta que no llevaba nadie más. Sin la corona tenía el cráneo rapado, fino, un poco largo, y dos arrugas a los lados de la boca que los escultores no ponían. Tendría treinta años. Caminaba como una persona a la que no le sobra el tiempo.
 
-—Me mentiste con las fibras —dijo, sin triunfo, y eso fue lo que me dolió: lo dijo con tristeza—. Celulosa moderna. Llevé una al microscopio del instituto, porque te la robé del guante, porque soy esa clase de amiga. Papel de trapo, lino y cáñamo, apresto de gelatina. Ese papel no se fabrica desde hace siglos, y tú lo sabías mejor que nadie en esta ciudad. —Se sentó—. Un cuerpo con agua del Éufrates en los dientes. Una portera griega que muere la misma semana con su edificio encendido como un altar. Tú, que vas de una muerte a la otra como quien sigue una lista. Y una libreta mía con diez años de muertos que se evaporan. Dime en qué me equivoco, Edna. Porque la única historia que me cuadra completa no me la permite mi cabeza.
+Naya se echó al suelo, con la frente en los patos pintados. En esa ciudad todo el suelo tenía patos.
 
-Me quedé mirando a mi amiga: treinta y ocho años, la mejor mente que he tratado en este siglo, hija de guadalupanos, atea con la ferocidad de las hijas de guadalupanos, con las ojeras de dos semanas de no dormir por culpa de un patrón. Y pensé en Kulla con su página en la mano, y en Hestia sirviendo el segundo pocillo, y en la frase que me había traído caminando desde la Juárez: *se me está muriendo la familia.* Los vivos que me quedaban cabían en los dedos de una mano.
+—Levántala —dijo la reina—. No puedo hablarle a una espalda.
 
-Uno no adopta a un mortal a la ligera. Me lo había prohibido desde 1915, y esa prohibición también era una puerta que yo había cerrado, y ya se sabía en esta historia lo que pasa con mis puertas cerradas.
+La levantaron. La camarera salió. Los guardias salieron. La reina se sentó en la silla, cruzó los tobillos, y solo entonces Naya vio lo que traía en la mano: el bulto de lino.
 
-—No te equivocas en nada —dije—. Te faltan datos. ¿Quieres los datos?
+—Tulpunnaya. Hija de Kelia, el intérprete del norte. Viniste a los cinco años en la caravana de Mitanni. —Lo dijo sin consultarlo en ninguna parte—. Hace diez días nadie en esta casa sabía tu nombre. Hoy lo saben tres personas que no deberían tener tiempo para ti. ¿A qué fuiste al jardín?
 
-—Quiero los datos.
+—Jugaba ahí de niña, señora. Quería verlo antes de que lo cambiaran.
 
-—Los datos tienen un costo, Valeria. No es dinero y no es fe. Es peor: es que son ciertos. Se pagan una sola vez y no hay devolución. La mujer que salga de este taller hoy en la tarde no va a poder volver a ser la de esta mañana. Te lo digo con conocimiento de causa: yo llevo cuatro mil años sin poder volver.
+—De noche. Por el canal.
 
-Val es valiente, pero no es imprudente, y la vi tomarse en serio el precio: se quedó callada un minuto entero, mirando la carpeta de sus milagros. Luego dijo, muy quedito, la cosa más honesta que le he oído a un mortal en mucho tiempo:
+—La puerta tiene guardia.
 
-—Si me voy ahorita, ¿voy a dejar de pensar en esto algún día?
+—La tiene. —La reina desenvolvió el lino sobre sus rodillas. La tablilla había aguantado el viaje; la grieta no se había abierto más—. Yo no leo esto. En toda la ciudad lo leerán doce hombres, y en esta lengua, que no es la de las cartas, uno solo, que es tu padre y está ciego. Así que no voy a mandar llamar a nadie. Lo que tú me digas que dice, eso dice. —Alzó los ojos. Los tenía largos, muy quietos—. Piensa bien qué dice.
 
-—No.
+Naya pensó. Pensó tan rápido como no había pensado nunca.
 
-—Entonces ya pagué. —Cerró la carpeta—. Dame los datos.
+Si mentía entera, la reina lo sabría: nadie se mete por un canal para rescatar un saludo. Si decía todo, entregaba a su señora, y no sabía a quién.
 
-—
+—Es de la que fue dueña del jardín —dijo—. Es para mí. Empieza con mi nombre.
 
-Fui por el libro a la trastienda. Lo puse sobre la mesa, envuelto, y lo desenvolví sin ceremonia, porque la ceremonia la iba a poner él solo, y la puso: el taller entero pareció acomodarse alrededor del Registro como se acomoda un público.
+—Sigue.
 
-—Antes de contarte nada, vas a hacer una cosa por mí —dije—. Vas a poner la mano sobre este libro y me vas a preguntar lo que quieras. Lo que sea. Y yo voy a contestar con la mano en él.
+—Dice que vio una cosa. Una cosa que el rey mandó fundir, y que no está fundida.
 
-—¿Es una Biblia?
+La reina no parpadeó. No se sorprendió, tampoco. Naya, que llevaba días aprendiendo a mirar de lado, vio lo único que se movió en ella: el pulgar, que pasó una vez por el borde de la tablilla.
 
-—Es lo contrario de una Biblia. Las escrituras las dictan los de arriba y las escriben los de abajo. Esta la escribió una de abajo y la firmaron los de arriba. —Acerqué su silla—. Tiene una propiedad que te va a interesar metodológicamente: sobre él no se puede mentir. No "no se debe": no se *puede*. Vas a tener que descubrir tú sola que eso es cierto, porque es justo el tipo de afirmación que tu oficio te obliga a reventar. Por eso empezamos así. Pregunta.
+—¿Qué cosa?
 
-Puso la mano en la piel del libro con la punta de los dedos primero, como se toca una plancha que puede estar caliente. La vi registrar la tibieza —esa tibieza exacta de mano que se deja tomar— y la vi decidir que era mi estufa, el clima, cualquier cosa. Bien. Que dude. Su duda era el instrumento.
+—No lo dice.
 
-—¿Cómo te llamas? —empezó, con voz de seminario.
+—¿Dónde?
 
-—Enheduanna. —La mano en el libro, la lengua obediente. Después de un siglo de "Edna Aranda", mi nombre completo en mi propia boca sonó como una campana en un cuarto chico—. Hija de Sargón de Acad. Fui suma sacerdotisa de la luna en Ur hace cuatro mil trescientos años, y desde entonces llevo este registro.
+—No lo dice. Lo de abajo está deshecho. La humedad.
 
-Vi el nombre golpearla. Es historiadora: sabía exactamente quién era Enheduanna. Sabía de mi disco de calcita, de mis himnos, de mi firma, la primera de la especie. Verla contrastar a la autora de sus seminarios con la restauradora que le cobraba facturas fue un espectáculo que casi me hace sonreír en plena confesión.
+—Tres renglones buenos y dos podridos —dijo la reina despacio—. Tu señora escribía poco y mal. Lo que no escribía lo decía a gritos. Era su defecto.
 
-—Eso es imposible.
+*Era.* Naya sintió la palabra como un pie que no encuentra el escalón.
 
-—Esa palabra ya la gastó el forense. Pregunta cosas comprobables. Estás desperdiciando un instrumento de precisión.
+—Señora. ¿Dónde está?
 
-Se enderezó. Y empezó el interrogatorio que yo quería: fechas, dinastías, lecturas de tablillas que solo tres sumeriólogos vivos podrían corroborar, trampas —me preguntó por un himno que no existe, y contesté que no existe; me citó mal a propósito un verso mío, y la corregí con la pedantería intacta de su autora—. Dos horas. A la segunda hora ya no preguntaba historia: preguntaba lo otro.
+—No hay nadie con el nombre que vas a decir. Mira las paredes.
 
-—¿Los dioses existen?
+—Yo crecí en su casa. Me enseñó a…
 
-—Existieron todos. Quedan cuatro, y una página que no me corresponde contar todavía.
+—Mira las paredes, muchacha. Te lo estoy diciendo por tu bien y no lo voy a decir otra vez.
 
-—¿Quién mató al hombre del cemento?
+Se levantó. Fue hasta el aguamanil. Naya entendió lo que iba a hacer un momento antes de que lo hiciera y dio un paso, uno solo, antes de acordarse de quién tenía delante.
 
-—No lo sé. —El libro tibio bajo nuestras manos, la verdad saliendo pareja, sin esfuerzo—. Sé cómo: le arrancaron su página a este libro. Sé que va en orden: el orden en que están cosidos. Y sé quién sigue, y por eso duermo desde el viernes en un catre en la calle de Mesones, junto a un señor de dos mil años que hace el mejor atole de esta ciudad y no me deja pagarle el gas.
+La reina metió la tablilla en el agua.
 
-Valeria Ibarra, doctora en historia de las religiones, atea de tercera generación como a ella le gustaba decir, se quedó mirando nuestras dos manos juntas sobre la piel del Registro. Y entonces hizo lo que la hace ella, lo que ningún creyente y ningún incrédulo habrían hecho, lo que solo hace la ciencia cuando es valiente de verdad:
+No la dejó caer. La sumergió con la mano, hasta la muñeca, y la sostuvo ahí. El barro crudo aguanta poco. Naya vio subir primero unas burbujas, luego una nube parda, y la mano de la reina que se abría y se cerraba debajo, despacio, deshaciendo. Cuando la sacó, le chorreaba lodo entre los dedos. Se los secó en el lino.
 
-—Está bien —dijo—. Hipótesis de trabajo: todo esto es cierto. —Sacó su libreta de milagros, la abrió en una página nueva, y escribió la fecha con pulso casi firme—. Entonces necesito el listado completo de tus páginas vivas, el intervalo entre las dos muertes, y un mapa. Si el asesino va en orden, Edna, tu libro no es solo el móvil.
+—Si mis hombres te hallaron, otros podían hallar esto —dijo—. Ya no hay nada que hallar. Tampoco hay nada que tú hayas leído. Es lo mejor que alguien ha hecho por ti en estos días, aunque ahora no te lo parezca.
 
-Levantó los ojos, y ya no eran los de la mañana. El costo estaba pagado; lo que había comprado era esto: miedo con método.
+Naya miraba el agua. Estaba turbia y quieta. Ahí adentro estaban su nombre, escrito por la única persona de Egipto que lo había escrito alguna vez, y dos renglones que ya nadie iba a leer.
 
-—Es la lista de víctimas. Y me acabas de decir que duermes justo encima de la siguiente.
+Tenía la cara seca. Le temblaba la mano derecha, y se la agarró con la izquierda.
+
+—Ahora escúchame. —La reina volvió a sentarse—. El jefe de los medyay busca veintiocho bultos. Sí, sé el número; no pongas esa cara. Le lees lo que no entiende. El Padre del Dios te sienta en su estera con el príncipe. Y tú, por tu cuenta, levantas de noche el piso de mi hija. Para tener dieciocho años estás muy solicitada.
+
+—Yo no pedí nada de eso, señora.
+
+—Nadie lo pide. —Por un instante las dos arrugas de la boca se le marcaron más—. Lo que halle el policía me lo vas a contar a mí. Lo que lea, lo que cuente, a quién le pregunte y quién no le conteste. Una de mis camareras compra lino cada cuatro días en la calle de los extranjeros. Se llama Henut. Te buscará ella.
+
+—¿Y al Padre del Dios? Él también pregunta.
+
+—Ay es el marido de la mujer que me dio el pecho. Me cargó en hombros antes de que yo supiera andar. No hay hombre en las Dos Tierras al que yo quiera más. —La reina dejó pasar un momento—. A mí primero.
+
+No dijo «o si no». No hizo falta. Dijo otra cosa, ya de pie, mientras la camarera volvía a entrar con la corona azul en las manos como quien carga un cántaro lleno:
+
+—Tu padre no ve y conserva su puesto. Eso es porque a tres personas nos conviene que lo conserve. Procura que nos siga conviniendo a las tres.
+
+Tres.
+
+Naya los contó en la escalera, bajando detrás de un guardia. El policía, que la tenía agarrada por su padre. El Padre del Dios, que la tenía agarrada por la gratitud, y por un escalón. La reina, que la tenía agarrada por un cuenco de agua sucia. Los tres le habían dicho lo mismo con distintas maneras: lee para mí. Y ninguno le había preguntado qué quería leer ella.
+
+La soltaron por la puerta de las cocinas cuando salía el sol.
+
+Corrió a su casa. Su padre estaba en el banco de la entrada, vestido, con la paleta al hombro y la cara del color de la cal. Había pasado la noche buscándola con las manos por los dos cuartos.
+
+—Estoy bien —dijo ella en hurrita—. No me pasó nada. Luego te cuento.
+
+—No me vas a contar —dijo Kelia—. Ya te conozco la voz. —Le tocó la cara, el pelo, el hombro raspado—. Cámbiate. Hoy es el último día y nos quieren abajo de la ventana.
+
+El último día de la recepción no era en el templo. Era en el Camino Real, delante del puente que unía el palacio con la Casa del Rey. En mitad del puente se abría una ventana grande, con su baranda y sus cojines, y debajo de la ventana habían formado otra vez a los pueblos, por tierras, como vasijas. A los del norte los pusieron al fondo. En la fila de Asiria había un hueco, y nadie lo había cerrado.
+
+Mahu estaba al pie del puente con sus veinte. Tenía un chichón en la frente y cara de no haber dormido. La vio llegar. No hizo ningún gesto, pero la contó, a ella y a su padre, como contaba todo.
+
+Sonaron los sistros.
+
+El rey salió a la ventana con la reina a su lado. Naya la miró: corona azul, collar ancho, la cara lisa de las estatuas. Hacía una hora esa mujer tenía lodo entre los dedos. Ahora sonreía hacia abajo y no la conocía. Las princesas se asomaron detrás, de mayor a menor. Y a la derecha del rey, medio paso atrás, con el abanico de pluma en alto para darle sombra, estaba Ay. Le acomodó al rey un cojín bajo el codo. Le dijo algo al oído, y el rey se rio.
+
+Empezaron a caer los collares.
+
+Era oro: collares de cuentas gruesas que el rey tomaba de una bandeja y dejaba caer desde la ventana, uno por uno, a las manos de los enviados que desfilaban debajo. Cada vez que caía uno, la gente gritaba. Miles de caras levantadas hacia el mismo hueco en la pared, con la boca abierta, como pollos en un nido. Nadie miraba el oro. Miraban al que lo daba.
+
+—¿Qué dice el de Babilonia? —preguntó su padre.
+
+El de Babilonia acababa de recibir lo suyo y lo sopesaba con disimulo.
+
+—Dice que pesa menos de lo que brilla.
+
+—Eso tampoco lo apuntamos.
+
+—No, padre.
+
+Naya se rio. Y al reírse, sin querer, levantó la vista un palmo más arriba que los demás.
+
+Estaba encima de la ventana.
+
+No sobre el altar, esta vez. Aquí. Se había venido detrás del rey como se viene un buey detrás del único que le da de beber, y se doblaba sobre el puente con todo su peso: aquel resplandor sin orillas, dorado, espeso, que no cabía en los ojos. De cerca era peor. Las guirnaldas se le deshacían en un polvo pardo que caía sobre las pelucas de los cortesanos y nadie se sacudía. Sudaba. Le bajaba el sudor en hilos lentos, brillantes, y los hilos caían en la ventana, sobre los hombros del rey, sobre la bandeja, y el rey levantaba la cara hacia ellos con los ojos entrecerrados de gusto.
+
+De todo aquel gentío que gritaba, ni uno solo lo miraba a él. Ni el rey. El rey miraba la luz.
+
+El clavo le entró por la ceja de un solo golpe. Naya buscó las hilas en el cinto y no le dio tiempo: la sangre ya le corría por el labio, caliente, y le goteaba en la barbilla. No bajó los ojos. No habría podido. Era como ver a alguien muy grande y muy enfermo sentado solo en una fiesta que le hacen sin haberle preguntado.
+
+—Hija —dijo Kelia—. Hueles a sangre.
+
+Ella no contestó.
+
+Aquello se había movido.
+
+No de golpe. Despacio, como se vuelve en la cama alguien a quien le duele todo. El peso entero del resplandor dejó la ventana, dejó al rey y a la bandeja, y giró hacia la última fila, la de los extranjeros del fondo. Hacia ella. Naya lo sintió llegar a la cara igual que se siente el calor de un muro al atardecer. Tuvo la certeza, la misma que con el flaco del costillar, de que la había notado. De que llevaba muchísimo tiempo sin que nadie lo mirara a él y no a otra cosa.
+
+No había amenaza en aquello. Había cansancio, y una especie de torpeza.
+
+La voz no le entró por los oídos. No tronó. Era delgada para un cuerpo tan grande, y mansa, y sonaba como alguien que ya no espera otra respuesta:
+
+—¿Tú también vienes a pedirme algo?

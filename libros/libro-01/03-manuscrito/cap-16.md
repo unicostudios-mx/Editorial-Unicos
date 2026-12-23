@@ -1,63 +1,129 @@
-# 16. El deva
+# 16. Lo que ella ve
 
-La casa de estudios budistas está en la colonia Roma, en una calle de fresnos, y es una casa como cualquiera de su cuadra salvo por el silencio, que está mejor barrido. Hay un salón con cojines, una biblioteca chica, un jardín interior con un pirul al que nadie poda porque a nadie se le ocurriría, y un hombre que ayuda.
+Lo dijo al cuarto día de fiebre, a la hora en que Tey le cambiaba los paños.
 
-Los miembros creen que se llama don Sergio y que es un jubilado que se acercó al centro hace años, "cuando enviudó". Riega el jardín, acomoda los cojines antes de las sesiones, repara lo que se rompe sin que se le pida. Los maestros que vienen de fuera a dar enseñanzas lo saludan con una inclinación un poco más honda de lo que un jardinero jubilado explicaría, y si alguien les preguntara por qué, dirían que no saben, y sería cierto.
+Ay estaba en la puerta del cuarto, de paso, con un rollo de cuentas bajo el brazo. La muchacha llevaba toda la mañana hablando: hurrita, casi siempre, cosas de niña, nombres de árboles. De pronto se quedó quieta. Abrió los ojos sin ver, y con una voz que no era de diecinueve años, una voz gastada, de mujer que ha mandado mucho tiempo en una casa, dijo dos palabras.
 
-Yo crucé ese jardín un miércoles por la tarde, y el hombre que regaba dejó la manguera, cerró la llave con cuidado de no desperdiciar, y me hizo la inclinación exacta que se le hace a una colega de gremio distinto.
+Las dijo bien. Con el golpe en su sitio, como ya no las decía nadie.
 
-—Escribana —dijo Śakra, rey de los Treinta y Tres, señor del cielo que ustedes tienen encima del cielo—. Te estaba esperando desde el jueves. Pasa. Hay té.
+Era su nombre. El de entonces.
 
-Todos me dan de beber. Lo anoto porque importa: cuatro milenios, y los de arriba jamás me han dejado empezar a trabajar sin ponerme algo caliente en las manos. Puede que sea cortesía. Puede que sepan, mejor que yo, que el libro pesa menos con las manos ocupadas.
+—¿Qué dice? —preguntó Tey.
 
-—
+—Nada. Delira.
 
-De todos mis inscritos, Śakra es el único que no es mío del todo, y me explico, porque de esto depende entender su muerte.
+Salió al jardín. Tuvo que sentarse en el borde del estanque, entre las ranas, con el rollo en las rodillas. Le temblaban las manos, y se las miró con curiosidad, porque hacía años que no le temblaban por nada.
 
-Los dioses de mi libro viven de ustedes: del testimonio, del rito, del por-si-acaso. Los devas no. Los devas viven de su propio mérito: de un capital de actos buenos acumulado en vidas anteriores, que los sube a sus cielos como el calor sube el aire, y ahí arden, brillantes y larguísimos, hasta que el capital se acaba. No piden culto. No lo necesitan; técnicamente, ni siquiera les conviene: el culto es de los dioses que dependen, y ellos presumían no depender de nadie. Su doctrina —que es la doctrina del hombre que despertó bajo el árbol, y que los describe con una precisión de contador— dice claramente lo que ningún otro credo se atrevió a decir de sus propios dioses: que son impermanentes. Que sus cielos son altos y no son eternos. Que un deva es una lámpara de aceite propio, y que ninguna lámpara viene con el aceite infinito.
+Novecientos años. En todo ese tiempo nadie se lo había dicho a la cara. Lo habían cantado, lo habían copiado en las escuelas mientras las escuelas quisieron, lo habían escrito chueco diez mil niños con la vara encima, y luego lo fueron soltando. Pero dicho así, por esa boca, con ese desprecio tan bien educado, solo una vez antes: en un patio, delante de sus hombres.
 
-Por eso duró. Cuando el gran hambre se llevó a los que comían testimonio, los devas siguieron ardiendo de su propia reserva, indiferentes, y a mí me constaba su existencia pero no su firma: no había motivo para que un deva jurara en el libro de los dependientes.
+No le dio rabia. Eso fue lo que más le extrañó. Le dio algo parecido a lo que siente un hombre que vuelve a su pueblo y lo saluda por su apodo el único que queda vivo.
 
-Śakra firmó por otra razón. Firmó la noche en que ardió Nalanda, y esa historia tiene su propio capítulo; adelanto solo el porqué, con sus palabras de aquella noche: "He visto arder la biblioteca que mejor nos describía. Quiero constar en la que quede."
+Se estuvo ahí hasta que se le aquietaron las manos. Luego hizo cuentas.
 
-—
+Ya no había duda, y la duda le había costado más que los caballos. Era ella. Veía. Había pedido bajar ella misma, además, con la boca seca, creyendo que lo llevaba a él del cabestro; Ay tenía el favor preparado desde que empezaron los registros y no llegó a pedirlo. En la bóveda se lo había dado todo sin querer, como da un potro la mano que le duele: un respingo en la séptima caja de la derecha, cuando él la tocó. Lágrimas tres cajas después. La mano en la boca frente a la angosta. Y en la última, la del norte, había hablado en voz alta, en la lengua vieja, con alguien que estaba más arriba que él.
 
-Sirvió el té en el cuartito que la casa le presta junto a la cocina —un catre, una repisa, una foto del Himalaya recortada de una revista, la austeridad exacta de quien tuvo mil palacios y aprendió qué peso cargan— y se sentó frente a mí, y entonces, a esa distancia, con la luz del jardín de lado, lo vi.
+Cuatro cajas de veintiocho. De las otras no sabía nada: había pasado seis con los ojos en el suelo, la muy terca, y él no podía distinguir si frenaba ante las llenas o ante las vacías, si lloraba por lo que había o por lo que faltaba. Le había leído los ojos y le faltaba la lengua. Para eso la necesitaba despierta, entera y de su lado.
 
-Lo había visto por última vez hace treinta años, y en los devas treinta años no son nada: son lámparas parejas, sin pabilo que recortar. El hombre frente a mí había envejecido. No como envejecen ustedes, a jalones, sino como envejece una brasa: parejo, hacia adentro, con dignidad térmica. Y en el aire del cuartito faltaba algo que siempre estuvo en el aire alrededor de Śakra, y que yo había respirado durante ocho siglos sin ponerle nombre, porque uno no le pone nombre a lo que nunca falta: esa fragancia leve, de flor sin flor, que los textos de su doctrina enumeran con la crueldad serena de los inventarios.
+La otra cuenta era más corta y la hizo por no dejarla sin hacer.
 
-Los signos. Las cinco señales del deva que muere. Sus propios libros las cuentan: las guirnaldas se marchitan, las vestiduras se manchan, brota el sudor de las axilas, el cuerpo pierde su fragancia, y el deva deja de hallarse en su asiento.
+Si la muchacha se moría de esa calentura, o de otra cosa, volvía. Eso lo sabía mejor que nadie. Pero volvía quién sabe dónde, hija de quién sabe quién, y tardaría quince años en saber sostener una caña y otros tantos en acordarse de para qué. Treinta años. Él tenía sesenta y uno, y una rodilla. Matarla era quedarse ciego hasta la tumba y empezar a buscarla otra vez desde una cuna.
 
-—¿Cuáles llevas? —pregunté, porque entre él y yo el rodeo habría sido una descortesía.
+Conservarla era tener ojos.
 
-—Tres y media —dijo, con la precisión de quien lo ha visto en otros mil veces—. Las guirnaldas hace años; aquí eran los cempasúchiles del altar de muertos, se me secaban en dos días, los muchachos le echaban la culpa al clima. Las vestiduras, mira —levantó el brazo: en la manga de la camisa de jardinero, una sombra que ningún jabón de este mundo iba a sacar—. El sudor empezó en marzo. Y la fragancia se está yendo, tú lo acabas de notar, no me lo niegues, que tienes cara de escribana midiendo un desgarro. —Bajó el brazo—. Me falta la quinta. Todavía me hallo en mi asiento. Todavía, cuando riego el jardín, el jardín y yo estamos de acuerdo. El día que eso se rompa, cuenta siete días.
+Se levantó del estanque con su quejido de costumbre y fue a decirle a Tey que a la enferma le dieran caldo de pichón aunque lo escupiera.
 
-—Vine a cuidarte —dije, y ya al decirlo supe que iba a fracasar igual que en Mesones, porque los de arriba no se dejan cuidar por la de abajo; el gremio no lo permite.
+Quedaba el padre.
 
-—Ya sé a qué viniste. Y sé lo de la señora del fuego y lo del señor de los ladrillos, y sé quién sigue en tu costura, y no soy yo, así que tu catre está bien puesto donde está. —Tomó su té—. No vine a esta ciudad huyendo, escribana. Vine porque aquí es donde mejor se muere del lado de acá del mundo. Este pueblo le pone flores a la muerte y le hace pan. Un deva sabe leer una plaza.
+Kelia venía cada tarde en el carro que Ay le mandaba. Entraba tanteando el marco, se sentaba junto a la cama, buscaba la mano de la hija encima del lienzo y recitaba. No alzaba la voz. Lo hacía como otros hombres rezan o cuentan ovejas: para que el tiempo pasara por algún lado.
 
-Afuera, en el jardín, un colibrí trabajaba el pirul. Śakra lo siguió con los ojos, con un gusto tan limpio que dolía, y comprendí que estaba despidiéndose de los colibríes en general, uno por uno, sin prisa, como quien cierra una contabilidad enorme en orden alfabético.
+Ay lo oyó la primera tarde desde el corredor, con la espalda contra la pared.
 
-—Te voy a pedir algo que no le he pedido a nadie en dos mil quinientos años —dijo entonces, sin dejar de mirar el jardín—. Y te lo pide el rey de los Treinta y Tres, para que sepas el peso: los devas morimos solos. Es la regla no escrita de los cielos. Cuando a uno le aparecen las señales, los demás dejan de mirarlo. No por crueldad: por espanto. Somos los seres más largos del samsara y los que peor cargamos su ley; el moribundo les recuerda a los sanos el fondo del contrato, y los sanos apartan la vista, y el que muere, muere en un palacio lleno, solo como un perro. Lo he visto hacer. Lo he *hecho*, escribana. Aparté la vista de amigos de veinte mil años. Me lo cobra la memoria desde entonces.
+Era la pieza. No le había mentido Najt. Los poderes de la Señora, la fiera, las montañas que agachan la cabeza: el viejo lo decía todo con un acento del norte que lo habría hecho reír en otra ocasión. Llegó al sitio donde ella deja de hablar de la Señora y se calló. Estuvo callado un rato. Y luego, tropezando, probando una palabra y luego otra, como quien tantea un escalón, siguió.
 
-Dejó el té. Me miró de frente, y en sus ojos de jardinero jubilado estaba el resto: el señor del rayo, el rey de la montaña del centro del mundo, el que interrogó al Despierto sobre el origen de la sed y recibió respuesta, el que ha visto marchitarse cielos enteros.
+Cada tarde seguía un poco más.
 
-—Cuando me llegue la quinta señal, ven. Siéntate donde estás sentada ahora. Abre tu libro en mi página, y escribe mi muerte *mientras ocurre*. No después, como haces con todos. Mientras. Quiero irme sabiendo que una mano va anotando, que a alguien le consta, renglón por renglón. —Hizo una pausa y la voz le bajó, por primera vez en ochocientos años, a estatura de hombre—: No quiero morirme solo, Enheduanna. Ya sé cómo se hace. No quiero saber cómo se hace.
+Al sexto día Ay lo acompañó al carro. Lo llevaba del brazo por el corredor corto, y le avisó del escalón en la lengua de Egipto.
 
-—Vendré —dije. La mano en mi bolsa, sobre el libro, para que la palabra pesara lo que tenía que pesar—. Y escribiré mientras.
+—Eso que le dices a tu hija. Es viejo.
 
-Asintió, como se firma un tratado, y el cuartito se quedó un momento en ese silencio bien barrido de toda la casa. Después recogió las tazas —es de los que recogen las tazas— y dijo, de espaldas, con un tono nuevo, administrativo, el tono con el que un rey pasa al siguiente punto de la agenda:
+—Más que el hambre, señor. Me lo metió un babilonio a varazos. —Kelia tenía su cara grave de hacer chistes—. Yo pensaba que no servía para nada, como casi todo lo que cuesta. Y resulta que con eso se duerme. De chica le recitaba listas de ciudades, pero ya se las sabe y me corrige.
 
-—Ahora pregúntame lo que viniste a preguntarme y no me has preguntado.
+—¿La sabes entera?
 
-—¿Quién está arrancando mis páginas?
+—Tenía un hoyo en medio. Siempre lo tuve. Una noche mi hija me lo tapó; no me pregunte cómo, que yo tampoco he querido preguntar. —Bajó el escalón con cuidado—. Y lo de después lo tenía perdido, pero se ve que no estaba perdido: estaba debajo. De tanto decírsela estos días se me ha ido destapando. Ayer llegué al hombre.
 
-—Lo he sentido dos veces en esta ciudad. La noche del ladrillo y la tarde del fuego. —Se volvió—. No lo he visto: lo he *sentido*, como se siente que dejó de llover. Los tuyos no pueden reconocerlo porque los tuyos nunca lo trataron; nosotros sí. Anduvo alrededor del Despierto años enteros, discutiéndole. Es de los nuestros y no es de nadie. No come fe, así que tu hambre no lo toca. No está en tu libro, así que tu costura no lo obliga. Y no odia, escribana; eso es lo que lo hace serio. Llega temprano, saluda bien, no da lata.
+—¿Qué hombre?
 
-Las palabras de la vecina de la bata, exactas, en la boca del rey de los devas. El cuarto se me enfrió sin cambiar de temperatura.
+—Uno al que la sacerdotisa le desea de todo. Tiene un nombre de dos palabras que a mi maestro le daba mucha risa; decía que en otro tiempo fue el más maldecido de todas las escuelas, cuando no había niño de Babilonia a Nínive que no lo escribiera cien veces, y que ahora quedaban él y una tablilla rajada. —Sonrió hacia donde creía que estaba Ay—. Me faltan diez versos para el final. Cuando ella despierte se la voy a decir completa. Será la primera vez que alguien en mi casa oye una cosa entera.
 
-—Dime el nombre.
+Ay lo ayudó a subir al carro. Le acomodó la paleta en el hombro.
 
-Śakra miró un momento la página del jardín, donde el colibrí seguía en lo suyo, cosiendo el aire.
+—Le va a gustar —dijo.
 
-—Māra —dijo—. Se llama Māra.
+Se quedó en el patio hasta que dejó de oírse la rueda. Era un buen hombre. Llevaba doce años poniéndole a las cartas de los reyes del norte una gracia que no tenían, y Ay iba a echarlo de menos cada vez que leyera una traducida por otro.
+
+Pero el viejo no iba a darle un poema. Iba a darle el nombre con todo lo que ella le había colgado: los espinos, el cuchillo, la ciudad maldita por su culpa. Se lo iba a dar en la azotea, de noche, con cariño, y la muchacha bajaría de esa azotea odiándolo con novecientos años de ventaja. Ay conocía esa pieza. No dejaba sitio para una conversación.
+
+El nombre tenía que dárselo él. En su sala, con pan y con cerveza, cuando ella hubiera comido un año más en su mesa y pudiera oírlo de la boca de un hombre y no de la de un verso.
+
+Había otra cosa, y Ay, que procuraba no mentirse, la apuntó también. Una muchacha con padre tiene casa. Una muchacha sola tiene la casa que le den.
+
+Mientras tanto estaba el rey.
+
+Lo llevó él mismo, una de esas mañanas en que el rey bajaba a pie al templo pequeño. No le enseñó al niño nada que decir. Los niños enseñados suenan a jarra hueca, y el rey, con todo lo que no veía, tenía el oído fino. Solo lo vistió de blanco, le quitó el bastoncito de ébano para que no jugara a las lanzas, y lo dejó suelto en el segundo patio, junto a la pila del agua.
+
+El rey bajó del altar con la cara deshecha. La reina venía dos pasos atrás. El niño no los vio venir: tenía el brazo metido en la pila hasta el hombro, porque el sol había dado ya en el agua.
+
+—Está tibia —dijo, a nadie.
+
+El rey se detuvo.
+
+Ay miraba desde el pilar. Vio a aquel hombre largo y roto doblarse, meter la mano junto a la del niño, y quedarse así. Luego lo levantó del suelo, con trabajo, porque no tenía fuerza en los brazos, y se lo puso contra el pecho, y el niño, que se dejaba cargar por cualquiera, le echó los suyos al cuello.
+
+Una hija menos. Quedaban tres en pie, que él supiera, y el niño. De ahí a sentarlo a la derecha en las fiestas había un año. De ahí a darle a una de las hermanas, cinco.
+
+La reina no miraba al niño. Lo miraba a él, por encima del hombro de su marido, con aquellos ojos largos que Ay había visto abrirse por primera vez. No estaba enojada. Estaba tomando nota. Él le sonrió. La había criado demasiado bien, y eso también era una cuenta por hacer, pero no esa mañana.
+
+La muchacha abrió los ojos al undécimo día.
+
+Él estaba ahí. Le dijo que había dicho un nombre y no le dijo cuál. Quería ver si preguntaba. No preguntó. Se le fue el poco color que tenía, apretó el lienzo con las dos manos y volvió la cara hacia la celosía, y Ay entendió que tenía más miedo de saberlo que él de decirlo. Eso le daba días. Mandó avisar al padre de que no viniera esa tarde, que la enferma dormía. Ya vendría mañana.
+
+A la mañana, Tey entró en la cuadra con el chal mal puesto.
+
+—Se fue.
+
+Ay tenía en la mano la pata del potro castaño, que ya apoyaba bien.
+
+—¿Quién se fue?
+
+—Tu muchacha. Antes de que clareara, por su pie, agarrándose de las paredes. La portera dice que no pudo detenerla; que le dio las gracias tres veces, que dijo que su padre no sabe molerse el grano y que lleva once días comiendo pan duro. —Tey estaba enojada, y con él—. No se tiene en pie. Tose. Yo la habría dejado otra luna.
+
+—Yo también.
+
+—Pues algo le dijiste.
+
+Soltó la pata. Se limpió las manos en un puñado de paja, despacio, dedo por dedo.
+
+Un padre y una hija que no se han visto despiertos en once días. Él iba a querer darle su regalo. Esa noche, en la azotea; o antes, si ella se lo pedía.
+
+—Ve a ver al niño —le dijo a Tey—. Ahorita voy.
+
+Esperó a que saliera.
+
+Najt estaba al fondo, engrasando una cincha. Vino sin que lo llamara.
+
+—El grano de esta luna para la casa del intérprete —dijo Ay—. Llévalo tú. Hoy. A ti te abre; te conoce los pasos.
+
+Najt asintió.
+
+—Esperas a que esté solo. Si ella no sale, vuelves mañana con otro saco. Delante de ella, nada. Ni una palabra fuerte.
+
+—¿Con barro?
+
+—Con barro.
+
+Najt ya se iba. Ay lo detuvo con un gesto. Se agachó, sin quejarse esta vez, alisó con la palma un pedazo de la tierra de la cuadra, y con el cabo de una paja apretó en ella dos signos. El segundo, la estrella. El primero, el apretado, el de muchas cuñas, tal como se lo había hecho aprender a aquel hombre años atrás, raya por raya, sin decirle qué era.
+
+Lo miró un momento. Luego añadió una cuña más. Corta. Arriba, a la izquierda.
+
+—Con esta —dijo—. Que no te falte.

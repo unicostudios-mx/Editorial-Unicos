@@ -1,83 +1,93 @@
-# 2. La condena
+# 2. Los que comen
 
-Del registro. Ur, hace cuatro mil trescientos años.
+La dejaron ir a media tarde, y no porque hubieran terminado con ella.
 
-Los historiadores saben de mí cuatro cosas, y las cuatro son ciertas. Que me llamé Enheduanna. Que fui hija de Sargón de Acad, el rey que cosió por primera vez las ciudades en un imperio, y que él me hizo suma sacerdotisa de Nanna, la luna, en Ur, para atar el sur con una hija en vez de una guarnición. Que escribí himnos, y que en uno de ellos, por primera vez en la memoria del mundo, alguien escribió *yo* y firmó con su nombre. Y que cuando un hombre llamado Lugal-Ane se alzó contra mi casa, me arrancó del templo y me echó al destierro, y que después volví.
+El jefe de los medyay le había hecho tres preguntas junto a la mesa: cómo se llamaba, de quién era hija, qué había tocado. Naya contestó las tres con la verdad. No preguntó por lo que había visto en el suelo y ella no se lo ofreció. Después llegaron el médico del rey, unos sacerdotes muy alterados, un mayordomo que quería saber quién iba a responder por los panes, y el hombre del bastón dejó de mirarla. Pero antes de volverse le dijo a uno de los suyos, sin bajar la voz:
 
-Lo que no saben es lo que cabe en ese "después".
+—La hija del intérprete. Que alguien sepa dónde duerme.
 
-Piensen en lo que era el mundo entonces. No había mundo: había ciudades, y cada ciudad era el cuerpo visible de su dios. Ur era Nanna. Uruk era Inanna. Nippur era Enlil, y decir "Nippur ha crecido" y decir "Enlil ha comido" era decir lo mismo. Los dioses no vivían en el cielo; el cielo era chico. Vivían en los templos como el fuego vive en la lámpara, y nosotros éramos el aceite, y lo sabíamos, y nadie se escandalizaba, porque también la lámpara le da a la llama un lugar donde ser llama.
+Ahora dormía, o debería. Estaba en la azotea, sobre la estera, con la manta hasta la barbilla porque en Ajetatón el desierto cobraba de noche el calor que prestaba de día. Abajo roncaba su padre. En la casa de al lado lloraba un niño de pecho. Sobre su cabeza había tantas estrellas que parecían un descuido.
 
-Mi padre unió las ciudades con el ejército. Nunca entendió —o entendió demasiado bien, nunca lo sabré— que arriba estaba pasando lo mismo que abajo. Que cuando Acad sometía a una ciudad, su dios comía primero en los sacrificios de la vencida. Que un imperio de hombres es una dieta de dioses. Los teólogos de después lo llamaron sincretismo. Yo lo vi de cerca y les aseguro que se parecía menos a una boda que a una anexión.
+Tenía una pella de barro en las manos.
 
-Y cuando mi padre murió, y sus hijos apretaron el puño, las ciudades se alzaron. Eso está en las tablillas: la gran revuelta, los reyes de Ur y de Uruk, mi destierro. Lo que no está en las tablillas es que arriba también hubo revuelta, porque los dioses de las ciudades sometidas llevaban una generación comiendo sobras, y el hambre —aprendí después, tuve milenios para aprenderlo— es la única teología que todos los dioses comparten.
+La había subido a escondidas del cesto donde guardaban la arcilla de las tablillas, envuelta en un trapo húmedo. Llevaba un rato largo amasándola. La aplastó contra la rodilla, la alisó con el canto de la mano y cogió la caña.
 
-A mí me tocó la parte de abajo primero. Lugal-Ane entró al recinto con hombres armados. Me quitó la tiara, me quitó el nombre del cargo, me sacó por la puerta por la que salen los muertos. Escribí sobre eso un himno que todavía se estudia: *me hizo volar como golondrina de la ventana*. Los estudiosos admiran la metáfora. No era una metáfora. Así se siente exactamente, y yo era la única persona en el mundo, entonces, con el oficio de decir en primera persona cómo se sienten las cosas.
+Escribió el signo como se lo habían enseñado. Cuatro golpes. Uno largo, tres cortos.
 
-Por eso me eligieron. No por santa, no por sabia, no por hija de rey.
+Lo miró. Estaba bien. Era el signo que quería decir «rey». Lo había escrito mil veces en saludos de cartas: *Al rey de Egipto, mi hermano, di: así habla el rey de tal sitio, tu hermano*. Los reyes del mundo se pasaban la vida llamándose hermanos y pidiéndose oro.
 
-Porque yo había inventado el testigo.
+Alisó el barro.
 
-—
+Cerró los ojos, dejó la mano suelta y volvió a escribir.
 
-Me encontraron en el destierro, en los llanos de sal donde el desterrado espera, entre la súplica y la pluma, a que el mundo decida si lo quiere de vuelta. Vinieron de noche, aunque para ellos la noche era una cortesía, no una necesidad.
+Cuando los abrió había en la arcilla una cosa apretada y hermosa, llena de cuñas pequeñas, que se parecía al signo de «rey» como un abuelo se parece a su nieto. Era el del barro del muerto. Con la cuña de arriba a la izquierda en su lugar.
 
-No vinieron como llamas ni como tormentas. Vinieron a escala, que era el modo que tenían de ser corteses entre ellos: del tamaño de personas, con el brillo mal escondido, como brasas bajo ceniza. Vi a la Señora de Uruk con su tocado de cuernos, y no era mi señora —yo servía a la luna— pero cualquiera la habría reconocido: el aire alrededor de ella tenía filo. Vi a señores de ciudades que ya eran mis enemigas. Vi a dioses que no conocía, flacos, con el brillo corto, y entendí sin que nadie me lo dijera que eran los dioses de las ciudades vencidas, y que si estaban ahí, sentados en el mismo círculo que los gordos, era porque arriba las cosas estaban peor que abajo.
+A Naya se le secó la boca.
 
-Fue la Señora la que habló. Inanna. La que mi himno había exaltado por encima de todos, en versos que ahora me miraban desde su boca con una ironía que preferí no medir.
+Alisó. Probó con el otro signo, el segundo de los dos. A la manera de ahora quería decir «cielo», y también «dios», según lo que llevara al lado. Lo escribió con los ojos cerrados y le salió una estrella: ocho puntas hechas de cuñas cruzadas, tan parejas que podría haber servido de sello.
 
-—Escribana —dijo, y no dijo sacerdotisa, y en esa palabra cupo todo lo que venía—. Estamos en guerra y no podemos estarlo. Si los de arriba peleamos como pelean los de abajo, el aceite se derrama y la lámpara se apaga para todos. Necesitamos tratados. Los tratados necesitan juramentos. Y los juramentos —hizo una pausa que duraba desde antes que yo naciera— necesitan un testigo ante el que no se pueda mentir.
+«Rey». «Cielo». O «rey», «dios». Escritos como ya no los escribía nadie.
 
-—Tienen mil testigos —dije—. Tienen el cielo entero.
+Se quedó muy quieta con la caña en el aire. Luego, sin pensarlo, por ver qué pasaba, dejó que la mano siguiera.
 
-—Nos tenemos unos a otros —dijo un señor flaco, con una risa sin humor—. Pregúntale a cualquier tratado qué tal funciona eso.
+La mano siguió. Escribió un signo más, y otro, y una línea entera, de prisa, con un pulso que no era el suyo: el suyo dudaba, hundía de más la caña, torcía los renglones hacia abajo, y su padre se lo corregía siempre a tientas con la yema del dedo. Aquel renglón iba derecho como un hilo tenso. Cuando llegó al borde de la pella, la mano se detuvo sola.
 
-—Mentimos —dijo Inanna, simplemente—. Mentimos como respiran ustedes: sin decidirlo. Somos hechos de lo que los hombres creen, y los hombres creen cosas contrarias antes del desayuno. Necesitamos algo que no somos. Necesitamos memoria fija. Necesitamos —y aquí miró la bolsa de junco donde yo cargaba mis tablillas, mi obra, mi *yo*, lo único que Lugal-Ane no me pudo quitar— a alguien que ya haya hecho, a solas y para nadie, lo que necesitamos que haga para todos.
+Naya intentó leer lo que había escrito y no pudo.
 
-Podría contar que me resistí. Llevo una ley encima que me impide mentir en estas páginas, así que no lo contaré. Yo era una desterrada de cincuenta años en un llano de sal, a la que le habían quitado el templo, el cargo y la ciudad, y los reyes de este mundo no me devolvían las cartas. Y la reina del otro mundo estaba de pie frente a mí, ofreciéndome el único trono que nadie le había ofrecido a nadie: el asiento del testigo.
+Conocía los signos, uno por uno, o conocía a sus nietos. Pero juntos no formaban ninguna palabra de la lengua de las cuñas que ella hablaba. Era otra lengua. Una que usaba las mismas marcas para decir otras cosas, igual que el hurrita de su casa y el habla de Babilonia se escribían con las mismas cuñas y no se parecían en nada.
 
-Pregunté una sola cosa:
+Tuvo miedo. No de los medyay ni del muerto: de su mano. La miró a la luz de las estrellas como si fuera la de otra. Era una mano flaca, con un callo en el dedo de en medio y las uñas sucias de arcilla.
 
-—¿Y cuando muera? ¿De qué les sirve una memoria que se muere?
+Deshizo la pella a puñetazos, la envolvió en el trapo y se tapó la cabeza con la manta.
 
-Se miraron entre ellos. Ahora sé leer esa mirada; entonces no. Era la mirada de los que ya discutieron el precio a puerta cerrada y esperan que el otro firme sin leer.
+No durmió. En algún momento, cerca del alba, soñó sin dormirse del todo. Soñó con una puerta muy alta, de un ladrillo más oscuro que el de Egipto, y con que la sacaban por ella a empujones, y con que alguien a su espalda, un hombre, se reía sin ganas. No le vio la cara. En el sueño ella no era joven.
 
-—No morirás mientras el libro esté abierto —dijo Inanna—. Esa es la segunda ley.
+Se levantó antes que el sol.
 
-Me lo dijo como quien concede un regalo. Que los dioses no entiendan lo que regalan no es maldad. Es que ellos nunca han cargado un año, y yo iba a cargar cuatro mil trescientos, uno por uno, con todos sus muertos adentro.
+Todas las mañanas hacía lo mismo: molía el grano, dejaba a su padre el pan y la cerveza al alcance de la mano, le ponía la paleta donde pudiera encontrarla y se adelantaba a la Casa de la Correspondencia con el estuche de las tablillas, para tener cada cosa en su sitio cuando él llegara tanteando la pared como quien pasea. El camino corto cruzaba por delante del Gran Templo. A esa hora las puertas ya estaban abiertas y los servidores iban y venían con las cargas del día. Las mesas no se dejaban nunca vacías. Lo de ayer, lo que el dios no había tomado, se retiraba de noche; Naya nunca había sabido adónde iba, solo que no iba a la aldea de los trabajadores.
 
-Dije que sí.
+Esa mañana cruzó deprisa, con la cabeza baja. No quería ver la mesa del borde.
 
-—
+La vio de todos modos. Estaba otra vez cubierta con un lienzo limpio y cargada de pan, como si debajo no hubiera habido nunca nadie.
 
-El libro se hizo esa noche, y no vi cómo. Vi el antes: arcilla del llano, mi caña de escriba, un cuenco de agua. Vi el después: las tablillas primeras, que pesaban lo que pesan las tablillas y estaban tibias como una mano. En medio hubo un momento que mi memoria —absoluta desde esa noche, es parte de la condena— guarda en blanco. Es el único blanco que tengo. Aprendí a agradecerlo.
+Y había algo encima.
 
-Las leyes eran tres, dijeron. Con los siglos descubrí que eran cinco, y que las dos que no me dijeron eran las que importaban. Pero esa noche eran tres: nadie miente ante el libro. La escribana no muere mientras el libro esté abierto, ni puede destruirlo. Y estar inscrito es estar atestiguado —el libro cuenta como el último creyente de cada nombre que guarda—. Por esa tercera ley firmaron todos. Ningún dios firma por amor al orden. Firmaron porque un libro que no olvida es el único templo que no puede ser saqueado.
+Naya se paró. Al principio pensó que era un perro: un bulto flaco y oscuro, encaramado entre las hogazas. Pero los perros no se subían a las mesas del dios, los mataban a palos antes, y aquello no tenía forma de perro. Tenía brazos. Tenía una barriga hinchada y tirante como un odre y, encima, un cuello tan delgado que no se entendía cómo sostenía la cabeza. Cogía un pan con las dos manos, se lo llevaba a la cara, y el pan no entraba. No tenía por dónde. La boca era un punto. Empujaba, lo intentaba de lado, lo soltaba, cogía otro.
 
-Luego quisieron jurar, y empezó la discusión de la precedencia: quién firmaba primero, si el orden de las páginas era jerarquía o era lista, si un señor de tormenta podía quedar después de una señora de parto. Duró tres días. Lo juro por este libro, y ya saben lo que eso vale: tres días, desterrada en un llano de sal, viendo a los dueños del cielo pelearse por el orden de una fila, y fue la primera vez que pensé —no la última— que se parecían a nosotros porque estaban hechos de nosotros, y que eso era a la vez su gloria y su diagnóstico.
+No estaba solo.
 
-Al tercer día, un dios pequeño que estaba sentado en la orilla del círculo se levantó, se sacudió el polvo con las dos manos —unas manos anchas, de obrero— y dijo:
+Naya levantó la vista y los vio a todos de golpe, como cuando uno distingue la primera hormiga y de pronto el suelo entero se mueve. Estaban sobre cada mesa. Cientos. Trepaban unos sobre otros, se quitaban la carne de las manos, metían los dedos en las jarras y los sacaban secos. Algunos eran del tamaño de un niño y otros más grandes que un hombre, y todos tenían el mismo vientre y la misma garganta de caña, y ninguno hacía ruido. Eso era lo que no se podía aguantar: tanta hambre en silencio. Un servidor del templo pasó con una bandeja de higos por en medio de tres de ellos y los atravesó como se atraviesa el humo.
 
-—Yo firmo donde sea. Tengo una obra a medias.
+Uno la miró.
 
-Se llamaba Kulla. Era el dios del ladrillo: del barro que se corta, se moldea, se seca y se asienta; del muro a plomo y de la hilada pareja. Los grandes se rieron. Él esperó la risa como se espera que fragüe el mortero, sin apuro, y cuando terminó, juró primero de los suyos, sobre la arcilla fresca, con un sello de alarife que se sacó del cinto.
+Estaba en la mesa más cercana, agarrado a un costillar. Volvió hacia ella una cara que alguna vez había sido una cara, y Naya supo, sin saber cómo lo sabía, que la había notado. Que aquella cosa llevaba muchísimo tiempo sin que nadie la notara.
 
-Los grandes ocuparon, claro, las primeras diez páginas. A Kulla le tocó la once y nunca le importó.
+Dio un paso atrás. Tropezó con el borde de una losa. Y al echar la cabeza hacia arriba para no caerse vio lo otro.
 
-Mientras estampaba su sello me miró, y fue el primero de todos ellos —el primero de los siete mil que vendrían— que me miró como se mira a una persona y no como se mira a un mueble nuevo del templo.
+Estaba sobre el altar del fondo, donde ayer cantaba el rey, y ocupaba el cielo.
 
-—Vas a durar más que todos nosotros, escribana —me dijo, en voz baja, sin tristeza, con la certeza profesional de quien sabe de materiales—. El barro cocido dura más que la llama. No es maldición. Es fábrica.
+No tenía forma que ella pudiera decirle a nadie. Era un resplandor con peso. Era lo que queda en los ojos después de mirar al sol, pero vivo, y enorme, y vuelto hacia la ciudad con algo que en una persona se habría llamado cansancio. Le colgaban guirnaldas: flores, miles, como las que llevaban los reyes en las fiestas, y estaban secas. Marrones. Se le deshacían encima. Y de todo él bajaba, despacio, hacia las mesas, una cosa que brillaba y goteaba, y los flacos de abajo alzaban las manos para recibirla.
 
-Y se fue a terminar su muro.
+Sudaba. El que vivía en el sol estaba sudando.
 
-—
+Algo caliente le corrió a Naya por el labio. Se tocó. Sangre. Le salía de la nariz en un hilo continuo y le caía en la pechera del vestido, y con la sangre le vino un dolor detrás de los ojos tan limpio y tan fuerte que tuvo que apoyarse en el muro.
 
-De lo demás, las tablillas de los hombres dicen la verdad: volví del destierro, recuperé mi templo, servía a la luna y morí a su tiempo, y me labraron un disco de calcita que hoy está en un museo, con mi figura al frente de una procesión. La muerta de ese disco fui yo y no fui yo. Hubo un cuerpo que enterrar; no pregunten cómo, porque esa respuesta le pertenece a la Señora y jamás la puso por escrito, y lo que no está en el registro, aprendí de ella, no se decidió.
+—¡Tú! ¡Fuera de aquí!
 
-Yo salí de Ur por la puerta de los vivos, con dos burros, cuarenta kilos de arcilla tibia y un oficio nuevo.
+Un sacerdote joven, con la cabeza recién rapada, venía hacia ella agitando un espantamoscas.
 
-El primer siglo pensé que mi trabajo era la guerra: tratados, juramentos, fronteras del cielo. El segundo siglo entendí la verdad. Los tratados eran el pretexto. Mi trabajo, el de fondo, el que ningún dios me dijo a la cara en el llano de sal, era el otro:
+—¿Estás sucia? ¿Estás con la sangre? ¡Fuera del umbral del padre! ¡Fuera!
 
-Alguien tenía que apuntar las muertes.
+Naya se apretó la nariz con el dorso de la mano y corrió. No hacia la Casa de la Correspondencia: hacia su casa, por el camino largo, pegada a las paredes, sin mirar ninguna mesa, ningún rincón, ningún techo. Cuando dobló su esquina ya no le sangraba la nariz y el dolor se había encogido hasta ser un clavo pequeño encima de la ceja. Las cosas volvían a ser lo que eran. Una mujer barría su puerta. Un burro meaba contra un muro. No había nadie flaco subido a nada.
 
-Y arriba, aunque esa noche ninguno de los firmantes lo hubiera admitido ante el libro, todos lo sabían ya. Por algo se inventa una memoria que no muere: porque se ha empezado a sospechar que uno sí.
+Empujó la puerta.
+
+Su padre estaba sentado en el banco de la entrada, con el pan intacto a un lado y la cara vuelta hacia ella, tratando de reconocerle los pasos. Estaba pálido.
+
+Enfrente, de pie, con el bastón de puño de bronce apoyado en el hombro como si pesara poco, estaba el jefe de los medyay. Tenía en la mano una tablilla. Naya la reconoció por la rotura de una esquina: era la de anteayer, la carta al rey de Babilonia sobre el retraso del oro. La había escrito ella, de noche, mientras su padre dictaba con los ojos cerrados.
+
+—Tu padre lleva un buen rato diciéndome que esto lo hizo él —dijo Mahu. Hablaba sin prisa y sin enojo, como quien cuenta sacos—. Le he pedido que me escriba aquí su nombre. Nada más que su nombre. Le ha puesto la caña al revés al barro.
+
+Dejó la tablilla en el banco, con cuidado, junto al pan.
+
+—Tu padre no escribe esas tablillas, muchacha. Las escribes tú. Y ayer, delante de mí, escribiste otra cosa. —Se quitó el bastón del hombro—. Así que ahora vas a cerrar esa puerta y me vas a decir qué pone en la boca de mi muerto.

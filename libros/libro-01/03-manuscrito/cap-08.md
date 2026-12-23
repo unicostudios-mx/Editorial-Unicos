@@ -1,77 +1,145 @@
-# 8. La segunda muerte
+# 8. El cervecero
 
-A Hestia la conocí el día que juró y no nos hemos separado nunca más de un siglo. Eso, en mi contabilidad, es intimidad.
+Doce hombres para una cervecería. Mahu los contó en el callejón, a oscuras, y le parecieron muchos.
 
-Juró en una aldea de Grecia que todavía no sabía que iba a ser Grecia, y lo hizo sin ceremonia, a su manera: me sentó junto a su fuego, me dio de comer lentejas con laurel, y cuando terminé me dijo "ahora sí, trae tu libro", porque en su ley nadie firma nada con el estómago vacío. Era la diosa del hogar: no de la casa —la casa es de los lares y de los muros, cada quien su gremio— sino del centro caliente de la casa. Del punto exacto donde el fuego deja de ser incendio y se vuelve cocina.
+El aviso había llegado a media tarde. Lo trajo un mozo de cuadra con las piernas arqueadas, de parte del Padre del Dios: junto al embarcadero de la piedra, en la cervecería de un tal Neb, se juntaba de noche gente que hablaba con el acento del sur. Entraban de uno en uno. No salían borrachos. El mozo lo había notado por eso, dijo: porque quién va a una cervecería a salir derecho.
 
-Nunca fue grande. Fue *primera*. En su tierra, toda ofrenda empezaba con una libación para ella, hasta las de sus hermanos gordos, y jamás la vi cobrar la precedencia. Cuando el hambre llegó para todos, no le costó esconderse: los grandes tuvieron que aprender a ser chicos, pero ella siempre había sido del tamaño de una lumbre. Cruzó los siglos de fogón en fogón, de brasero en anafre, y llegó a esta ciudad en el equipaje de una familia griega de comerciantes, en 1911, como llegan los suyos: sin que nadie la trajera.
+Mahu le dio las gracias y un pan. Eso fue ayer. Hoy, desde el mediodía, Ruru había vigilado la puerta sin perderla de vista. Nueve habían entrado. El cervecero no había salido.
 
-Los últimos cuarenta años era Doña Estia —así, con el nombre apenas desteñido; los dioses viejos ya no gastan en disfraces— portera de un edificio de la calle de Marsella, colonia Juárez. Seis pisos, dieciocho departamentos, la mitad rentados por gente sola. Ella tenía llaves de todos, con permiso y sin él, y su teología final cabía en un gesto: cuando sabía que un inquilino venía de un mal día, de un hospital, de un divorcio, subía antes que él y le dejaba la estufa encendida, una llama baja, para que la casa lo recibiera con el corazón prendido. Nadie sabía que era ella. Todos decían "qué raro, dejé apagado". Todos, sin excepción, se quedaban un momento junto a la llama antes de apagarla, y ese momento era su alimento. Comía poquito. Como siempre.
+Todo cuadraba. Eso debería haberlo tenido contento.
 
-Debí ir a verla el jueves, antes de subir al monte. Fui el viernes.
+Pero llevaba desde la víspera con una piedra en la sandalia, y la piedra tenía nombre. Se lo había dado él mismo al Padre del Dios, junto a la rueda del carro: la hija del intérprete Kelia. No vio razón para callárselo. Uno no le miente al hombre que sostiene el abanico a la derecha del rey, y menos cuando ese hombre acaba de ordenarle a uno la cabeza. Ay había dicho «qué cosa, una muchacha», había sonreído y se había ido.
 
-Escríbanlo así, sin atenuantes, porque así lo llevo yo: fui el viernes.
+No había pasado nada malo. Al contrario: Ruru contaba que a la muchacha y al viejo los habían llevado en carro a la casa grande del sur y los habían devuelto con un saco de grano. Y sin embargo Mahu le había prometido a ese viejo que no abriría la boca, y la había abierto a la primera pregunta amable.
 
-—
+Lo apuntó aparte, donde apuntaba lo que no sabía sumar.
 
-Lo supe desde la esquina de Marsella y Dinamarca, porque el edificio tenía todas las ventanas doradas. Las dieciocho cocinas encendidas a la vez, a las siete de la tarde, con las llamas altas, y los vecinos empezando a salir a la banqueta con esa inquietud de manada que agarra la gente cuando huele gas donde no hay gas.
+—Ya —dijo.
 
-La encontré en la portería, en su sillón de mimbre, junto a su parrilla de dos quemadores donde había café de olla todavía tibio. Tenía las manos en el regazo, una sobre otra, y sobre las manos, doblada en cuatro con esa pulcritud que yo ya conocía de una sábana de morgue, su página.
+Entraron por delante y por el corral. No hubo pelea. Dentro había cuatro tinajas grandes, un olor agrio a pan mojado, una lámpara, y nadie. Nueve habían entrado y en el cuarto no había nadie.
 
-La desdoblé ahí mismo. Mi letra griega del siglo octavo antes de ustedes, la fórmula del juramento, la marca de su lumbre. El papel opaco ya, suave ya, piel de tambor destensada. Cerrada la página, cerrada la señora.
+Ineni encontró la trampa debajo de los sacos de cebada. Era una tapa de tablas con una argolla de cuerda. Mahu la levantó él mismo.
 
-Me quedé en cuclillas frente al sillón, tomándole las manos frías a la mujer que me dio de comer antes de dejarme trabajar durante veintiocho siglos, y por primera vez desde 1915 no pensé como escribana. Pensé, con una simpleza que me asustó: *se me está muriendo la familia.*
+Bajó seis escalones de adobe con el bastón por delante.
 
-Después volví a pensar como escribana, que es mi manera de seguir respirando, y registré:
+El sótano era el sitio donde un cervecero guarda las jarras para que no se le agríen: fresco, bajo, con el techo a un palmo de la cabeza. Había nueve personas de rodillas en el suelo de tierra y un viejo de pie. Mahu los contó antes de mirarles la cara. Cinco mujeres, cuatro hombres. Una de las mujeres tenía un niño dormido en el regazo. Ninguno tenía un arma. Ninguno se levantó.
 
-Ninguna violencia en el cuerpo. Ningún forzamiento en la puerta. El café servido en dos pocillos, uno enfrente del otro, y el segundo pocillo *usado*. Hestia le dio café. A su asesino. Le dio café, porque jamás en veintiocho siglos dejó pasar a nadie a su fuego sin darle algo caliente, y el asesino se lo tomó.
+Luego miró lo que tenían delante.
 
-Y las dieciocho estufas. Eso no fue de él. Eso fue de ella: la conocía. Sintió venir lo que venía —los suyos siempre saben cuándo un fuego se está por apagar, es su oficio—, y gastó lo que le quedaba en subir piso por piso, llave por llave, a dejarles a sus solos la casa con el corazón prendido una última vez. No huyó. No se escondió. Puso el café y esperó, con las manos en el regazo.
+Había esperado oro. Si era sincero, había esperado veintiocho bultos envueltos en estera, apilados hasta el techo, y el final de todo aquello antes del alba. Lo que había era un ladrillo. Sobre el ladrillo ardía una mecha en un cuenco de grasa, y junto al cuenco alguien había puesto un terrón de barro del río, sin cocer, del tamaño de un puño. En el terrón, rayado con una uña o con una espina, había un carnero. Se le veían los cuernos enroscados. Nada más: el ladrillo, la luz, el terrón, un plato con tres cebollas.
 
-Los del edificio decidieron esa noche que Doña Estia había muerto de su edad, que era una edad claramente enorme, y que lo de las estufas fue "un último detalle de la señora", y tuvieron razón en todo sin saber en cuánto. Al velorio, me dijeron después, fueron los dieciocho departamentos completos, y hubo café de olla, y nadie recordó quién lo puso. Bien. Que su último banquete fuera largo.
+—¿Dónde está lo demás? —preguntó.
 
-Yo no me quedé al velorio. Estaba en la banqueta, con la página doblada en mi bolsillo contra el libro, cuando hice la pregunta que había que hacer, a la vecina del uno, una señora con bata de flores que fue la primera en salir cuando las ventanas se doraron:
+—Eso es lo demás —dijo el viejo.
 
-—¿Vio salir a alguien de la portería, hoy en la tarde?
+Registraron. Mahu hizo levantar a la gente uno por uno. Llevaban cosas al cuello, debajo de la ropa, cosidas al dobladillo, metidas en el pelo: figuritas de loza azul no más grandes que una uña. Cabezas de carnero. Una oca. Dos plumas juntas. Las fue poniendo en la palma de Ineni y cuando acabó eran veintitrés. Veintitrés amuletos, un terrón de lodo y tres cebollas. Hizo golpear las paredes con el puño de los bastones. Sonaban a tierra maciza. Hizo vaciar las jarras. Eran de cerveza.
 
-—A un señor —dijo, sin dudarlo—. Como a las seis. Muy amable. Me detuvo la puerta.
+Los nueve lo miraban trabajar sin odio, y eso le molestó más que si lo hubieran escupido. Había un panadero que él conocía de vista. Una de las mujeres le había vendido pescado.
 
-—¿Cómo era?
+—Nombres y calle de cada uno —le dijo a Ineni—. Luego a su casa.
 
-Y aquí la señora de la bata hizo algo que le he visto hacer a los testigos de todos los siglos: buscó en su memoria y encontró el hueco pulido de un nombre borrado.
+—¿A su casa, jefe?
 
-—Pues... normal. Grande, no. Chico, tampoco. Como... —se apretó la bata— como esos señores que van a los velorios aunque no conocieran mucho al difunto, ¿me entiende? Que llegan temprano, saludan bien, no dan lata y ayudan a acomodar las sillas. Ese aire tenía. Hasta pensé: qué raro, si aquí no se ha muerto nadie.
+—¿Tú ves aquí a alguien que cargue un bulto del tamaño de un hombre? —Señaló al viejo—. Ese se viene.
 
-—¿Le vio la cara?
+Los amuletos se los guardó en la bolsa del cinto. El terrón no lo tocó. No valía nada: era lodo. Se dijo que por eso no lo tocaba.
 
-—Sí —dijo, angustiándose de a poco—. Sí se la vi. Es que no me... no me quedó. ¿Usted cree? Con lo fisonomista que soy.
+Al subir se dio con la viga en la cabeza. El niño se despertó y se echó a llorar, y su madre lo calló en voz baja con una palabra que Mahu no había oído desde que enterró a su mujer.
 
-Le dije que no se apurara, que así pasa, y es verdad que así pasa: yo llevo cuatro milenios viendo cómo pasa. Las huellas de ciertos caminantes son como las de los dioses, se deshacen sin testimonio fresco. Pero los dioses de mi libro dejan cuerpo y este caminante dejaba otra cosa: dejaba *modales*. Se toma el café que le sirven. Dobla la página en cuatro y la deja sobre las manos de la difunta, como se deja un misal. Detiene la puerta. Llega temprano, saluda bien, no da lata.
+El puesto de los medyay tenía dos cuartos para presos, con el suelo de tierra y una reja de palos. Al viejo lo metieron en el primero. Mahu mandó traer una lámpara y un banco y se sentó del otro lado de la reja.
 
-Alguien que va a las muertes como se va a los velorios: por respeto.
+De cerca no era tan viejo. Setenta, quizá. Tenía los antebrazos pelados y rojos de meter las manos en la malta, y debajo de la peluca barata se le veía el cráneo de quien se lo ha rapado toda la vida. Se había sentado contra la pared con las piernas cruzadas, muy cómodo.
 
-Esa noche caminé desde la Juárez hasta el Centro, hasta la calle de Mesones, sin taxi ni nada, porque necesitaba la ciudad en las plantas de los pies para pensar. Dos muertes. En el orden exacto del libro: página once, Kulla; página ciento cuatro, Hestia. El que seguía en la fila de mis páginas vivas dormía en una vecindad a veinte minutos de ahí, en un catre junto al zaguán, con una veladora eterna a la que le cambiaba el vaso cada nueve días.
+—En la lista de oficios estás como Neb, cervecero —dijo Mahu—. Llegado del sur el año nueve.
 
-El Lar. El último portero de Roma.
+—Nebamón. —El viejo lo dijo entero, sin bajar la voz—. Así me puso mi madre y así me voy a morir. Lo otro es para la lista.
 
-Me planté frente a la vecindad de Mesones a las once de la noche y toqué el portón como se toca cuando se viene del pasado: dos golpes, pausa, uno. Adentro se oyó el arrastre de unas chanclas inmortales.
+—Ese nombre lleva dentro uno que no se dice.
 
-—¿Quién? —dijo la voz que llevaba dos mil años preguntando exactamente eso en esa exacta entonación, porque preguntar quién es toda la teología de un umbral.
+—Lo lleva. Cuarenta años le lavé la cara al dueño de ese nombre, cada mañana, con agua de su lago. Le cambié la ropa. Le puse su comida. No era de los grandes; yo era de los que cargan los cuencos. —Se miró las manos—. Ahora hago cerveza. No me sale mal.
 
-—La escribana.
+—Viniste detrás de los bultos.
 
-Silencio. Luego los cerrojos, uno, dos, tres —él sí cree en los cerrojos; es su liturgia— y el portón se abrió una cuarta, y apareció esa cara arrugada de nuez vieja, esos ojos de almendra amarga que vieron entrar y salir a Roma entera por las puertas que cuidó.
+—Vine detrás de mi señor. Uno no lo deja ir solo río abajo, cosido como un fardo.
 
-Me miró de arriba abajo. Miró la calle vacía detrás de mí, con oficio.
+—Y aquí juntaste gente. Compraste a una cuadrilla. Pan triple. Cambiaste bultos en la orilla por troncos envueltos, y cuando el cantero quiso más, le cerraste la boca. A él y a su capataz. —Mahu lo dijo de corrido, como lo llevaba ordenado desde la víspera—. Ustedes se la abren a sus muertos con una azuela, para que hablen. A estos se la cerraron.
 
-—Ciento once años —dijo, igual que el otro, porque los dioses llevan mejor las cuentas de mis ausencias que las de sus propias hambres—. Y vienes de noche, con cara de traer el libro y dos páginas cerradas.
+Nebamón lo escuchó hasta el final. Después se rio. Era una risa corta, cansada, sin burla.
 
-—Vengo a cuidarte —dije.
+—¿Con qué, hijo?
 
-El último lar de Roma soltó una risa corta, seca, de portero que ya lo oyó todo.
+—¿Con qué, qué?
 
-—Escribana —dijo, abriendo el portón para dejarme pasar—: yo soy el que cuida. Pásale. Hay atole.
+—El pan triple. ¿Con qué lo pago? Viste mi sótano. Vendo cerveza a cargadores. Si yo tuviera para comprar una cuadrilla de canteros, ¿tú crees que mi señor estaría sentado en un terrón?
 
-Pasé. Adentro olía a veladora y a maíz. Me sirvió el atole en jarro de peltre, me acomodó un banco junto a su catre, se persignó ante su propia veladora con una desfachatez ecuménica que no le conocía, y mientras yo me quemaba los dedos con el jarro dijo, ya sin risa, mirando el zaguán:
+Mahu no contestó.
 
-—Dos en una semana, en tu orden. Ya sé contar, ¿eh? Fui la nómina de un imperio. —Sopló su atole—. El que sigue soy yo.
+—Y lo de la boca. —El viejo movió la cabeza—. Abrir sí sabemos. Hay palabras para eso, y una azuela, y un orden. Cerrar no. No hay palabras para cerrar, nadie las escribió nunca, ¿para qué? Eso que le hicieron a ese muchacho no es de los nuestros. Ni las rayas. Me dijeron que tiene rayas. Yo no he puesto una raya de esas en mi vida; no sabría de qué lado empezar.
+
+—¿Quién te dijo lo de las rayas?
+
+—Las lavanderas. Lo sabe media orilla. —Nebamón lo miró de frente—. Y a Hapu no lo compré, jefe. Venía a beber. Bebía mal, de prisa, como bebe el que no quiere pensar. Una noche me dijo: abuelo, tú que fuiste de esos, ¿es malo cargarlos? Le dije que malo era otra cosa. Otra noche me dijo que no iban al fuego. Que de cuarenta, al fuego fueron los chicos, los que no importan tanto, para que saliera humo y alguien lo viera. Y que los grandes los bajaban.
+
+—¿Los bajaban adónde?
+
+—Y que abajo los recibía alguien que no llevaba lámpara ni decía palabra. —El viejo siguió como si no hubiera oído la pregunta—. Tres noches después estaba debajo de la mesa.
+
+Mahu se echó hacia adelante en el banco.
+
+—¿Quién los tiene?
+
+Por primera vez, el viejo apartó los ojos. Miró la lámpara. Miró la reja. Se pasó la lengua por los labios, y Mahu, que llevaba veinticinco años viendo esa lengua pasar por esos labios en otros hombres, supo qué estaba viendo.
+
+—A ti no te tengo miedo —dijo Nebamón—. No lo tomes a mal. Eres un hombre que pega porque se lo mandan y deja de pegar cuando se lo mandan; con esos uno sabe a qué atenerse. Tampoco le tengo miedo a tu rey. Tu rey cree. Está equivocado, pero cree, y el que cree no guarda: rompe. —Bajó la voz—. Al que le tengo miedo es al que los guarda. Ese no cree en nada. Ese los tiene contados.
+
+—Un nombre.
+
+—Si lo supiera tendría la boca llena de barro.
+
+—¡Jefe!
+
+Era Ruru, en la puerta del puesto, sin aliento.
+
+Userhat, escriba del tesoro, vivía solo en una casa de tres cuartos detrás de los graneros. Lo había encontrado su criada al volver del pozo. Estaba sentado en su estera de trabajo, con las piernas cruzadas y la tabla sobre las rodillas, como un hombre que se ha quedado pensando una suma. Era flaco, tal como lo había descrito el escultor. Ya no tosía.
+
+Mahu le tocó el brazo. Duro como una rama. Eso eran muchas horas: lo habían matado al caer la tarde, antes de que nadie bajara a ningún sótano. Y el cervecero no había salido de su casa desde el mediodía.
+
+Tenía la boca tapada con arcilla fina, alisada con el pulgar.
+
+Acercó la lámpara. Esta vez no hizo traer a la muchacha. No le hacía falta: llevaba cuatro días mirando esas rayas en un trapo y ya sabía dónde poner el ojo. Dos dibujos. El primero, apretado, lleno de cuñas. Arriba a la izquierda, el hueco.
+
+Tres.
+
+En el nicho de la pared, donde un escriba guarda sus rollos, había una repisa vacía. No del todo: quedaba en la madera un rectángulo limpio, del ancho de dos palmos, con polvo alrededor. Algo había estado ahí mucho tiempo y esa tarde alguien se lo había llevado.
+
+Mahu se quedó de pie en medio del cuarto, contando.
+
+Hapu cargaba. Senbi llevaba la cuenta de lo que se cargaba. Userhat llevaba la cuenta de las cuentas. Alguien iba subiendo por la fila, del hombro a la tabla, y en cada escalón dejaba el mismo tapón con la misma falta.
+
+¿Quién sabía que él iba a venir a preguntarle a este? Tutmose, que le había dado el nombre. Meryra, que la víspera le había enseñado el registro del almacén con un dedo gordo y limpio: cuarenta entradas, doce salidas, veintiocho «en guarda», y debajo de cada renglón la firma de Userhat. «Pregúntale al tesoro», había dicho el sumo sacerdote. «Yo guardo.» Y cualquiera que hubiera oído las voces junto a los almacenes, que según cierta persona se oían desde el camino.
+
+Eran demasiados para contarlos con los dedos.
+
+Lo que sí podía contar era esto: el hombre que tenía preso no había matado a este. Y la historia que él había llevado dos días en la cabeza, tan limpia, tan bien ordenada, tenía ahora un hoyo del tamaño de un escriba muerto.
+
+Volvió al puesto cuando empezaba a clarear. Por el Camino Real ya se oían los cascos: el rey iba a encontrarse con su padre y esa mañana correría Ineni junto a la rueda. Era la primera vez en siete años que Mahu faltaba.
+
+Nebamón no se había movido de la pared. No dormía.
+
+—¿El de las cuentas? —preguntó, antes de que Mahu se sentara.
+
+—¿Cómo lo sabes?
+
+—Porque era el último que quedaba que supiera contar hasta cuarenta. —El viejo cerró los ojos—. Era de Tebas, ¿sabes? De muchacho cantaba en el patio de mi señor. Luego se rapó la memoria, como todos los que quisieron comer.
+
+Mahu agarró la reja con las dos manos. Estaba cansado. Le dolía el costado, y el chichón de la viga, y algo más que no tenía sitio.
+
+—Escúchame, cervecero. Mañana van a querer que seas tú. Es fácil que seas tú: tienes el nombre, tienes el sótano, y yo mismo te traje. Si los tuyos se llevaron esos bultos de vuelta al sur, dímelo ahora y veo qué puedo hacer contigo.
+
+—¿Al sur?
+
+—A Tebas. A donde sea que los escondan.
+
+El viejo abrió los ojos. Por la reja de la ventana entraba ya la primera luz, una raya amarilla que le cruzó la cara, y él no la apartó.
+
+—No están en Tebas —dijo Nebamón—. Están aquí, debajo del sol.

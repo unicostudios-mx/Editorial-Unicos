@@ -1,77 +1,161 @@
-# 30. El siglo del silencio
+# 30. Y luego volver
 
-Del registro. 1882–1915.
+La barca era de las de palacio, larga, con una caseta de esteras a popa, y la habían arrimado a la puerta que da al agua antes de que hubiera luz.
 
-En 1882, un profesor alemán enfermo de los ojos publicó un libro con una escena que ustedes citan mucho y leen poco: un loco enciende una linterna en pleno mediodía, corre al mercado gritando que busca a Dios, y como los que están ahí —que ya no creen— se burlan, el loco les da la noticia: lo hemos matado ustedes y yo. Y luego mira sus caras y entiende, y dice la frase que a mí me quitó el aliento en la librería de Leipzig donde lo leí de pie: *llego demasiado pronto. Este acontecimiento aún está en camino.*
+No llevaba insignia. Seis remeros, un piloto viejo, y a media cubierta, amarrada con correas a dos argollas, una caja de madera oscura con un león tallado. Habían pasado diez días desde la noche de la rampa. Al rey lo tenían en natrón. La reina despachaba sola, con el visir de pie; al Padre del Dios se le veía en todas las ceremonias, a la derecha, con la pelusa del duelo, sin faltar a una. Esa madrugada, viniendo por la ribera, Naya había visto salir carros cubiertos del patio de los almacenes, de dos en dos, con mozos de cuadra a los lados. No supo cuántos. Se le acabó la calle antes que los carros.
 
-Los teólogos de ustedes llevan siglo y medio discutiendo esa página como blasfemia o como profecía. Yo la leí como lo que era, porque en mi gremio se reconoce el género al primer párrafo: era una crónica. Un corresponsal adelantado mandando el parte de una guerra que yo llevaba cuatrocientos años cubriendo desde el frente. El profesor no anunciaba un deicidio: *levantaba el acta* del gran hambre, la final, la que ya no era edicto de ningún Teodosio sino algo peor, algo sin autor y sin decreto: el mediodía general. Un mundo cada vez más iluminado, medido, explicado, asegurado, ferrocarrilado — y los de arriba, que siempre vivieron en las sombras de la incertidumbre humana, quedándose sin un solo rincón donde ser necesarios.
+Kiya salió con un lío de ropa y una maceta.
 
-El siglo diecinueve fue eso, visto desde mi mesa: el siglo en que las lámparas mataron más dioses que todas las hachas. Yo lo pasé enterrando. Cada década se me cerraban páginas por docenas, solas, calladitas, sin cuerpo siquiera que reclamar: diosecillos de vado que murieron cuando el puente de hierro cruzó su río; señoras de la fiebre que murieron de una vacuna; genios de molino, de fragua, de camino real, barridos por la turbina, el alto horno y el ferrocarril. Nadie los persiguió. Simplemente el mundo dejó de tener huecos de su tamaño. Mi libro engordaba de muertos y el cielo adelgazaba, y yo empecé a hacer la cuenta que ninguna escribana debe hacer: cuántos me quedan, y cuánto me queda a mí de esto, y para qué.
+—La planta no —dijo el piloto.
 
-En 1893 me embarqué a México. Puedo dar las razones profesionales, y son ciertas: era el país de la gran mudanza, el único lugar del mundo donde mi censo tenía todavía una colonia viva de sobrevivientes, escondidos en los cerros y en las costumbres, y quería pasar mis últimas páginas cerca de mis últimos vivos. Pero abajo de las razones profesionales había otra, más simple, que solo he confesado aquí: estaba cansada del continente donde había enterrado más. Los milenarios también huimos. Solo que a nuestras huidas les decimos mudanzas.
+—La planta sí.
 
-Puse el taller en la calle que sigue teniendo, con otro nombre entonces y otro empedrado. Y en 1898, una mañana de marzo, entró por esa puerta una mujer de treinta y un años con un libro destripado en un rebozo, como se carga un niño enfermo.
+Lo dijo alto. El piloto miró a Henut, que estaba en la puerta con las manos juntas; Henut miró el agua. La planta subió.
 
-—
+Su señora se volvió hacia Naya. Debajo del manto de viaje tenía los ojos hinchados.
 
-Se llamaba Amalia Reyes. Era encuadernadora del taller de un impresor de la calle de Santo Domingo, hija y nieta de gente de imprenta, y traía un misal del siglo dieciocho que su patrón había dado por muerto. "Me dijeron que usted resucita libros", dijo. "No los resucito", contesté, con la pedantería de mis siglos, "los acompaño a durar". Se me quedó mirando con unos ojos oscuros llenos de burla seria y dijo: "Pues eso. Como los ángeles, pero con engrudo."
+—Vente —dijo en hurrita—. Hay sitio en la caseta. Aquí no te queda nadie.
 
-Cuatro mil años, y me desarmó una frase de encuadernadora.
+—Me quedan unos cuantos. Y la reina me manda al sur. Dice que allá barren los patios y no saben qué poner en ellos.
 
-No voy a contar aquí lo que fuimos, porque hay páginas que no le pertenecen ni a este libro, y porque el pudor es lo último que le queda a una escribana cuando ya lo registró todo. Pero hay una cosa de aquellos años que este libro necesita saber, porque este libro está escrito *sobre* ella:
+—La reina. —Kiya chasqueó la lengua—. Esa te gasta y luego manda picar tu nombre.
 
-En la Navidad de 1903, Amalia me regaló un cuaderno. Lo había hecho ella, con sus manos de encuadernadora: papel bueno de sus reservas, costura a la francesa, tapas forradas en un azul que eligió "porque usted siempre anda de colores de archivo, y el archivo también merece cielo". Me lo dio envuelto en papel de china y me dijo, con su burla seria: "Es para cuando quiera contarme algo largo. No sé qué. Usted sabrá. Yo nada más le hice el espacio."
+—Yo no tengo nombre en ninguna pared, mi señora. Es una ventaja.
 
-Me lo estuvo haciendo un mes, a escondidas, en el banco de junto al mío.
+Su señora le agarró la cara y le apretó los pómulos.
 
-Nunca escribí en él. Doce años lo tuve en el cajón de mi mesa, perfecto, esperando, y cada tanto ella lo veía ahí al buscar un punzón y no decía nada, y ese no-decir-nada suyo era la pregunta más paciente que me han hecho en cuatro milenios. El espacio estuvo hecho, con sus tapas de cielo. La que no estuvo hecha fui yo.
+—Come —dijo.
 
-Los que llevan la cuenta de este libro ya saben en qué cuaderno está escrito lo que están leyendo. Sí: en ese. Tardé ciento veintitrés años en estrenarle el espacio que me hizo, y lo estrené para contarle algo largo a todo el mundo menos a ella. Que la aritmética de esa frase la cargue este archivo, porque yo ya no puedo sola.
+Subió a la barca sin ayuda.
 
-Un solo día de aquellos diecisiete años sí voy a contar, porque Valeria, editora de este cuaderno, dice que necesita más de Amalia, y porque es el día que mejor explica el siglo entero. La noche de mayo de 1910 en que la ciudad subió a las azoteas a ver pasar el cometa. Está en sus periódicos de la época: el Halley venía con cauda de veneno, decían los alarmistas, y hubo quien vendió pastillas contra el fin del mundo, y quien tapió ventanas, y quien se confesó dos veces por si acaso. Nosotras lo vimos desde la azotea del taller, entre las macetas de Amalia, con pan dulce y una veladora que ella encendió "por no dejar".
+Naya se quedó en el escalón, con el agua en los tobillos. Tenía que hacer una cosa y había esperado hasta el final, como se deja para lo último la carta difícil.
 
-—¿Y eso es de arriba, Edna? —me preguntó, muy seria, con la cara levantada hacia la cauda que cruzaba el cielo de la ciudad entera—. Tú que sabes de libros viejos. ¿Es alguien?
+Estaba sobre su caja. De pie, los brazos cruzados, oliendo a cebada tostada y a aire de tormenta, más fuerte que nunca: llevaba diez días oyendo rezar a su dueña a un palmo, y no a través de media ciudad. El bulto de pelo pardo ya no dormía. Se había sentado, con la melena en rizos apretados, y miraba el río con los ojos entornados.
 
-Puse la mano en mi bolsa, sobre el Registro —todavía lo cargaba a todas partes en ese año; le quedaban cinco a esa costumbre— y no había nada: ni tibieza nueva, ni firma, ni hambre. Una piedra con vapor, puntual como los trenes, cruzando un cielo que doscientos años antes se habría llenado de procesiones y que ahora se llenaba de telescopios y de pastillas de charlatán.
+—Catorce cosechas en el luego —dijo la mujer, en la lengua vieja—. Y tres más por culpa tuya, que tardaste. Pero ya.
 
-—No es nadie —le dije—. Es una piedra que vuelve cada setenta y tantos años. Ya la había visto pasar. —Y era verdad, y me salió sola la cuenta en voz alta—: Cincuenta y tantas veces.
+—Quiero pedirte algo.
 
-Amalia me miró un rato largo, con la veladora entre las dos, y no preguntó lo que esa cuenta significaba, porque su no-preguntar era su manera de sostenerme la puerta. Luego miró otra vez el cometa y dijo la frase que me quedé masticando el resto del siglo:
+—A mí sí puedes. Yo no soy el del agua; a mí me gusta que me pidan.
 
-—Pobre. Tanto viaje para que ya nadie se hinque. —Le dio un trago a su canela—. Aunque mejor, ¿no? Que lo miren sin miedo. A las cosas del cielo ha de cansarles tanto susto. Ha de ser descanso que nada más te encuentren bonito.
+Naya miró hacia la caseta. Kiya acomodaba la maceta contra una estera, de espaldas. Los remeros no entendían esa lengua; nadie la entendía.
 
-La ley sexta, entera, dicha por una encuadernadora en una azotea. Yo la había descubierto en 1485, con un libro tibio en el portal de una iglesia y meses de tomar temperaturas; Amalia la entendió en 1910, en una frase, sin haber leído nada. Así era ella. Yo llevaba el censo de los de arriba; ella entendía a los de arriba por gremio de abajo, como entendía los libros sin griego y sin latín: por el lomo, por la costura, por el modo de estar rotos.
+—La pieza —dijo—. La que te compuse contra él. Lo que te pedí que le hicieras.
 
-Diré lo que hace falta para entender el cierre, nada más: que trabajamos juntas diecisiete años, su banco junto al mío, su engrudo y mi hilo; que ella nunca supo quién era yo y lo supo mejor que nadie —"usted tiene manos de haber enterrado mucho", me dijo una noche, sin preguntar nada, y me puso la mano encima de la mano, y yo dejé que ese gesto durara más de lo prudente y menos de lo justo—; que con ella aprendí el único idioma que me faltaba, que es el presente; y que los diecisiete años que pasé a su lado son, en una vida de cuatro milenios, el capítulo que releo.
+—Buena pieza. La cantaron mucho.
 
-Y que la ciudad me la mató de hambre.
+—Deshazlo.
 
-—
+La mujer descruzó los brazos. Por un momento Naya no supo cuál de las dos cosas venía, y se preparó para la mano.
 
-Ustedes lo estudian como "el año del hambre", 1915, y sus historiadores lo tienen bien documentado: la capital pasada de mano en mano entre los ejércitos de la Revolución, cada uno con su papel moneda que el siguiente declaraba basura; el maíz por las nubes, los trenes cargando soldados en lugar de trigo, el tifo cabalgando sobre el hambre como ha cabalgado siempre. La gente de dinero comió mal. La gente de trabajo no comió. Los libros, en ese año, no los encuadernaba nadie: se vendían a peso, por kilos, para envolver o para el fuego, y dos mujeres que vivían de acompañarlos a durar se quedaron mirando el oficio más viejo de ambas convertirse en papel de estraza.
+Vino la risa. Corta, de garganta.
 
-Amalia enfermó en marzo, de tifo, con el cuerpo ya minado de meses de comer poco para que comieran los sobrinos. La cuidé como se cuida cuando se ha visto morir a todo el mundo durante cuatro mil años: sin torpeza, sin esperanza y sin descanso, que es la peor de las maneras porque no deja nada que reprocharse después, y el reproche, había aprendido yo en mi siglo diecinueve de entierros, es la última forma del abrazo.
+—¿Que deshaga qué?
 
-Murió en abril, al amanecer, con mi mano en su mano y el pulso yéndose como se va el hilo de una costura: pareja, mansamente, hasta el nudo.
+—Lo que hiciste con él. Que no tenga un día bueno. Que vuelva, y vuelva, con la mejilla en ese ladrillo. Que me encuentre. —Tosió, y siguió con la boca llena de sabor a clavo—. Por eso mataron a mi padre. Por eso hay cuatro hombres con barro en la boca. Yo te lo pedí y tú lo hiciste. Suéltalo.
 
-Y aquí tengo que registrar la parte que me costó un siglo poder mirar de frente, y que es la verdadera acta del cierre:
+—Yo ese año aplasté una revuelta —dijo la Señora de Nínive—. Porque quise. Porque el nieto de tu padre me puso buen ganado en la mesa y aquel otro me había dejado el templo oliendo a cuartel. Me dio gusto. A tu hombre lo mataron unos soldados en un patio; ni lo vi.
 
-No cerré el libro por Amalia. Ojalá. Un duelo es una razón; las razones se honran. Cerré por lo que me pasó por dentro tres días después del entierro, cuando volví al taller vacío, vi el Registro en su atril, tibio como una mano, esperándome como me había esperado cuatro milenios, y sentí — por primera vez en toda mi condena — asco.
+—Lo demás, entonces.
 
-Asco de mi oficio. Asco de mi mesa. Ahí estaba el libro donde constan siete mil muertes de arriba, el libro que me había comido la vida entera renglón por renglón, y no había en sus siete mil páginas un solo lugar donde constara Amalia Reyes, encuadernadora, treinta y un años burlándose en serio, muerta de la avaricia de los hombres en el año del hambre. Mi libro no registra mortales. Nunca los registró. Yo había pasado cuatro mil años apuntando con tinta fina la agonía de los inmortales mientras a mi alrededor, en cada siglo, en cada calle, se moría sin acta la gente que enciende las estufas, asienta los ladrillos y pega los lomos con engrudo. La gente que, dicho sea con la exactitud que este libro me exige, *fabrica a los dioses y no le consta a nadie*.
+—Lo demás no es mío. Yo no ato. Yo no sé hacer que nadie vuelva; ni yo vuelvo a donde quiero, ya viste. Tú sí vuelves, y no por mí: porque lo pediste. Eso ya lo traías cuando llegaste a mi casa. Le habías prometido a alguien que te quedabas. Nunca supe a quién; a mí no fue. A mí me cantan y yo oigo, y si me gusta, pego. —Se inclinó desde lo alto de la caja, con sus ojos de miel vieja—. Eso que dices lo dejaste tú. En barro del mejor. Con mi nombre arriba, para que pesara, y el tuyo abajo, para que se supiera de quién era la mano.
 
-—¿Y a los míos quién los apunta? —le pregunté al Registro en voz alta, en español, porque la primera lengua no la merecía—. ¿Eh? ¿A los de abajo quién?
+—Yo no sabía que duraba.
 
-El libro, tibio, no dijo nada. Registra. Es lo suyo.
+—Sí sabías. Para eso lo cociste.
 
-Lo envolví en su lino. Lo metí a la caja alemana que había comprado nueva cuatro años antes, cuando el mundo todavía tenía remedio. Y dije dos sílabas, sin ceremonia, sin testigos, sin saber que tres leyes eran cinco y que las dos que no me dijeron eran las que importaban:
+Naya no tuvo qué contestar. Sintió la mano derecha colgando junto al muslo, ajena.
 
-—Ya no.
+—Tú la escribiste —dijo la mujer—. Tú escribes.
 
-—
+—No sé cómo se desescribe una cosa.
 
-Eso fue el cierre. Ciento once años después, un señor amable con prisa lo llamó, en una esquina de papel quemado, "empezarlo". Y el libro que ahora escribo —este, el que ustedes leen, el que abrí para contarlo todo— existe porque las dos frases son ciertas a la vez, y porque me tomó tres dioses muertos, una historiadora atea, una diosa niña y un aguacero de tres minutos entender lo que Amalia me había dicho desde el primer día con su misal destripado en el rebozo, y que dejo aquí como acta de aquel abril, con un siglo de retraso:
+—Yo menos. No sé escribir.
 
-Los libros no se cierran porque uno esté cansado de leerlos.
+El león bostezó. Tenía más dientes que la Grande.
 
-Se cierran cuando se terminaron. Y el mío, en 1915, tenía todavía siete páginas vivas, una de ellas en blanco, y su escribana, que de duelos lo sabía ya todo, no sabía todavía la única cosa que de verdad enseñan: que soltar antes de tiempo y no soltar nunca son el mismo error, agarrado con distinta mano.
+El piloto soltó el cabo. La barca se despegó del escalón con el empujón de un remo.
+
+—No tardes tanto la otra vez —dijo la mujer del león, ya sobre el agua, sin volver la cara.
+
+La corriente la tomó. Iba hacia el norte, hacia las últimas estelas y lo que hubiera después: el brazo ancho del río, la costa, un camino de muchas lunas. Naya se quedó mirando la caseta. Cuando la barca era ya del tamaño de una sandalia, salió de ella una figura sin manto, se agarró a un poste y gritó algo por encima del agua. A gritos, con toda la garganta, como antes.
+
+Era el nombre de un árbol. El chaparro.
+
+Naya se lo gritó de vuelta. Le costó un ataque de tos que la sentó en el escalón.
+
+Henut esperó a que se le pasara. Luego dijo que la otra barca, la chica, estaba donde la piedra entra al agua, y que no iba a esperar al sol.
+
+Era lejos para sus piernas. Meryt la llevó casi cargada. En el camino de la ribera tuvieron que orillarse para dejar pasar otros dos carros cubiertos, que iban al sur.
+
+El bastón seguía ahí.
+
+Diez días, y nadie lo había tocado. Estaba clavado en la arena dura, derecho, con el puño de bronce hacia arriba y un mechón seco pegado. Los guardias del trabajo lo rodeaban al pasar. Los medyay que ahora formaba Ineni lo saludaban de reojo. El río había subido dos dedos y no le llegaba.
+
+Junto al agua había una barca de junco, de las de pescador, con un barquero flaco al remo. Ipu estaba hincada en la arena, cambiándole una venda a un hombre sentado.
+
+Naya tardó en conocerlo. No traía la peluca de soldado. Tenía el pelo gris, cortado al ras por alguna mano de la aldea, y un faldellín de cargador. Sin el bastón le sobraban los brazos. Lo habían tenido diez días en un cuarto de la cuarta calle, entre preñadas, mientras medio palacio lo buscaba río abajo.
+
+—Ya cerró por fuera —dijo la partera, apretando el nudo—. Por dentro va a tardar. No remes. No cargues. No te agaches.
+
+—Ya entendí.
+
+—No entendiste nada, pero ya te lo dije.
+
+Nebamón estaba de pie, con su manto, sin moler nada por una vez. Mahu desató la bolsa del cinto. Esta vez atinó con el nudo.
+
+Sacó primero un puñado de loza azul y lo puso en la palma del viejo. Cabezas de carnero. Una oca. Dos plumas.
+
+—Son de tus nueve. Cuéntalos.
+
+Nebamón no los contó. Cerró la mano.
+
+—Veintitrés —dijo—. Si lo dices tú.
+
+Después sacó la otra. La hembra de río, de barro, del tamaño de un pan, con el azul casi ido y la panza brillante. La sostuvo un momento con las dos manos y se la tendió a Ipu.
+
+—La apunté rota —dijo—. No lo estaba.
+
+La partera miró la figura. Le había sobado la panza treinta años. Naya vio a la Grande, que había venido encaramada en el hombro de Ipu como un gato gordo, estirar el pescuezo para olerla, sin mucho interés.
+
+—Quédatela —dijo Ipu.
+
+—Es tuya.
+
+—Era. La mía ya se acostumbró a una jarra, y yo a hablarle a la jarra; a mis años no me cambio de pared. —Le cerró a Mahu los dedos sobre el barro, con sus dos manos cortas—. Tú no tienes a quién hablarle. Te vi en mi cocina, cómo la agarrabas. A ti se te murió una pariendo.
+
+—Por ella le pagué el recado a un rapado y nunca supe si llegó —dijo Mahu—. No sé qué se le dice.
+
+—Lo que hay de comer. Quién viene. No es difícil.
+
+La guardó. De pie, entre sus trapos, para que no se le despostillara la cabeza.
+
+Entonces miró a Naya. La contó: el trapo, el vestido que le quedaba grande, la lavandera sosteniéndola del codo.
+
+—Lo tuyo lo tengo apuntado aparte —dijo—. Desde la sangre del primer día. Nunca te pregunté.
+
+—Pregunte.
+
+—Una sola. —Volvió los ojos hacia el norte, por donde se veía el muro del corral vacío—. La noche que los saqué. Arriba de la puerta, en la barda. Un pájaro sacudió las alas. Yo estaba contando y no alcé la cara.
+
+Naya miró la barda, vacía contra el cielo que clareaba. Tardó.
+
+—No me digas —dijo Mahu, antes de que ella hallara qué—. Pájaros hay muchos. Me quedo con que lo oí.
+
+Asintió despacio, para sí. Era un hombre al que una cuenta se le quedaba abierta, y por una vez no parecía que eso le quitara el sueño.
+
+—Dile al pintor de mi tumba que no la acabe —le dijo a Ineni, que había venido a despedirlo y estaba tieso, a tres pasos—. Me dejó entregando presos al visir. Ya no sé si es eso lo que quiero dejar dicho.
+
+Se subió a la barca con cuidado, agarrándose el costado. El barquero hundió el remo. Iban río arriba, contra la corriente, hacia donde nadie lo iba a buscar.
+
+—¿Y cómo te digo? —preguntó el barquero—. Por si preguntan en los embarcaderos.
+
+—No me digas.
+
+Por detrás del farallón salió la primera raya.
+
+Dio en el bastón clavado, en el pañuelo de Ipu, en el cráneo rapado del viejo. Dio en la barca. Naya la vio llegar al agua y tuvo que apretar los dientes, porque ahí no había ya nadie y solo ella lo sabía.
+
+En la barca, el hombre sin nombre levantó la cara. Un momento nada más.
+
+Después la bajó, y puso la mano sobre la bolsa del cinto.

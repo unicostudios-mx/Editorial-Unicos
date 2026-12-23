@@ -1,12 +1,26 @@
 {
-  "generado": "2026-09-19",
+  "generado": "2026-12-22",
   "editorial": "Editorial Unico Studios",
   "libros": [
     {
       "slug": "libro-01",
-      "titulo": "La escribana de los dioses",
+      "titulo": "La escribana de los dioses (nuevo) — «El nombre borrado»",
       "etapa": 6,
-      "etapa_nombre": "Hito cerrado (D-020) — espejo EN en curso",
+      "etapa_nombre": "Borrador 0 entregado; Puerta 2 abierta",
+      "capitulos_escritos": 33,
+      "capitulos_total": 33,
+      "palabras": 65917,
+      "palabras_meta": 60000,
+      "decisiones_tomadas": 13,
+      "preguntas_abiertas": 5,
+      "ultima_actualizacion": "2026-12-22",
+      "nota": "Borrador 0 completo con pase editorial (continuidad, crítica y cotejo histórico). Amarna, c. 1340 a.C. Espera la lectura de Nico."
+    },
+    {
+      "slug": "libro-01-v1",
+      "titulo": "La escribana de los dioses (versión 1, archivo)",
+      "etapa": 6,
+      "etapa_nombre": "Archivado (DS-01)",
       "capitulos_escritos": 40,
       "capitulos_total": 40,
       "palabras": 66224,
@@ -14,7 +28,7 @@
       "decisiones_tomadas": 23,
       "preguntas_abiertas": 0,
       "ultima_actualizacion": "2026-09-20",
-      "nota": "Nico aceptó el tamaño natural (D-020, RATIFICADA; revierte D-014): el Libro 1 queda en 66,224 palabras / 40 capítulos. TÍTULO RATIFICADO (D-023): «La escribana de los dioses» / The Scribe of the Gods, cintillo LOS CUADERNOS DE LA ESCRIBANA · CUADERNO I. Libro 1 totalmente aprobado; espejo EN: 35/40 en esta sesión (D-026; los cinco [TK] van a pase de traducción en sesión nueva). Puerta 1 del Cuaderno 2 presentada a Nico."
+      "nota": "Libro 1 anterior, aprobado en septiembre de 2026 y archivado el 2026-12-22 por el cambio de concepto. Nada se borró."
     }
   ]
 }

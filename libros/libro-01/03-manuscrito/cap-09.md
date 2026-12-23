@@ -1,81 +1,115 @@
-# 9. La muerte de la Señora
+# 9. El jardín de Kiya
 
-Del registro. Uruk, hace mil setecientos años. Y contra mi voluntad.
+Pentu vino, como estaba prometido, y tardó menos en ver los ojos de su padre que en lavarse las manos después.
 
-Hay una entrada de este libro que llevo semanas rodeando como se rodea un charco, y Valeria, que lee estos cuadernos, ya me lo notó: "Te falta la Señora", me dijo. "Cuentas la muerte de todos menos la de la que te condenó." Le contesté que iba en orden cronológico y era mentira a medias, que es la única clase de mentira que este cuaderno azul me permite, porque no es el Registro. La verdad completa es que no quería escribirla. La escribo hoy. En orden le tocaba aquí, entre la muerte de Pan y el concilio de Nicea, y aquí va.
+Era un hombre seco, de pocas palabras, que olía a vinagre. Sentó a Kelia de cara a la puerta, le abrió los párpados con dos dedos, le pasó una lámpara por delante, de un lado al otro. Preguntó desde cuándo. Preguntó si veía mejor de día o de noche. Luego se enderezó y dijo que había una nube detrás de cada ojo, que esas nubes no se iban, y que quien prometiera quitarlas con miel o con hígado de buey era un ladrón. Dejó una pomada para el ardor. No cobró.
 
-—
+—Dile al Padre del Dios que estamos a mano —dijo desde la puerta.
 
-Primero, para los que llevan otras cuentas: a Inanna no la mató Roma, ni un decreto, ni un hacha. La mató el tiempo largo, que es el asesino que no sale en ninguna crónica porque trabaja en horarios que ningún cronista alcanza. Fue la diosa más grande que ha dado la tierra entre dos ríos: señora del amor y de la guerra, de la mañana y de la tarde, la estrella doble. Cuando Sumer se apagó, se mudó a Acad con el nombre de Ishtar, que fue la primera gran mudanza que registró mi libro; cuando Babilonia subió, subió con ella; cuando Nínive mandó, mandó también. Mil años, dos mil, tres mil. Los imperios se la heredaban como se hereda una joya demasiado valiosa para venderse.
+Kelia esperó a que se alejaran los pasos.
 
-Y después el mundo cambió de idiomas, y de escrituras, y de dioses, y la joya se fue quedando en el fondo del cofre. Sus templos grandes cerraron sin edicto, de puro vacío. Sus fiestas se fueron encogiendo hasta caber en aldeas. Para los años de los que hablo —el siglo tercero de la era de ustedes— quedaba de ella lo que queda de un incendio al tercer día: calor en las piedras, y una que otra brasa donde alguien todavía se calentaba las manos sin saber el nombre de lo que ardió.
+—Pues ya me vio el mejor —dijo—. Ahora soy un ciego con sello.
 
-Me mandó llamar con una paloma. Las palomas fueron siempre suyas, junto con los leones y la estrella; al final ya solo le quedaban las palomas, que son el ejército más barato de mantener. La paloma se me paró en la mesa de trabajo en Antioquía, me miró con ese descaro de las aves de la Señora, y supe.
+Lo dijo con toda su gravedad y Naya se rio, porque era lo que él necesitaba. Después su padre se untó la pomada, se acostó temprano y se durmió boca arriba, con las manos sobre el pecho, como dormía desde que ya no tenía que fingir delante de ella.
 
-Tardé dos meses en llegar a Uruk. Confieso aquí la primera vergüenza de este capítulo: pude tardar uno.
+Naya esperó en la azotea a que la calle se callara.
 
-—
+Desde la casa de Ay no había dejado de darle vueltas al escalón. No se lo había dicho a nadie. En el corredor había contestado «gracias, señor», había subido a su padre al carro y Ay los había despedido con la mano, y eso fue todo. Una nodriza del este. Podía ser. En las casas grandes criaban a los niños mujeres traídas de cualquier parte, y la lengua de los maestros de los maestros tenía que haber sido, alguna vez, la lengua en que alguien regañaba a un niño. Podía ser. Lo que no podía explicarse era su propio pie, que se había detenido antes que ella.
 
-Uruk todavía existía entonces, aunque ya era una ciudad con la mitad del cuerpo enterrado en sí misma: la gente vivía encima de treinta siglos de gente, y el Eanna —su templo, el recinto que fue el corazón del mundo cuando el mundo cabía entre dos ríos— era un cerro de ladrillo desmoronado donde los muchachos del pueblo iban a espantarse de noche, sin saber que espantarse ahí era el último rito que le quedaba a la casa.
+Pero esa noche no era por el escalón.
 
-La encontré en el corazón del cerro, en un cuarto que alguna vez fue el más adornado de la tierra, sentada en un resto de muro, del tamaño de una mujer.
+Hacía tres días que el cantero del andamio le había dicho cuánto les faltaba. Tres días para el muro. Al cuarto, el suelo del quiosco. Naya los había contado como contaba Mahu sus muertos, que ya eran tres: desde esa mañana toda la ciudad sabía que a un escriba del tesoro lo habían hallado en su estera con la boca tapada. Mañana, con la primera luz, seis hombres iban a levantar a golpe de palanca un piso pintado de patos, y debajo de una de esas losas había un hueco del tamaño de un pan.
 
-Del tamaño de una mujer. Escriban eso los teólogos: la que fue la estrella doble cabía en un metro sesenta de anciana morena con los ojos todavía —eso sí, hasta el final— con filo. En el regazo tenía una tablilla de arcilla, y la cuidaba con las dos manos como se cuida un pichón.
+Quizá no había nada en el hueco. Quizá solo sus tiestos de niña. Pero si su señora había tenido una sola hora antes de que se cerrara la puerta, y una sola cosa que decir, y a una sola persona a quien decírsela en una lengua que nadie más leía en aquel jardín, Naya sabía dónde la había dejado.
 
-—Escribana —dijo—. Tardaste.
+Bajó la escalera descalza, con las sandalias en la mano.
 
-—Había camino —dije.
+El Maru-Atón quedaba lejos: más allá de las casas de los grandes, más allá de los últimos huertos, donde el camino se volvía una senda entre el río y el desierto. Caminó más de una hora. La luna era una raja delgada y alumbraba lo justo para no caerse en una acequia. Pasó frente al muro blanco de la casa de Ay, donde relinchó un caballo, y apretó el paso. Dos veces vio antorchas de medyay y dos veces se metió entre las palmeras hasta que pasaron.
 
-—Había rencor —dijo la Señora, y el aire del cuarto se acomodó, porque ante ella tampoco se pudo mentir nunca, sin necesidad de libro—. Está bien. Es tuyo. Te lo ganaste. Siéntate.
+No tenía miedo de los hombres. O lo tenía, pero era un miedo conocido. El otro le venía de mirar. Iba con los ojos en sus propios pies, de lado, como le había dicho Ipu, y aun así, al pasar junto a un oratorio de camino con su mesita de ofrendas, vio moverse algo flaco sobre un pan viejo y sintió la gota tibia en el labio. Se metió las hilas de lino en la nariz. Olían amargo. Siguió.
 
-Y aquí viene la segunda vergüenza, y la escribo despacio para que duela como debe: yo había ensayado esa escena. Durante siglos. En las noches malas de mi condena —y en cuatro milenios hay noches malas como para empedrar un país— yo me contaba a mí misma la muerte de Inanna, y en mis versiones yo llegaba tarde a propósito, o llegaba a tiempo y me quedaba de pie, o le decía por fin, con ella débil y yo eterna, todo lo que se le dice a quien te clavó a un libro sin preguntarte, quien te dio la inmortalidad como se da una condena y la segunda ley como se da un regalo envenenado. La quería ver pedir. Ese era mi ensayo, mi teatrito secreto de escribana agraviada, y lo había pulido tanto que me lo sabía de memoria.
+La puerta grande del jardín tenía guardia. La de servicio, también. Pero los estanques del Maru-Atón no se llenaban solos: les entraba el agua del río por un canal que pasaba bajo el muro del poniente, por un arco tapado con una reja de cañas. De niña, Naya cabía entre la reja y la pared. Lo sabía porque una tarde se había escapado por ahí detrás de un pato, y su señora, en lugar de regañarla, había querido saber si ella también cabría.
 
-Me senté junto a ella en el resto de muro. Todo el teatrito se me deshizo en la boca, y lo que salió fue:
+Ya no cabía tan bien. Se raspó un hombro y dejó en las cañas un jirón del vestido. El agua le llegaba al muslo y estaba fría.
 
-—¿Qué tienes ahí?
+Adentro no había nadie.
 
-—Lo último que me escribieron —dijo, y me enseñó la tablilla.
+Lo supo de inmediato, y no solo por el silencio. En el templo las mesas hervían de hambrientos. En la cocina de Ipu había alguien gordo y contento. Aquí no había nada de ningún tamaño. Los estanques estaban quietos como platos. Los sicomoros no se movían. Contra el muro del pabellón blanqueaban los andamios, y detrás de los andamios, donde tres meses atrás había estado veinte veces el nombre de su señora, la luna alumbraba veinte parches de piedra recién picada.
 
-Era cuneiforme del bueno, tardío, apretado, de mano profesional. Un almanaque. Posiciones de estrellas, presagios de mercado, el cielo del año puesto en columnas. Fechado —lo leí dos veces— en un año que en las cuentas de ustedes cae hacia el 75 de esta era. Casi dos siglos atrás, para aquel cuarto.
+Ni los flacos. Ni eso quedaba.
 
-—Un astrónomo de Babilonia —dijo la Señora—. El último que supo escribir esto. Ni siquiera es para mí; es del cielo en general, un papeleo de estrellas. Pero mi estrella sale dos veces. —Pasó el dedo por los signos, con un cuidado que no le vi nunca a ninguna reina por ninguna joya—. Tres mil años de himnos, escribana, y mi última mención en la escritura que me vio nacer es una fila en una tabla de un empleado. Cuando él murió, se murió la letra. Nadie más volvió a apretar una caña contra el barro. ¿Sabes lo que es eso? Es que se te muera el idioma en el que fuiste verdad.
+Naya cruzó a la isla por la calzada de piedra, agachada. El quiosco no tenía paredes, solo columnas delgadas y un techo. En el suelo, sobre los patos, los canteros habían dejado su montón: mazos, cinceles, una palanca de bronce, un cesto de esquirlas, un cántaro. Estaba todo encima de la esquina que ella necesitaba.
 
-—Lo sé —dije—. Yo escribo en él todavía. En mi libro. Nadie más que yo lo lee.
+Movió las cosas una por una. Tardó lo que no tenía. Cada mazo que levantaba lo posaba luego como se posa a un niño dormido, y cuando la palanca rozó una columna y sonó como un cuenco de bronce, se quedó tiesa, de rodillas, contando hasta cien.
 
-—Por eso te mandé llamar a ti y no a un sacerdote. Sacerdotes ya no hay; y si hubiera, ellos me rezarían, y yo no necesito reza. Necesito *lectura*. —Se enderezó, con un resto de su tamaño verdadero pasándole por los hombros como pasa el sol entre nubes—. Vas a hacer dos cosas por mí, Enheduanna de Ur. Primero las preguntas. Sé que las traes. Pregúntalas todas, con la mano en tu libro si quieres, que para eso lo cargaste dos meses. No me voy a morir debiéndote respuestas. Me voy a morir debiéndote todo lo demás.
+Nadie vino.
 
-Puse la mano en el Registro. Ella puso la suya al lado, y el libro la reconoció como se reconoce a una fundadora: sin drama.
+La losa era la tercera desde la columna del oriente. Tenía pintado medio pato y una mata de papiro, y seguía bailando: lo sintió bajo la palma, ese pequeño vaivén que conocía desde los cinco años. Metió un cincel en la junta y apalancó.
 
-—Las leyes —dije—. Eran cinco y me dijeron tres. La cuarta me costó a Kulla, a Hestia, va a costarme a todos. ¿Lo sabías? ¿Me diste un libro con dos leyes escondidas, sabiendo?
+Debajo estaba el hueco.
 
-—No. —La palabra salió plana, verdadera, y sentí que algo que cargué mil años se me caía de los hombros y no supe si era alivio o si era peor—. Te lo juro sobre lo que hicimos juntas: dijimos tres porque sabíamos tres. El libro se hizo esa noche más grande que sus autores, escribana. Todo lo que se hace de verdad se hace más grande que sus autores; por algo lo hicimos contigo. —Me miró de lado—. ¿Tú crees que tus himnos dicen nomás lo que tú quisiste? Llevo tres mil años oyendo a la gente encontrarles cosas. Algunas son mejores que las tuyas.
+Primero tocó sus tiestos. Estaban ahí, una docena, apilados como los había dejado: pedazos de jarra con cuñas de carbón torcidas, las suyas, las de una niña que apretaba demasiado. Encontró con la yema del dedo los piquetes de alfiler junto a cada falta. Eran muchos. Le subió a la garganta una cosa que no era momento de sentir, y la empujó hacia abajo.
 
-—¿Por qué yo? —Ya que estaba, fui por todo—. Había mil escribas mejores que yo en precedencias, en fórmulas, en...
+Encima de los tiestos había un bulto envuelto en lino.
 
-—Porque escribiste *yo*. —Lo dijo como se dicta una cuenta ya cerrada—. Los demás escribían "el rey hizo", "el dios dijo". Tú escribiste "yo, Enheduanna" y firmaste, y el cielo entero se asomó a ver qué era eso. Un testigo no es el que ve, escribana; ver, vemos todos. Un testigo es el que se pone él mismo en el acta, el que dice: yo estuve, a mí me consta, cóbrenmelo a mí. Eso no lo había hecho nadie. Necesitábamos al que lo inventó. —Y bajó la voz, y por primera y única vez en dos milenios de conocerla le oí algo parecido a la disculpa—: Sabíamos lo que te estábamos cobrando. Yo sabía. Lo hice de todos modos, porque los dioses hacemos eso: resolvemos nuestra hambre con el cuerpo de otros y le ponemos nombres altos. Tú llámalo condena, que es su nombre. Yo ya no me voy a defender.
+Era una tablilla. Pequeña, del tamaño de su mano, sin cocer; la humedad del estanque la había hinchado y tenía una grieta de lado a lado. Naya la desenvolvió con el cuidado con que se le quita la venda a una quemadura. No había luz para leer. La alzó hacia la raja de luna y no vio más que sombras.
 
-Nos quedamos calladas un rato. Afuera se oía Uruk la nueva: burros, niños, alguien martillando. Treinta siglos encima del corazón del mundo, martillando.
+Entonces hizo lo que hacía su padre. Cerró los ojos y pasó el dedo.
 
-—¿Y la segunda cosa? —pregunté al fin.
+Las cuñas eran anchas, abiertas, hundidas con prisa. Reconoció la mano antes que las palabras: su señora hacía siempre demasiado grande el signo de la primera sílaba y luego no le alcanzaba el renglón. Era hurrita. La lengua de casa, la de los nombres de los árboles, escrita con la letra de alguien que nunca había querido ser escriba.
 
-La Señora del cielo y de la tierra se acomodó en su muro, cerró los ojos, y me pidió su muerte con seis palabras:
+La primera línea era su nombre. Entero. *Tulpunnaya.*
 
-—Léeme lo que me escribiste.
+La segunda y la tercera las leyó dos veces, con el dedo, y luego una tercera moviendo los labios.
 
-Yo sabía qué. No hay dos posibilidades. El himno grande, el de mi destierro, el que empieza con las coronas y termina con la que escribe: el *Nin-me-šara*, que los estudiosos de ustedes tienen en sus antologías con mi nombre debajo, la primera obra firmada de la especie, escrita para ella, contra mi miedo, con todo lo que yo era a los cincuenta años mortales.
+*A la Señora de Nínive no la fundieron.*
 
-Y aquí la última vergüenza, la que más me costó traer a este cuaderno: empecé a leerlo mal. A propósito. Con voz de inventario, plana, de escribana cobrándose siglos, saltándome la música, porque una parte de mí —vieja, chiquita, con el teatrito todavía en la mano— quería que su última audiencia fuera un trámite. Que se llevara al morir la versión burocrática de mi amor.
+*La vi.*
 
-Me duró nueve líneas.
+Debajo había más. Dos renglones, quizá tres. Pero ahí pasaba la grieta, y el barro se había abombado y se deshacía en escamas bajo su dedo; cuanto más buscaba, más borraba. Apartó la mano.
 
-En la décima, el himno pudo más que yo, como pudo más que yo cuando lo escribí. Eso no se lo perdono ni se lo agradezco todavía; llevo diecisiete siglos sin decidirme, y este libro me deja no decidirme. Leí el resto como se debe, como se le canta a la señora de la mañana y de la tarde, con la garganta abierta, en la lengua muerta en la que las dos fuimos verdad, y las palabras de mi juventud llenaron el cuarto roto, y la vi recibirlas una por una, con los ojos cerrados, la última comida de la primera diosa a la que amé y odié con todas mis fuerzas, servida por la única boca que quedaba en el mundo capaz de cocinarla.
+La Señora de Nínive.
 
-No se fue en un verso importante. Se fue a la mitad de una línea cualquiera, una de paisaje, y me di cuenta porque el cuarto perdió un peso que llevaba tres mil años teniendo. Terminé de leer de todos modos. Completa. Hasta la firma.
+Naya no la había visto nunca. Había oído hablar de ella toda su vida, en voz baja, en la cocina de los que vinieron del norte. El rey de su tierra se la había mandado al rey viejo de Egipto, cuando este se moría: una Señora de oro en un carro, con su escolta y sus cantoras, para que lo curara. El rey viejo se murió de todos modos. Su padre decía que eso había pasado el mismo año en que llegaron ellos, y que nadie supo jamás si a la Señora la habían devuelto. Su señora le rezaba de muchacha. Decía que tenía la cara de una mujer que está a punto de reírse o de pegarte, y que nunca se sabía cuál de las dos.
 
-Su página se cerró sola bajo mi mano, opaca y suave, la número dos de mi libro, la de la fundadora. La tablilla del astrónomo se quedó en su regazo, y ahí la dejé: hay herencias que no se recogen, se custodian dejándolas.
+Cuarenta bultos de Tebas. Doce al fuego.
 
-Salí del Eanna al mediodía. Compré pan en el mercado de la Uruk de arriba, se lo di a las palomas, todo, el pan entero, y una señora que vendía dátiles me dijo que no les diera tanto, que luego se acostumbran y no se van.
+Y uno, había dicho el cantero muerto, que pesaba como pesa alguien dormido.
 
-—Sí se van —le dije—. Ya se fueron.
+Su señora había visto. No había oído decir, no había sospechado: había visto, con los ojos, una cosa que debía ser ceniza desde hacía años y no lo era. Lo había escrito de prisa, en barro crudo, lo había metido en el único escondite de aquel jardín que no conocía nadie de Egipto, y luego la puerta se había cerrado y a ella la habían borrado de veinte paredes.
 
-Y me quedé un rato con ella, ayudándole a espantar avispas de los dátiles, porque tenía plática buena y yo no tenía, ese día, ningún lugar del mundo adonde llegar.
+Naya envolvió la tablilla en el lino. Se la metió en el pecho, entre el vestido y la piel, con la grieta hacia afuera para que no acabara de partirse. Puso la losa. No encajó a la primera; el medio pato quedó torcido y tuvo que levantarla otra vez.
+
+Fue entonces cuando vio la luz en el agua.
+
+No era la luna. Era amarilla y se movía. Venía por la calzada, reflejada en el estanque, partida en cuatro: cuatro antorchas, en fila, sin prisa. Los que las llevaban no hablaban. Tampoco buscaban. Caminaban derecho a la isla como se camina hacia algo que ya se sabe dónde está.
+
+Naya miró a su espalda. Agua. A los lados, agua. La isla tenía una sola calzada.
+
+Pensó en el canal. Estaba a sesenta pasos, del otro lado del estanque grande, y ella no sabía nadar.
+
+Se quedó de rodillas sobre la losa, con las manos en los muslos. Tenía un cincel al alcance. No lo tocó.
+
+Eran cuatro hombres y no eran medyay. No traían bastones con puño de bronce ni peluca de soldado. Llevaban lanza corta, faldellín blanco y, cruzada sobre el pecho, una banda de lino con un nombre bordado en hilo azul dentro de su óvalo. Naya no leía la escritura de Egipto, pero aquel nombre lo reconocía, como reconocía el que habían picado en los muros. Estaba en todas las puertas de la ciudad, siempre al lado del nombre del rey.
+
+El que venía delante se detuvo al borde del quiosco. Bajó la antorcha para verle la cara. Miró las herramientas apartadas, la losa torcida, el vestido mojado hasta el muslo, las hilas de lino que le asomaban de la nariz.
+
+—Es una muchacha —dijo, sin sorpresa, a los de atrás.
+
+—Me perdí —dijo Naya.
+
+—Claro.
+
+Le pasó la antorcha a otro. Se agachó frente a ella, sin brusquedad, y le tendió la mano abierta, con la palma hacia arriba, como se le pide a un niño lo que tiene escondido.
+
+—Lo que traes ahí —dijo—. Dámelo tú, para que no tenga que buscarlo yo.
+
+Naya no se movió.
+
+El hombre esperó lo que se espera a alguien por cortesía. Después hizo una seña. Dos manos la tomaron de los brazos, por detrás, y la levantaron del suelo como si no pesara; una tercera le entró por el cuello del vestido y sacó el bulto de lino.
+
+—Con cuidado —dijo ella, sin poder evitarlo—. Está rota.
+
+El hombre de la banda azul sopesó la tablilla sin desenvolverla.
+
+—La Gran Esposa del Rey quiere saber quién visita de noche el jardín de su hija —dijo—. Camina.

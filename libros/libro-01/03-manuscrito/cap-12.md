@@ -1,55 +1,155 @@
-# 12. El portero de Roma
+# 12. Lo que trajeron los barcos
 
-De las seis madrugadas que dormí en Mesones, la tercera fue la de Roma, y la cuento aquí porque después ya no hubo cómo, y porque los muertos de esta historia se van quedando con capítulos como se quedan los abuelos con los cuartos buenos de la casa.
+Los barcos de la costa atracaron con la mitad del cobre y once hombres acostados entre los fardos.
 
-Eran las cuatro y media. El Lar cebaba el atole del día siguiente —champurrado los martes, "porque el chocolate sube el ánimo de la semana justo cuando se dobla"— y yo lo miraba trabajar desde mi banco, envuelta en una cobija de borrega que olía a sol de azotea. Afuera un camión de basura hacía su ronda. Adentro, dos mil años de historia romana meneaban una olla con cuchara de palo.
+Pentu mandó pedir a la Casa de la Correspondencia a alguien que pudiera preguntarles de qué se morían. Tutu mandó al intérprete Kelia, y con el intérprete Kelia, cargándole el estuche, fue la que le amasaba el barro.
 
-—¿Nunca te he contado de mi familia? —dijo de pronto, sin voltear.
+Los habían metido en un cobertizo del embarcadero, donde se guardaban las velas. Olía a brea y a hombre enfermo. El médico del rey estaba de pie en la puerta, con un trapo empapado en vinagre atado sobre la boca, y no pasó de ahí.
 
-—Me has contado de todas las familias de Roma menos de la tuya.
+—Que digan de qué puerto salieron —ordenó—. Cuántos días. Cuántos echaron al agua por el camino. Y qué fue primero, la calentura o las manchas.
 
-—Porque las porterías se cuentan de afuera hacia adentro. —Golpeó la cuchara en el borde de la olla, dos golpes, su liturgia—. Pero ya estamos en las últimas madrugadas, escribana. No me digas que no, que tú también sabes contar. Así que hoy toca la mía.
+Naya se lo sopló a su padre en hurrita, su padre lo dijo en la lengua de las cuñas con su voz de leer cartas, y un marinero que todavía podía sentarse fue contestando. Habían salido treinta. Echaron seis al mar. Primero venía el frío, un frío que hacía sonar los dientes a pleno sol; luego la calentura; al tercer día las manchas en el pecho, y el que llegaba al noveno, vivía. En su isla, dijo, ya no quedaba quien sacara el cobre de la tierra. La mano del dios de allá había pasado por las casas de los mineros, y su rey le mandaba decir al rey de Egipto que no se enojara por lo poco.
 
-—
+—Eso sí lo apuntamos —dijo Kelia.
 
-Los de su gremio no nacieron grandes ni chicos: nacieron *exactos*. Un lar por casa. No por templo, no por ciudad: por casa. El suyo despertó —así dijo: desperté, como se despierta de una siesta que no se recuerda haber empezado— en una casa del monte Celio, en los años en que Roma todavía cabía en sus colinas, cuando la familia que ahí vivía puso por primera vez un altarcito junto a la puerta y le dejó, en un platito de barro, la primera comida del fuego nuevo.
+—Sí, padre.
 
-—Los Prisco —dijo—. Gente de a pie con apellido de a caballo. El bisabuelo fue el que me puso el platito. No sabía mi nombre; yo tampoco, para el caso: los lares no tenemos nombre, tenemos *dirección*. Yo era el lar de la casa de los Prisco, y con eso había identidad de sobra.
+No lo había oído bien. Estaba mirando al último de la fila.
 
-Me contó la mecánica de los suyos, que yo conocía de archivo y nunca de boca: el altar junto al fuego, las figuritas de bronce o de cera, la ofrenda diaria —un poco de la cena, unas flores en las fiestas, la primera copa del vino nuevo—. Cada casa de Roma, de la choza al palacio, alimentaba a su lar. Sumen ustedes: en los buenos siglos, el gremio de los lares fue el clero mejor pagado y más invisible del mundo. Ningún lar fue jamás grande. Todos juntos eran lo más grande que había.
+Hacía un año que la nariz no le sangraba más que una gota. Había aprendido: de lado, nunca de frente; las hilas amargas en el cinto; no cruzar por delante del Gran Templo. Desde la mañana de los collares no había vuelto a alzar la vista hacia ningún altar.
 
-—Nosotros éramos la nómina de un imperio, escribana. Los de arriba, los de mármol, se peleaban los templos y los desfiles. Nosotros teníamos lo otro. —Se tocó el pecho con la cuchara—. La cena. Todas las cenas de Roma pasaban por nosotros. ¿Sabes lo que es eso? Júpiter tenía el Capitolio. Yo tenía la hora en que la familia se sienta y se mira las caras. Cámbiamelo si puedes.
+Aquella mañana la tenía entera. La pregunta le llegó mansa, por encima de las pelucas, y ella tuvo la respuesta en la boca. Era corta: no. No venía a pedirle nada; venía cargando un estuche. La tuvo contra los dientes lo que tarda una gota en caer de la barbilla al lino. Y pensó en lo que venía después de contestar. Aquello ya la había notado; si le hablaba, la iba a conocer. Al que contesta se le vuelve a preguntar. Su padre estaba a un palmo, oliendo la sangre, y los guardias de la reina a veinte pasos.
 
-—¿Y cómo se muere de eso? —pregunté, porque era la madrugada de preguntar—. A ustedes no los tocó Teodosio. Los altares de casa no se podían clausurar con soldados.
+Cerró la boca. Bajó los ojos porque quiso, la única vez en toda la mañana, y entonces sí se le fueron las piernas. Su padre la sacó de la fila agarrada del codo, explicando a derecha e izquierda que era el sol, que a la muchacha el sol le hacía eso desde chica. Ella iba mirando el suelo. Hasta la esquina del puente sintió en la nuca aquel calor de muro, que esperaba todavía.
 
-El Lar meneó el atole un rato antes de contestar, y cuando contestó ya no traía la voz de los chismes.
+Las primeras lunas buscó a su señora. Le preguntó por ella a Henut dos veces, envuelto en otra cosa, y Henut, que venía cada cuatro días por lo que el policía hubiera contado, pesó su lino, cobró su informe y no oyó la pregunta. La camarera vieja ya no se tapó los oídos: cambió de acera. Al Maru-Atón le habían puesto en la puerta el nombre de la hija mayor del rey, y guardias nuevos que no la conocían. Una tarde se quedó frente a ese muro hasta que uno le preguntó qué vendía. No volvió. No se le olvidó. Se le acabaron las paredes donde tocar, y lo supo, y lo dejó.
 
-—No nos mató el decreto. Nos mató la mudanza. —Dejó la cuchara—. Un lar es de su casa, escribana. No de la piedra: del *adentro*. Y el adentro de las casas se fue acabando de a poco, sin ningún edicto: la familia que se dispersa, los hijos que se van a otra provincia, la casa que se vende, la que se derrumba, la que se vuelve bodega. Cada mudanza mataba un lar o lo dejaba viudo. A los grandes los mató el hambre de fe. A nosotros nos mató el fin de las sobremesas. Es una muerte más lenta y con menos crónica, pero entierra igual.
+Tenía diecinueve años, iba cada tres días a enseñarle cuñas a un príncipe, y casi había conseguido vivir como si no viera.
 
-Los Prisco le duraron treinta generaciones. Me contó las mejores con nombres, con oficios, con vergüenzas —el que apostaba, la que se fugó con un auriga y volvió a los tres años "y bien hecho, porque el auriga era un bruto"—, y en algún punto me di cuenta de que estaba oyendo lo que ningún historiador ha tenido nunca: la biografía de una familia romana común, completa, de la fundación al apagón, contada por el único testigo que cenó con todos.
+Lo que había debajo del último marinero no era de lo que ella conocía.
 
-—La última fue Prisca. Como la primera, mira tú. Se quedó sola de todos, vieja, en la casa ya medio caída, y siguió poniéndome el platito hasta el final, aunque para entonces poner el platito ya era delito menor y ella era cristiana de misa diaria. —El Lar sonrió con las arrugas de nuez—. Me lo ponía "por costumbre", decía en voz alta, por si Dios la estaba oyendo. Y su Dios, que yo sepa, jamás se lo cobró. En esa casa aprendí a no ofenderme con la página en blanco de tu libro, escribana: el Señor ese tendrá sus misterios, pero deja que las viejitas guarden sus costumbres, y eso, en mi gremio, es lo más parecido que hay a la buena vecindad.
+No era un flaco. Los flacos estaban; se les podía rodear. Esto era un sitio. Bajo la estera del hombre, la tierra apisonada se había puesto delgada como la nata de la leche, y debajo de la nata había hondura. De ahí subía un calor que no calentaba. Y algo se asomaba, sin ojos que ella pudiera señalar, como se asoma al brocal el que lleva mucho tiempo en el fondo de un pozo y oye pasos. Eran varios. Tenían paciencia.
 
-—¿Y cuando murió Prisca?
+El marinero hablaba bajito, con la cara vuelta hacia el suelo. Les contestaba.
 
-—Cargué su cena hasta la puerta del velorio y ya no hubo a quién servírsela. —Lo dijo sin drama, con oficio—. Ahí me tocaba apagarme. A casi todos los míos les tocó así. Pero a mí no me apagó, porque yo ya estaba en tu libro. Había firmado cuatro siglos antes, en tiempos de la generación veintidós, cuando vi apagarse por mudanza a los primeros del gremio y me entró un miedo que no le confesé a nadie: me fui a buscarte, hice fila —había fila, escribana; éramos muchos los chicos con miedo, aunque tú anotabas tan seria que nadie te lo dijo—, y firmé. Y tu costura me hizo lo que no podía prometerme ninguna familia: me volvió *constante*. —Me apuntó con la cuchara—. Por eso mi juramento es una palabra. Ustedes juran cosas largas cuando no están seguros. Yo estaba seguro.
+El clavo le entró sobre la ceja.
 
-*Custodio.* Lo escribió en mi libro un dios doméstico viudo, con letra apretada de quien anota recados, y es de las diez firmas de mis siete mil que releo cuando el oficio me pesa.
+—Ese no amanece —dijo, antes de poder callárselo.
 
-—
+Pentu la miró por encima del trapo.
 
-Cruzó el mar en 1621, en el equipaje de un escribano real que venía a la Nueva España con toda la parentela. "Me colé, para qué te miento. El escribano tenía un altarcito de santos y yo me acomodé atrás, que es el lugar clásico de mi gremio: atrás de los santos hay mucho espacio y nadie sacude." Y de familia en familia, de zaguán en zaguán, dio con lo que él llama, sin ironía ninguna, el mejor invento teológico de este continente:
+—¿La muchacha también es médico?
 
-—La vecindad, escribana. Óyeme bien porque esto no lo tiene tu libro: la vecindad es la casa con muchas familias adentro. ¿Entiendes lo que eso significa para un lar? Toda mi especie murió por la aritmética de una casa, una familia, y este país construyó casas de a *veinte* familias con un solo zaguán. —Abrió los brazos, la cuchara chorreando champurrado, el dios más feliz que he visto en tres siglos—. Yo enviudé una vez en dos mil años. Aquí, cuando una familia se me va, me quedan diecinueve. Roma nunca fue tan lista.
+—La muchacha tiene ojos —dijo Kelia—. En mi casa alguien tenía que tenerlos.
 
-Me reí. Consta en este cuaderno: a las cinco de la mañana del martes, en una portería de Mesones, la escribana de los dioses se rio con la cobija hasta la barbilla, y el atole olía a canela, y por un rato el libro que cargo no pesó nada.
+El marinero murió antes de la medianoche. Naya lo supo por Meryt, que lavaba para la casa del médico.
 
-Y luego hice la pregunta que no debía, porque la madrugada da valor para las preguntas cobardes, y este cuaderno ya sabe que las colecciono:
+En diez días estaba en la calle de los extranjeros. En veinte, en toda la ciudad. Pentu hizo marcar con cal las puertas donde había calentura y mandó que a los muertos los sacaran al desierto antes de que se pusiera el sol. Iba de casa en casa con su trapo de vinagre, sin dormir, contando en voz alta los días de cada enfermo, y cuando alguno pasaba del noveno le daba una palmada en el pie como a un caballo que ha llegado. No rezaba. Naya empezó a respetarlo.
 
-—¿No me odias? —le dije—. Yo cerré el libro que te volvió constante. Llevas cien años apagándote por una puerta que cerré yo, y me recibes con atole y me arropas con tu mejor cobija. Los Prisco te duraron treinta generaciones. Yo te fallé en una.
+El rey cantó más. Dobló las cargas de las mesas. Los servidores del templo caían como todos, y los panes se quedaban dos días al sol.
 
-El último lar de Roma apagó la lumbre, tapó la olla, y se sentó enfrente de mí en su silla de portero, la de mirar la entrada, la silla en la que días después iba a morirse sin soltar el turno.
+Ella aprendió a saber. No quería. Pasaba por una puerta marcada con cal y, si el suelo de adentro era suelo, el enfermo se levantaba. Si por el umbral salía aquel calor sin calor, a la tarde siguiente había un bulto envuelto en estera camino del farallón. No se equivocó ni una vez. No se lo dijo a nadie, porque no servía para nada: no había a quién avisar ni de qué.
 
-—Escribana —dijo—: llevo dos mil años en las puertas, y en las puertas se aprende una sola cosa grande. La gente cierra por cansancio y abre por amor, y nadie, óyeme, *nadie* hace las dos cosas a tiempo. Prisca me puso el platito hasta el final y nunca me dijo pásale. Tú nos cerraste el libro y aquí estás, dormida en mi catre seis noches con tu cobija de borrega, cuidando a un viejo que ya no se puede cuidar. —Se encogió de hombros—. ¿Odiarte? Yo soy portero. Yo no juzgo a los que llegan tarde. Yo nada más les abro.
+En la azotea, de noche, su padre recitaba para los dos. Había tomado la costumbre desde el año anterior. Llegaba hasta el hoyo, se callaba, y ella ponía los seis versos sin que ninguno comentara nada. Después él seguía un trecho y volvía a perderse. Decía que era como buscar una sandalia a oscuras: sabía que estaba en el cuarto. La noche del marinero llegó dos versos más allá que la vez anterior, hasta donde la mujer del poema deja de contar lo que le quitaron y empieza a pedir. Ahí se le fue.
 
-Se quedó de guardia, como todas las madrugadas. Yo me dormí con el ruido del camión de la basura y su campana, y esa vez, lo juro sobre el libro, sí sonó a templo.
+—Mañana sale otro —dijo, contento.
+
+Meryt llegó una tarde con el cesto vacío y la cara gris.
+
+—Es Hori.
+
+Naya no había dejado de pensar en él. Se lo había pedido al Padre del Dios hacía muchos meses, con la boca seca, al terminar una clase: un niño de doce años en la lista de la piedra del norte, sin padre. Ay la escuchó entero, repitió el nombre, dijo que sacar a un muchacho de una lista era fácil y sacar a uno solo delante de tres mil era otra cosa, y que lo dejara ver. No había vuelto a hablar de eso. Ella no se atrevió a recordárselo.
+
+Fueron esa misma tarde. Era lejos: más allá del palacio del norte, donde el farallón se arrima al río y la piedra sale blanca. El campo era un corral de adobe y espino, grande como un barrio, con una sola puerta y humo de boñiga encima. Meryt iba cada diez días a dejar pan y sabía a qué guardia había que darle qué. Ese día le dio un lienzo recién lavado, y el guardia, que también llevaba un trapo en la boca, les señaló con la vara una enramada de palma contra el muro de afuera.
+
+—Hasta la cuerda. No más.
+
+Había veinte muchachos bajo la palma, acostados en la tierra. Algunos compartían estera.
+
+Hori estaba en la orilla. Naya tardó en hallarlo, porque buscaba a un niño. En un año le habían salido hombros y se le había ido la risa. Tenía la nuca pelada por la soga de la carga, una costra vieja de lado a lado en la espalda, y temblaba con los dientes apretados, como había dicho el marinero. Tenía trece años y parecía un hombre chico.
+
+—Hori. —Meryt se había puesto de rodillas en la cuerda—. Hori, mírame.
+
+Él volvió la cara. Tardó, pero las conoció. Sacó de debajo del cuerpo el puño derecho y lo abrió un poco, lo justo.
+
+El tiesto seguía ahí. El carbón se había borrado hacía mucho; alguien había repasado los dos signos con la punta de un clavo, hondo, una vez y otra, hasta dejarlos grabados.
+
+—Ya lo sé poner solo —dijo, con una voz que Naya no le conocía—. Mira si está chueco.
+
+—Está derecho —dijo ella.
+
+No miraba el tiesto. Miraba la tierra debajo de él.
+
+Al muchacho de al lado, uno flaco que respiraba con la boca abierta, el suelo ya se le había puesto de nata, y por la orilla de su estera subía aquello que no calentaba. Naya apretó las hilas en el puño. Recorrió con los ojos, de lado, el palmo de polvo entre las dos esteras, y luego el polvo bajo las costillas de Hori.
+
+Era polvo. Era suelo. Todavía.
+
+—¿Qué le miras? —preguntó Meryt.
+
+—Nada. ¿Cuándo le empezó?
+
+—Antier, dice el guardia.
+
+—Entonces faltan seis.
+
+Meryt le pasó el pan y el cántaro por debajo de la cuerda, empujándolos con un palo. Hori no los tocó. Había vuelto a cerrar el puño.
+
+Bajaron a la aldea de los trabajadores ya de noche, porque Meryt quería agua amarga de Ipu y no pensaba volver al norte con las manos vacías. En la puerta de la partera había un hombre sentado en el suelo, con la cabeza entre las rodillas. Adentro alguien gritaba a tirones.
+
+—Tú —dijo Ipu, sin volverse, cuando entraron a la cocina—. La que ve. Ven acá.
+
+Había una mujer acuclillada sobre los dos ladrillos de parir, agarrada con las manos a una soga que colgaba de la viga. Era joven. Tenía la panza baja y el pecho lleno de manchas oscuras, y el sudor le caía de la barbilla en gotas que sonaban al dar en la tierra. Otra mujer la sostenía por detrás. Ipu estaba de rodillas delante, con los brazos untados de aceite hasta el codo.
+
+—Se llama Renut. Viene de ocho lunas y de cuatro días de calentura —dijo la partera—. Dime qué hay.
+
+Naya miró. No de lado. De frente.
+
+Entre los dos ladrillos, justo debajo de la mujer, el suelo se había adelgazado. Era un redondel del ancho de un cedazo y se iba abriendo. La hondura de abajo estaba tan cerca que le dio vértigo, como al asomarse a una azotea sin pretil.
+
+—El suelo —dijo—. Debajo de ella. Está delgado. Hay… se asoman.
+
+Ipu no preguntó quiénes.
+
+—Mi abuela les decía los de abajo —dijo, y metió la mano—. Decía que en las calenturas grandes la tierra se pone como tela vieja. ¿Y la Grande? ¿Qué hace la Grande?
+
+Naya alzó los ojos al nicho.
+
+La del nicho no se estaba rascando. Estaba de pie sobre su figura de barro, con las orejas echadas para atrás y el lomo de cocodrilo erizado. Miraba el redondel. Se dejó caer al suelo como cae un odre lleno, de golpe, y la cocina no tembló pero a Naya le temblaron las rodillas. Cruzó el cuarto sobre sus patas cortas, balanceándose igual que Ipu, pasó por entre las piernas de la que sostenía, y se sentó.
+
+Se sentó encima del redondel. Con todo su peso, como se sienta una mujer gorda en la tapa de una tinaja para que no se le salga la masa.
+
+Luego abrió la boca. No hizo ruido. Enseñó los colmillos hacia abajo, entre sus propias patas, y se quedó así.
+
+—Se sentó —dijo Naya—. Encima. Lo está tapando.
+
+—Pues que no se levante, la muy floja —dijo Ipu, y a la mujer—: Tú no oigas. Tú puja.
+
+Duró lo que tarda en gastarse una lámpara. Naya se quedó contra la pared, con la sangre bajándole por el labio y las hilas olvidadas en el puño, sin poder apartar los ojos. Los de abajo empujaban. No se les veía: se veía la panza de la Grande, que se sacudía de pronto como un saco con un animal adentro. Cada vez volvía a asentarse. Ipu no dejó de hablar ni un momento, a la mujer, a la criatura y a la del suelo, a las tres con el mismo tono de comadre: que ya mero, que no se me duerman, que para qué te doy cerveza todos los días si no es para esto.
+
+La criatura salió con los pies por delante, morada, del tamaño de una liebre. Ipu la volteó, le metió un dedo en la boca, le sopló. No pasaba nada.
+
+Entonces la Grande cerró el hocico, se inclinó sin levantarse y resopló también, un bufido de bestia de río que a Naya le movió el pelo.
+
+La niña chilló.
+
+Hacia el alba el redondel se había cerrado. La tierra entre los ladrillos era tierra. Renut dormía con la criatura encima y la calentura todavía adentro, pero iba por el quinto día y debajo de ella no había nada.
+
+La Grande volvió a su nicho despacio. Le costó subir. Naya vio que la panza ya no le brillaba como una aceituna: le colgaba por delante un pliegue que antes no tenía, y se sentó sobre su figura sin acomodárselo.
+
+—¿Cómo quedó? —preguntó Ipu en voz baja, lavándose los brazos.
+
+—Más flaca.
+
+La partera se secó. Llenó la jarrita del nicho hasta el borde, la miró, y fue por otra.
+
+Al día siguiente tocaba clase. Naya cruzó la ciudad con los ojos ardiendo, pegada a las paredes, contando las puertas con cal sin querer contarlas. En la casa del sur no la dejaron pasar del portón. Salió Tey en persona, con un chal sobre los hombros a pesar del calor y los párpados hinchados.
+
+—Hoy no, hija. Aquí no entra nadie que venga de la calle, y al niño no lo saco de su cuarto ni para que vea a los potros.
+
+—¿Está enfermo?
+
+—Él no. —Tey se agarró el chal con las dos manos—. Me mandaron llamar de palacio antes del alba. Yo crié a la madre; esas niñas me conocen la voz.
+
+Naya esperó.
+
+—Es la segunda —dijo Tey—. Meketatón. Tiene fiebre desde anoche. —Bajó la voz—. Y allá no preguntan qué se le da. Preguntan quién, en el horizonte del rey, sigue dándole de comer a otros. Lo oí dos veces antes de llegar a la cama de la niña.
