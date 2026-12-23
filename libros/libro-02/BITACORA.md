@@ -10,3 +10,8 @@
 - **Qué se hizo:** lectura completa del Borrador 0 y plan por capítulo (`05-plan-adaptacion.md`): 10 capítulos se adaptan, 9 se reescriben, 5 se comprimen, 4 salen.
 - **Qué se decidió:** D2-15 (Nico pide la adaptación), D2-16 (el acontecimiento es 44–30 a.C.; ella salva a Alejandría), D2-17 (reglas en suspenso).
 - **Qué sigue:** esperar el documento de concepto de la saga (oficio de la escribana, antagonista, reglas) y ajustar el plan antes de escribir.
+
+## 2026-12-22 (noche) — Versión 2: brief, biblia y escaleta
+- **Qué se hizo:** llegó el concepto de la saga. El borrador anterior se movió a `archivo-v1/`. Brief, biblia (personajes, reglas y cronología) y arquitectura nuevos: 35 capítulos con el final decidido.
+- **Qué se decidió:** D2-18 (forma: Irene, Tecla, testimonio de Dioniso y «Él»), D2-19 (el antagonista es Quinto Delio), D2-20 (qué consigue ella y qué le cuesta), D2-21 (Tecla), D2-22 (archivo).
+- **Qué sigue:** Borrador 0 nuevo, pase de crítico y continuidad, y entrega.
