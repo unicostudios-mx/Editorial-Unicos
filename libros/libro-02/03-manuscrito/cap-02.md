@@ -34,7 +34,7 @@ La recibieron dos sacerdotes. Uno era muy viejo y sordo, y sonreía a todo. El o
 
 No lo dijo con amargura. Lo dijo como se da la medida de un cuarto.
 
-Le enseñó el templo desde afuera: las columnas, enteras; el techo, reparado a medias con teja de otro color; la fuente Castalia, que corría; la otra, la de adentro, de la que mejor no hablar. Le enseñó la casa donde vivía la Pitia, que estaba lavando. Tecla vio de lejos a una mujer de su edad, ancha, con los brazos metidos hasta el codo en una pila, que levantó la cara, la miró sin curiosidad y siguió tallando.
+Le enseñó el templo desde afuera: las columnas, enteras; el techo, reparado a medias con teja de otro color; la fuente Castalia, que corría; la otra, la de adentro, de la que mejor no hablar. Le enseñó la casa donde vivía la Pitia, que estaba lavando. Tecla vio de lejos a una mujer ancha, mayor que ella, con los brazos metidos hasta el codo en una pila, que levantó la cara, la miró sin curiosidad y siguió tallando.
 
 —¿Todavía baja?
 
