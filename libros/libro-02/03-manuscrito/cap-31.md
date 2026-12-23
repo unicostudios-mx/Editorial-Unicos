@@ -36,7 +36,7 @@ El cuarto día levantaron entre las dos la piedra del umbral, con la barra del t
 
 —Por eso.
 
-El quinto día tocó a la puerta Hilas. Cojeaba más que en Tarso y tenía el pelo blanco. Saludó a Tais por su nombre, y avisó que su amo pasaría a saludar el día nueve, al caer la tarde, si no era molestia.
+El quinto día tocó a la puerta Hilas. Cojeaba más que en Tarso y tenía el pelo blanco. Saludó a Tais por su nombre, y avisó que su amo ya había visto la calle y pasaría a saludar el día nueve, al caer la tarde, si no era molestia.
 
 —Dile que no es molestia —dijo Irene.
 
@@ -74,9 +74,9 @@ Dictó de memoria: el oro por peso, las perlas por sartas, las esmeraldas, el é
 
 —Eso no lo pongas.
 
-—Seleuco tiene copia.
+—El administrador tiene copia.
 
-—Seleuco va a hacer lo que hacen todos. Tú no lo pongas.
+—Va a hacer lo que hacen todos. Tú no lo pongas.
 
 No lo puso.
 
@@ -132,7 +132,7 @@ Traía la nariz rota de siempre, el mechón blanco y un cesto con yeso en las or
 
 —Ahí no está —dijo Irene.
 
-—Ya sé. Fría desde la otra noche. Es por si regresa y pregunta quién saludó.
+—Ya sé. Se nos fue la otra noche. Es por si regresa y pregunta quién saludó.
 
 Ella tampoco lo había visto desde la noche del ruido.
 
@@ -164,7 +164,7 @@ Eumelo desenrolló un palmo. Leía griego despacio, con los labios. Leyó el pri
 
 —Me cuentas.
 
-Pasó la tarde con la penúltima columna. Escribió lo de la reina en egipcio y lo del actor en griego. Cuando el sol se metió detrás del taller del tintorero vio por la rendija de la puerta a un hombre que cruzaba la calle sin prisa, solo, con una jarra bajo el brazo. Dos soldados se quedaron en la esquina.
+Pasó la tarde con la penúltima columna. Escribió lo de la reina y lo del actor en griego, y en egipcio, media línea. Cuando el sol se metió detrás del taller del tintorero vio por la rendija de la puerta a un hombre que cruzaba la calle sin prisa, solo, con una jarra bajo el brazo. Dos soldados se quedaron en la esquina.
 
 Escribió: *Llegó. Trae vino.* Sopló la tinta, enrolló, hundió el rollo en la lana y abrió antes de que tocaran.
 

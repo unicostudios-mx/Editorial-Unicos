@@ -1,6 +1,6 @@
 # 21. La caída
 
-*Delfos, diciembre de 362. Testimonio, sexta noche.*
+*Delfos, diciembre de 362. Testimonio, noche 6.*
 
 Esta noche no hay vino, escribana. Queda, pero no hay. Apunta eso como quieras.
 
@@ -74,7 +74,7 @@ Esa misma tormenta tiró en Atenas a dos reyes de Pérgamo, enormes, a los que l
 
 Miré hacia arriba al amanecer. No había nadie en la orilla. Si mi hermana estaba, no me vio, o hizo como que no.
 
-Me levanté. Me costó; traía las piernas flojas. Pasé junto a los viejos y a la estatua y nadie me hizo lugar. Ya no me parecía al general lo bastante para que me tuvieran respeto, ni a mí lo bastante para que me conocieran. Bajé a la ciudad a buscar qué comer y nada me supo a nada.
+Me levanté. Me costó; traía las piernas flojas. Pasé junto a los viejos y a la estatua y nadie volteó, como siempre. De haberme visto habría sido igual: ya no me parecía al general lo bastante para que me tuvieran respeto, ni a mí lo bastante para que me conocieran. Bajé a la ciudad a buscar qué comer y nada me supo a nada.
 
 En el puerto me vi en el agua de un abrevadero. No te voy a decir que tenía mi cara. No la tenía; eso no se devuelve en una noche, y ya leerás cuánto tardó. Tenía la de él, casi toda. Pero la barba me había crecido más de un lado, como si a alguien se le hubiera olvidado emparejarla. Y me temblaban las manos en la orilla de la piedra.
 
@@ -86,18 +86,18 @@ Me subí a otro barco, uno de trigo, que iba al oeste, hacia Accio. No a ayudar.
 
 Tienes el cálamo levantado. Llevas un rato sin apuntar; me di cuenta en lo del viejo y no te dije.
 
-—Le escribí.
+—Te escribí.
 
 —Tú no escribes.
 
 Me río. No me lo esperaba, y tú tampoco: es la primera vez en seis noches que me río sin estar cobrándote algo. Me duele el pecho, donde la mancha. Vale la pena.
 
-—Le mandé a Eumelo con un higo.
+—Te mandé a Eumelo con un higo.
 
 Bajas el cálamo. Esperas. Sabes esperar; es lo que más miedo me da de ti.
 
-—Había una higuera en el patio de Priene —te digo, y me acomodo tu manto en los hombros—. Ella me la había señalado, con esa cara tuya de corregir una suma. Eumelo no me ve. Nunca me vio. Pero a un actor se le pueden antojar cosas. Se le antojó cortar un higo de los tempranos, envolverlo en una hoja y subirse a un barco de trigo sin saber muy bien para qué. Se lo puso en la mano a medio campamento.
+—Había una higuera en el patio de Priene —te digo, y me acomodo tu manto en los hombros—. Tú me la habías señalado, con esa cara tuya de corregir una suma. Eumelo no me ve. Nunca me vio. Pero a un actor se le pueden antojar cosas. Se le antojó cortar un higo de los tempranos, envolverlo en una hoja y subirse a un barco de trigo sin saber muy bien para qué. Te lo puso en la mano a medio campamento.
 
 —¿Y ella?
 
-—Se lo comió delante de él, con todo y cáscara. Entendió.
+—Te lo comiste delante de él, con todo y cáscara. Entendiste.

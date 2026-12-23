@@ -1,6 +1,6 @@
 # 13. La dote
 
-*Delfos, diciembre de 362. Testimonio, cuarta noche.*
+*Delfos, diciembre de 362. Testimonio, noche 4.*
 
 Le hicieron una cueva encima de mi teatro.
 
@@ -22,7 +22,7 @@ Levantas la mano. Ya te conozco eso: vas a preguntar.
 
 —La que escribió esto.
 
-—En Alejandría. Con su reina, con sus cuentas. —Busco el odre. Queda un fondo—. Apenas nos tratábamos, escribana. Ella allá, yo acá. Cinco años, seis. ¿Quieres? Hoy no está tan malo.
+—En Alejandría. Con tu reina, con tus cuentas. —Busco el odre. Queda un fondo—. Apenas nos tratábamos, escribana. Tú allá, yo acá. Cinco años, seis. ¿Quieres? Hoy no está tan malo.
 
 Se me fue la mano sola. Miras el odre, me miras a mí, apuntas algo chico al margen y me dices que siga.
 
@@ -86,7 +86,7 @@ No le contesté. Me ardía la cara debajo de la barba, y la barba no era mía.
 
 —¿Sabes qué es lo peor? Que a ti te va bien. Nuestro padre está en Olimpia sentado como un mueble. Apolo no canta desde lo de Sila. Yo tengo una estatua de oro y una ciudad que me remata. Y tú estás gordo. —Me midió de arriba abajo, despacio, como mide ella—. Eres el único de nosotros que come. Y mira lo que tuviste que ser.
 
-Quise decirle que no. Que yo seguía debajo, que esto era ropa, que en Alejandría había una reina que sabía quitarse la suya cada noche y una muchacha que me había dicho dónde colgar la mía. Abrí la boca y no salió, porque no era cierto, y mi hermana tiene ojos de lechuza.
+Quise decirle que no. Que yo seguía debajo, que esto era ropa, que en Alejandría había una reina que sabía quitarse la suya cada noche y estabas tú, que me habías dicho dónde dejar la mía. Abrí la boca y no salió, porque no era cierto, y mi hermana tiene ojos de lechuza.
 
 —Vete —dijo—. No vuelvas a subir.
 
@@ -100,7 +100,7 @@ Me fui.
 
 Abajo seguía la fiesta. Antorchas en los techos, en los balcones, en las puertas, y la gente gritando por las calles el nombre, y el nombre era el mío. Bajé entre las luces y me llegaba de todos lados, y me lo comía, porque ya no sabía no comérmelo, y cada bocado sabía un poco más a él.
 
-En la enramada, Antonio seguía bebiendo. Casi amanecía otra vez. Me eché en mi cojín. El tribuno me pasó una copa.
+En la enramada, Antonio seguía bebiendo. Casi amanecía otra vez. Me eché en mi cojín. El tribuno había dejado una copa a medias junto a su codo.
 
 Me la tomé.
 

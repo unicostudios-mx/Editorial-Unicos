@@ -14,7 +14,7 @@ Miró las espaldas. Eran muchas y estaban quietas. Para un hombre de su oficio e
 
 Traía la página escrita desde Samos. Una ciudad soberbia, mal aconsejada, que resiste calle por calle. Un asalto. Unos días de escarmiento, los que la tropa pidiera. Y después, sobre lo que quedara en pie, un vencedor al que el mundo entero aprende a temer en una sola lección, como aprendió una vez con otra ciudad, en un istmo. Solo había dejado en blanco la cifra de los muertos. Le gustaba dejar un dato para el final; daba aire de honradez.
 
-La frase había corrido bien. Se la habían devuelto de tres barrios distintos sin una palabra cambiada. Y sin embargo la víspera, a medianoche, algo había cruzado la ciudad haciendo ruido, y en la mañana nadie defendió una esquina. Los soldados lo contaban en el campamento como un presagio. Él no creía en presagios. Creía en autores.
+La frase había corrido bien. Se la habían devuelto de tres barrios distintos sin una palabra cambiada. Y sin embargo la víspera de la entrada, a medianoche, algo había cruzado la ciudad haciendo ruido, y en la mañana nadie defendió una esquina. Los soldados lo contaban en el campamento como un presagio. Él no creía en presagios. Creía en autores.
 
 Entró el muchacho.
 

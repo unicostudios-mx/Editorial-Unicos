@@ -1,6 +1,6 @@
 # 4. La tinaja
 
-*Delfos, diciembre de 362. Testimonio, primera noche.*
+*Delfos, diciembre de 362. Testimonio, noche 1.*
 
 Sí te conozco. Guarda eso, que no se va a ir a ningún lado, y siéntate donde te dé la lámpara. Ahí no: ahí pega el aire de la puerta. Ahí.
 

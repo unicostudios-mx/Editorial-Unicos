@@ -56,7 +56,7 @@ Lo dijo con tanta flojera que a ella casi se le escapa la risa. Se la aguantó. 
 
 —¿Cuál es el otro?
 
-—Éfeso. Hace cuarenta y siete años. Vendías vino aguado en una esquina del ágora de abajo, y llevabas con carbón, en la pared, tus cuentas y las de media calle. El día que mataron a los itálicos metiste a uno en una tinaja. Luego te sentaste junto a la boca, con un trapo en las manos, a decirles a unos muchachos con palos que esa estaba vacía.
+—Éfeso. Hace cuarenta y siete años. Vendías vino aguado en una esquina del ágora de abajo, y llevabas con carbón, en la pared, tus cuentas y las de media calle. El día que mataron a los itálicos metiste a uno en una tinaja. Luego te paraste delante, con un trapo en las manos, a decirles a unos muchachos con palos que esa estaba vacía.
 
 —¿Y me creyeron?
 

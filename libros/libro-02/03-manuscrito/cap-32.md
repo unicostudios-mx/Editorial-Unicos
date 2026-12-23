@@ -16,7 +16,7 @@ Después estaba el desgarrón.
 
 Tecla quitó las reglas, dejó que la columna volviera sola a su curva y se sentó en el banco. Tenía en la caja, desde la primera noche, una tablilla con una sola nota al margen: *Convida cuando miente.*
 
-Hizo la cuenta como se la habían enseñado, sin querer que saliera de un modo ni de otro. Alguien llega con vino a la puerta de una mujer que está sola. La columna siguiente desaparece. El que la arrancó es uno que ofrece vino cada vez que no quiere contestar; anoche se lo dijo en la cara, y él no dijo que no. Y lleva nueve días jurando que de Alejandría se acuerda poco.
+Hizo la cuenta como se la habían enseñado, sin querer que saliera de un modo ni de otro. Alguien llega con vino a la puerta de una mujer que está sola. La columna siguiente desaparece. El que la arrancó es uno que ofrece vino cada vez que no quiere contestar; anoche se lo dijo en la cara, y él no dijo que no. Y empezó, la primera noche, jurando que de Alejandría se acordaba poco.
 
 No le gustó la suma. La repasó y le dio lo mismo.
 

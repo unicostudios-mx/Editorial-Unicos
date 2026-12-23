@@ -1,6 +1,6 @@
 # 6. Éfeso
 
-*Delfos, diciembre de 362. Testimonio, segunda noche.*
+*Delfos, diciembre de 362. Testimonio, noche 2.*
 
 Hoy te cuento una fiesta. Con flautas. Anoche te quedaste con la matanza y no quiero que pienses que en Éfeso nada más supe hacer eso.
 

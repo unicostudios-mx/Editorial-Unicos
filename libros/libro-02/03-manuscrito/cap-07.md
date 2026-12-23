@@ -86,7 +86,7 @@ La reina se rio, esta vez de veras. Le preguntó cuánto tiempo necesitaba. Él 
 
 —¿La que cruzó el patio? —El romano la miró, ahora sí—. Irene. Con mucho gusto.
 
-Trabajaron en los astilleros del puerto real, bajo un cobertizo donde estaba en seco una barca de paseo que había sido del padre de la reina. Él iba cada mañana con su esclavo, un tracio callado, de su misma edad, que cojeaba un poco. Lo llamaba Hilas y le pedía las cosas por favor. Irene llevaba las listas.
+Trabajaron en los astilleros del puerto real, bajo un cobertizo donde estaba en seco una barca de paseo que había sido del padre de la reina. Él iba cada mañana con su esclavo, un hombre callado, de su misma edad. Lo llamaba por su nombre y le pedía las cosas por favor. Irene llevaba las listas.
 
 *Popa: pan de oro, cuarenta libros. Velas: púrpura, dos, y una de repuesto que no se va a usar. Remos: sesenta, pala chapada de plata; la plata, del taller de palacio, pesarla al salir y al volver. Flautas, caramillos, cítaras: los músicos de la reina, y que ensayen con los remeros, porque se rema al compás. Incienso: seis talentos. Niños para los abanicos: doce.*
 
@@ -108,11 +108,11 @@ Irene hizo la cuenta con los labios.
 
 —Sesenta.
 
-—Sesenta braseros. ¿Ves, Hilas? Por eso uno pregunta.
+—Sesenta braseros. —Se volvió hacia el esclavo—. ¿Ves? Por eso uno pregunta.
 
 Así pasó la semana. Él preguntaba; ella contestaba cada vez más largo. Una tarde se descubrió esperando la pregunta, y eso la puso en guardia más que cualquier grosería.
 
-Fue por eso que lo dijo. Estaban solos al pie de la barca; Hilas había ido por agua. Ella contaba remos y él revisaba el dorado de la popa con las manos a la espalda.
+Fue por eso que lo dijo. Estaban solos al pie de la barca; el esclavo había ido por agua. Ella contaba remos y él revisaba el dorado de la popa con las manos a la espalda.
 
 —Yo lo vi a usted en Roma —dijo Irene, sin dejar de contar—. Hace tres años. En el funeral, junto a una estatua. Era el único que se había afeitado.
 
@@ -168,7 +168,7 @@ Irene la escribió. La leyó. Era buena, y por un momento sintió el gusto del o
 
 —¿La frase? —Él sonrió—. Uno siempre trae algo. Cuarenta copias, una por hombre. Letra clara, que la mitad lee con el dedo.
 
-Hilas le acercó un rollo de papiro del barato y un cuchillo. Irene cortó cuarenta tiras. Se sentó a la sombra del casco y empezó.
+El esclavo le acercó un rollo de papiro del barato y un cuchillo. Irene cortó cuarenta tiras. Se sentó a la sombra del casco y empezó.
 
 *Afrodita viene a festejar con Dioniso por el bien de Asia.*
 
@@ -176,7 +176,7 @@ A la décima ya no miraba el modelo. A la veinte pensaba en otra cosa: en que la
 
 Cuando acabó, él recogió las tiras una por una, soplando la tinta. No las contó. Las iba leyendo. A Irene le pareció raro: decían todas lo mismo.
 
-Hacia el final se detuvo. Apartó una tira. Buscó entre las primeras, sacó otra, y las puso lado a lado sobre la palma, a la luz. Estuvo así mucho rato. Hilas dejó el cántaro en el suelo sin hacer ruido.
+Hacia el final se detuvo. Apartó una tira. Buscó entre las primeras, sacó otra, y las puso lado a lado sobre la palma, a la luz. Estuvo así mucho rato. El esclavo dejó el cántaro en el suelo sin hacer ruido.
 
 Irene se asomó. En la primera tira, su letra de cancillería, redonda, con la sigma en media luna que se usaba en todas las oficinas del mundo. En la otra, la misma frase, la misma tinta. Pero la mano cansada había dejado de redondear. Las sigmas eran de cuatro trazos, angulosas, como las de las piedras viejas. Había otras letras así, tiesas, más separadas, con un aire de inscripción. Ella no había sentido el cambio.
 

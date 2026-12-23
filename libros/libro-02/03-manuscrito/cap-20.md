@@ -10,7 +10,7 @@ No se callaban nunca. Uno se dormía con una y lo despertaba otra. El general ha
 
 —Noventa y ocho —dijo una voz a su espalda—. El de Teos viene bajando. Es flaco, pero es.
 
-Lo reconoció por la nariz antes que por la voz. Eumelo tenía cuarenta años y un mechón blanco en la sien izquierda que no le conocía. Traía bajo el brazo el cesto chico, el de los trapos.
+Lo reconoció por la nariz antes que por la voz. Eumelo tenía cuarenta años y el mechón blanco de la frente más ancho que en Tarso. Traía bajo el brazo el cesto chico, el de los trapos.
 
 —La muchacha que se me cayó en Tarso —dijo él, contento—. Ya eres señora.
 
@@ -32,7 +32,7 @@ Fue. La sentaron con los escribas, en un extremo de la tercera fila, desde donde
 
 Eumelo salió con la máscara del Forastero. Irene conocía la cara de barro de donde venía; la había tocado una vez y le había costado una ciudad entera. La de lino era la misma sonrisa, pintada, con los ojos almendrados y el pelo negro con vetas de oro.
 
-—*Vengo, hijo de Zeus, a esta tierra de Tebas…*
+—*Llego, hijo de Zeus, a esta tierra de los tebanos…*
 
 Bromio estaba en la orilla del escenario, en la sombra de las columnas, donde esperan los que van a entrar. Había dejado las jarras. Irene lo vio enderezarse, pasarse la mano por la boca y caminar hacia el actor con una cara que ella no le conocía: la de alguien que llega a su casa.
 

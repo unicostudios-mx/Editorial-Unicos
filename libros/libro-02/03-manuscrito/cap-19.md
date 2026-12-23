@@ -1,6 +1,6 @@
 # 19. El hombre azul
 
-*Éfeso, invierno del 33 al 32 a.C.*
+*Éfeso y Atenas, del invierno al otoño del 32 a.C.*
 
 A media mañana Irene llevaba apuntados once reyes y todavía no le tocaba al de Capadocia.
 
@@ -20,23 +20,17 @@ Lo tenía en una caja de cálamos de doble fondo: una lista por columnas. En la 
 
 Le faltaba la prueba. La línea falsa de las Donaciones estaba en su propia letra, imitada por alguien con paciencia, y Planco tenía tres secretarios griegos con paciencia. Eso era todo. Media cuenta.
 
-La noche de Geminio se decidió.
+En la misma caja seguía, envuelto, el cálamo de Corinto. No cabía en ninguna de las tres columnas, y lo dejó para después.
 
-Geminio había llegado de Roma mandado por los amigos del general. Venía a decir algo y nadie le daba ocasión: llevaba días comiendo en la última mesa, entre los libertos, aguantando bromas. Esa noche la reina estaba de buen humor y eso lo empeoró. Irene estaba detrás de su lecho, con la tablilla, para lo que se ofreciera. Desde ahí veía la sala completa.
+Se decidió una noche de cena.
+
+Irene estaba detrás del lecho de la reina, con la tablilla, para lo que se ofreciera. Desde ahí veía la sala completa.
 
 Veía también lo otro. Al pie del lecho de Antonio, sentado en el suelo con un muslo de ganso en la mano, estaba Bromio. Gordo, colorado, con el cuello ancho y la cicatriz en la ceja. Se reía un momento antes que el general, de las mismas cosas, con la misma risa. Irene no lo había vuelto a buscar desde la playa de Siria. Él tampoco a ella. Cuando la mirada de él pasó por la pared, ella se puso a contar las lámparas.
 
-A media cena alguien le pidió a Geminio que dijera de una vez a qué había venido.
+A media cena la reina dijo una gracia a costa de los que la querían en Egipto. Rieron los que tenían que reír.
 
-—Lo demás pide una cabeza sobria —dijo Geminio. Estaba pálido y hablaba despacio, en un griego de escuela—. Pero hay una cosa que sé, borracho o sobrio. Todo irá bien si a la reina se la manda a Egipto.
-
-La sala se quedó quieta. Antonio se puso rojo y abrió la boca. La reina le ganó.
-
-—Hiciste bien, Geminio —dijo, amable, casi con ternura—, en confesar la verdad sin que te dieran tormento.
-
-Rieron los que tenían que reír. Geminio no. Miró su copa, y a los pocos días ya no estaba en Éfeso.
-
-Irene no miraba a Geminio. Miraba a Planco, tres lechos más allá. Planco se rio el último y más fuerte que nadie, y antes de reírse miró al general para saber si se podía. Luego miró la puerta por donde iba a salir el otro, un instante, como se mide una distancia.
+Irene miraba a Planco, tres lechos más allá. Planco se rio el último y más fuerte que nadie, y antes de reírse miró al general para saber si se podía. Luego miró la puerta, un instante, como se mide una distancia.
 
 Pidió ver a la reina esa misma noche.
 
@@ -82,7 +76,7 @@ Eso lo dijo sin haberlo pensado antes con esas palabras, y las dos lo oyeron. La
 
 —Tienes veintiocho años. A esa edad yo tampoco me equivocaba. —Casi sonrió—. No importa. A Planco no lo quiero desde antes de tu hoja. Me sirve igual un retrato: los retratos no se defienden.
 
-No hubo orden escrita. Irene lo notó porque era su oficio notar lo que no se escribe. A Planco dejaron de avisarle la hora de los consejos. En las cenas le tocó el lecho de Geminio. La reina empezó a hablarle en un griego muy rápido y a no esperar la respuesta, y una noche, delante de los reyes, le preguntó por unas cuentas de Siria con el tono con que se pregunta por una cuchara que falta. El general, que no leía cuentas, leyó esa. Se enfrió con él en tres días. Ticio, el sobrino, recibió el mismo trato por contagio.
+No hubo orden escrita. Irene lo notó porque era su oficio notar lo que no se escribe. A Planco dejaron de avisarle la hora de los consejos. En las cenas le tocó el último lecho, junto a los libertos. La reina empezó a hablarle en un griego muy rápido y a no esperar la respuesta, y una noche, delante de los reyes, le preguntó por unas cuentas de Siria con el tono con que se pregunta por una cuchara que falta. El general, que no leía cuentas, leyó esa. Se enfrió con él en tres días. Ticio, el sobrino, recibió el mismo trato por contagio.
 
 Planco aguantó como aguantan los que siempre han caído de pie: sonriendo, llegando primero, riéndose de sí mismo antes que nadie. Irene lo veía cruzar el pórtico de los reyes cada mañana un poco más derecho, y sentía algo que no era del todo gusto. Le había visto las rodillas azules. Ahora le veía la nuca.
 
@@ -100,7 +94,7 @@ La había alcanzado en la escalera del puerto, sin escolta, con un rollo bajo el
 
 Se fue bajando los escalones de dos en dos, a sus casi cincuenta años. Irene se quedó con una sensación agradable y breve: la de haber hablado con la única persona del cuartel que no quería nada de ella.
 
-Planco y Ticio se fueron antes de que abriera el mar. Una mañana no estaban. Dejaron los muebles, los secretarios y una deuda con un cambista de Mileto, y se supo después que habían cruzado a Italia en una nave de carga, vestidos de mercaderes.
+Planco y Ticio aguantaron Éfeso y Samos. Se fueron en Atenas, a principios del verano. Una mañana no estaban. Dejaron los muebles, los secretarios y una deuda con un cambista de Mileto, y se supo después que habían cruzado a Italia en una nave de carga, vestidos de mercaderes.
 
 La noticia tardó semanas y llegó por tres barcos a la vez. Planco se había presentado ante el joven César con lo único que traía, que era la memoria. Le dijo dónde estaba el testamento de Antonio: en Roma, en casa de las vestales. Le dijo lo que decía, porque lo había sellado. Las vestales se negaron a entregarlo y César fue por él en persona. Lo leyó primero a solas, marcando lo que servía. Luego lo leyó en el Senado.
 
@@ -118,7 +112,7 @@ La reina no la mandó llamar. Tampoco la castigó. Durante diez días le dictó 
 
 —Yo lo eché. Tú me diste la escoba. Que no se nos olvide a ninguna de las dos.
 
-Irene sacó la lista del doble fondo esa noche y tachó el tercer nombre. Lo tachó con una raya limpia, de cancillería. Era lo que había querido. El hombre que subía los títulos estaba del otro lado del mar, a la vista, donde ya no podía tocar un borrador. Y se había llevado, para pagar la entrada, el único papel que ella no habría podido corregir.
+Irene sacó del doble fondo su copia de la lista esa noche y tachó el tercer nombre. Lo tachó con una raya limpia, de cancillería. Era lo que había querido. El hombre que subía los títulos estaba del otro lado del mar, a la vista, donde ya no podía tocar un borrador. Y se había llevado, para pagar la entrada, el único papel que ella no habría podido corregir.
 
 Había ganado. Se lo repitió hasta que le sonó a otra lengua.
 
@@ -126,7 +120,19 @@ En Roma, contaron los barcos, Planco hablaba en el Senado contra el general con 
 
 Lo pensó una sola vez y lo guardó.
 
-Un mes después, cuando los pilotos ya hablaban de mover la flota a Samos, Irene bajó a los almacenes a cotejar una entrega de cáñamo. Dos remeros de Cilicia estibaban rollos de cabo y platicaban en griego de puerto. Uno dijo que para qué tanto barco, si el general ni pensaba volver a Italia. El otro dijo que claro que no: que ya se sabía.
+Después del testamento llegó Geminio. Venía de Roma, mandado por los amigos que al general le quedaban allá, a decir algo, y nadie le daba ocasión: llevaba días comiendo en la última mesa, entre los libertos, aguantando bromas. Una noche alguien le pidió que dijera de una vez a qué había venido.
+
+—Lo demás pide una cabeza sobria —dijo Geminio. Estaba pálido y hablaba despacio, en un griego de escuela—. Pero hay una cosa que sé, borracho o sobrio. Todo irá bien si a la reina se la manda a Egipto.
+
+La sala se quedó quieta. Antonio se puso rojo y abrió la boca. La reina le ganó.
+
+—Hiciste bien, Geminio —dijo, amable, casi con ternura—, en confesar la verdad sin que te dieran tormento.
+
+Rieron los que tenían que reír. Geminio no. Miró su copa, y a los pocos días ya no estaba en Atenas.
+
+Irene buscó a Planco tres lechos más allá. Su lecho lo ocupaba un rey.
+
+Un mes después, cuando los pilotos ya hablaban de llevar la flota a invernar a Patras, Irene bajó a los almacenes a cotejar una entrega de cáñamo. Dos remeros de Cilicia estibaban rollos de cabo y platicaban en griego de puerto. Uno dijo que para qué tanto barco, si el general ni pensaba volver a Italia. El otro dijo que claro que no: que ya se sabía.
 
 —¿Qué se sabe? —preguntó Irene, con el cálamo en el aire.
 
@@ -138,6 +144,6 @@ Irene apuntó cuarenta rollos de cáñamo. La mano derecha le temblaba poco. La 
 
 Era una frase redonda. Cabía en una boca. Tenía la medida justa para cruzar un muelle, y no la había hecho un remero: ningún remero dice «la capital del mundo». Alguien la había redactado, con cuidado, para que corriera.
 
-Planco llevaba dos meses en Roma.
+Planco llevaba meses en Roma.
 
 La frase había nacido aquí.

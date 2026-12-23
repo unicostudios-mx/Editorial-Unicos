@@ -120,7 +120,7 @@ Irene se quedó con la boca a medio cerrar.
 
 Diomedes volteó hacia ella sus ojos blandos, que ya no la veían.
 
-—Sherit. Baja la voz.
+—Irene. Baja la voz.
 
 La bajó. Hizo la cuenta en silencio, que era peor. «Hijo de César» lo decía todo el mundo; estaba hasta en las piedras de los templos del sur. «Hijo verdadero» y «su mujer» eran otra cosa. Eran un grado más. Decían que en Roma había un muchacho que firmaba «hijo del dios» siendo un sobrino adoptado, y que aquí, en un gimnasio, sentado en un trono chico, estaba el de la sangre.
 
@@ -142,7 +142,7 @@ Era su *alfa* de travesaño caído. Su *rho* de rabo corto. La separación entre
 
 Acercó la lámpara hasta oler el papiro.
 
-La tinta era del mismo negro. El tajo del cálamo, parecido. Buscó una hora y halló una sola cosa: la *sigma*. Ella la hacía desde hacía años como toda la cancillería, de media luna, de un solo trazo. La del renglón tenía cuatro trazos y picos. Era la forma vieja. La que le salía con la otra mano. La que había escrito cuarenta veces, a los diecinueve años, en unas tiras para pregoneros, antes de que Diomedes se la quitara a regaños.
+La tinta era del mismo negro. El tajo del cálamo, parecido. Buscó una hora y halló una sola cosa: la *sigma*. Ella la hacía desde hacía años como toda la cancillería, de media luna, de un solo trazo. La del renglón tenía cuatro trazos y picos. Era la forma vieja. La que le salía con la otra mano. La que se le había escapado, a los diecinueve años, en unas tiras para la orilla de un río, antes de que Diomedes se la quitara a regaños.
 
 Quien hizo el renglón había aprendido su letra de un papel de hacía siete años.
 

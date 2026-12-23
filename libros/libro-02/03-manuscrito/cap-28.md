@@ -1,6 +1,6 @@
 # 28. La procesión
 
-*Testimonio. Octava noche.*
+*Delfos, diciembre de 362. Testimonio, noche 8.*
 
 El último día bueno de Antonio fue el penúltimo, escribana.
 
@@ -52,7 +52,7 @@ Saqué a unos vendimiadores pisando uva en un lagar de piedra, cantando mal, con
 
 Saqué el ruido de unos dados sobre una tabla pintada. También es mío, aunque no me guste.
 
-Saqué el chorro de una jarra en una taberna de Éfeso, servida sin miedo por una mujer que me estaba viendo. Dura lo que dura un chorro. Lo puse en medio, donde no se perdiera.
+Saqué el chorro de una jarra en una taberna de Éfeso, la que me serviste sin miedo, viéndome. Dura lo que dura un chorro. Lo puse en medio, donde no se perdiera.
 
 Saqué las flautas de Samos, todas a un tiempo, desafinadas de tantas.
 
@@ -92,7 +92,7 @@ Dormía en un cuarto de alquiler, en el barrio de los griegos pobres. Lo despert
 
 Eumelo salió descalzo, en camisa, con el mechón parado. No llevó la máscara; después se lo reprochó, se lo oí. Tomó la calle grande y siguió el ruido hacia el oriente. No vio nada. Iba entre el ruido como se va en la lluvia. Pasó junto a los dos soldados del escalón, que le dijeron algo, y no les contestó. Caminó detrás de mí todo el trecho que faltaba, sin saber detrás de quién, con la boca abierta, tarareando.
 
-Fue el único. Eso mi sacerdote no lo supo: en esa procesión hubo un hombre. Uno, de cuarenta y dos años, con la nariz rota, que creía ir siguiendo un presagio.
+Fue el único. Eso el de Queronea no lo supo: en esa procesión hubo un hombre. Uno, de cuarenta y dos años, con la nariz rota, que creía ir siguiendo un presagio.
 
 La puerta de afuera era grande, de piedra, con dos torres. Del otro lado, no muy lejos, se veían las fogatas de César, como se ven desde la grada las lámparas del fondo del escenario.
 
@@ -120,4 +120,4 @@ Me senté en la escalinata de la puerta, del lado de afuera, a esperar que amane
 
 Le di todo, escribana. Tú me lo pediste. Acuérdate de eso mañana, cuando leas lo que sigue.
 
-—No hay lo que sigue —dijo ella—. Lo arrancaste.
+—No hay lo que sigue —dices—. Lo arrancaste.

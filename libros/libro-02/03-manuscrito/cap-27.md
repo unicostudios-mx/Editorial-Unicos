@@ -52,7 +52,7 @@ Se quedó callada, quitándose los anillos uno por uno.
 
 Irene le sostuvo la bandeja de los anillos. No le tembló. Había descubierto hacía años que callar le salía mejor que mentir, y que a la reina le pasaba lo contrario.
 
----
+***
 
 La respuesta de Areo llegó cuando las golondrinas.
 
@@ -88,7 +88,7 @@ Detrás de ella, de pie, la mujer alta del nudo en la túnica miraba hacia el pu
 
 No volvió a tocar el tema. Lo que hizo fue más feo y más útil: empezó a fijarse en el sepulcro como se fija uno en una casa a la que piensa entrar. Cuántas puertas. Cuántas ventanas. Una sola, arriba, del lado del templo.
 
----
+***
 
 En julio cayó Pelusio.
 

@@ -4,7 +4,7 @@
 
 A la hora en que abrían los puestos, a Irene le quedaban nueve copias y una lista con nueve nombres sin tachar.
 
-Llevaba cuatro días en Tarso con la avanzada de la reina: dos cocineros, un tesorero menor, sesenta braseros y ella. Los braseros ya estaban escondidos entre los juncos, río abajo, cada uno con su medida de incienso pesada por su mano. Los cuarenta pregoneros no eran pregoneros. El romano había sido claro en eso. Eran gente con boca: aguadores, barqueros, una vendedora de guirnaldas, un barbero, dos viejas de las que se sientan en la fuente. A cada uno, con dinero del romano, una dracma por delante y otra en la noche.
+Llevaba cuatro días en Tarso con la avanzada de la reina: dos cocineros, un tesorero menor, sesenta braseros y ella. Los braseros ya estaban escondidos entre los juncos, río abajo, cada uno con su medida de incienso pesada por su mano. Los cuarenta pregoneros no eran pregoneros. Eso había salido de ella, en el astillero, y el romano lo había tomado tan rápido que todavía le daba vueltas. Eran gente con boca: aguadores, barqueros, una vendedora de guirnaldas, un barbero, dos viejas de las que se sientan en la fuente. A cada uno, con dinero del romano, una dracma por delante y otra en la noche.
 
 —No se grita —les había dicho ella, con las palabras de él—. Se cuenta. A uno solo, y con cara de que no debías.
 

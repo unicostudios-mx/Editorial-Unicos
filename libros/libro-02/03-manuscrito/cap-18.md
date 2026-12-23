@@ -2,7 +2,7 @@
 
 *Delfos, diciembre de 362. Quinto día.*
 
-La columna de la quinta noche olía a sal.
+La quinta columna olía a sal.
 
 Tecla lo notó al pasarle el vapor: el papiro, al ablandarse, soltó un olor a costa que no tenía por qué conservar después de trescientos noventa años, y que a lo mejor le ponía ella. Trabajaba en el cuarto de las ofrendas, con la puerta atrancada, una olla chica sobre el brasero y dos tablillas de boj para ir sosteniendo lo que se abría. Un dedo por vez. Cada columna le llevaba media noche y le dejaba las yemas arrugadas. Timo, que sabía de eso, le había mirado las manos la víspera y le había dicho: «Usted también talla.»
 
@@ -22,7 +22,7 @@ Tecla se sentó en su banco, el que Hipólito le había prestado con tantas disc
 
 —Y te contesté.
 
-—«Apenas nos tratábamos. Ella allá, yo acá.» Lo tengo apuntado. Me convidaste vino.
+—«Apenas nos tratábamos. Tú allá, yo acá.» Lo tengo apuntado. Me convidaste vino.
 
 —Soy buen anfitrión.
 

@@ -32,7 +32,7 @@ No lo había visto desde el escalón del hielo. Esa mañana tampoco lo vio.
 
 Abajo empezaron los gritos.
 
----
+***
 
 Antonio entró por el patio grande, a pie, con la infantería deshecha detrás. Gritaba que la reina lo había vendido. Que lo había entregado a los mismos contra los que peleaba por ella. Lo oyó el palacio entero, y los que estaban en los corredores se pegaron a las paredes, porque nadie quería quedar en su camino.
 
@@ -58,7 +58,7 @@ La orden era de la reina. Las palabras también. Pero iban en esa boca, y esa bo
 
 Se quedó recargada en la jamba, con una mano en el costado. No oyó nada. Lo que pasó en el cuarto de Antonio pasó detrás de tres puertas.
 
----
+***
 
 Lo supo de regreso, por las caras. Y porque la reina estaba otra vez en la ventana, y ya no tenía la cara de dictar.
 
@@ -106,7 +106,7 @@ La reina se asomó. Tenía la sangre de él en la frente y en las mejillas, pues
 
 No contestó. Se quitó de la ventana.
 
----
+***
 
 El romano llegó a la puerta con poca escolta. Dijo su nombre a través de las hojas, sin gritar: Proculeyo, de parte de César. Había en la puerta una rendija entre las trancas por donde pasaba la voz y no una mano.
 

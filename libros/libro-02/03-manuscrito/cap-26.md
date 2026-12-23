@@ -66,7 +66,7 @@ A la cuarta vuelta Timo sacó las manos del agua y se las secó en el delantal.
 
 Nadie dijo nada. Afuera goteaba el alero.
 
-—Yo llevo veintidós años bajando —dijo Timo—. Las más de las veces no viene nadie. Me siento, masco la hoja, digo lo que me parece sensato y subo. Al del olivar le dije que vendiera porque tenía cara de querer vender. Eso no hace daño. Pero decir palabras de otro allá abajo, sentada donde me siento… ¿Y si entra algo? ¿Y si lo que entra se enoja?
+—Yo llevo doce años bajando —dijo Timo—. Las más de las veces no viene nadie. Me siento, masco la hoja, digo lo que me parece sensato y subo. Al del olivar le dije que vendiera porque tenía cara de querer vender. Eso no hace daño. Pero decir palabras de otro allá abajo, sentada donde me siento… ¿Y si entra algo? ¿Y si lo que entra se enoja?
 
 Tecla pensó en la cosa flaca que rondaba la fuente seca, con la boca abierta. No lo dijo.
 
@@ -122,7 +122,7 @@ Dioniso ya no estaba sentado. Estaba tendido de lado al pie de su tumba, con las
 
 Había alguien más.
 
-La cosa de la fuente seca había dejado su rincón. En ocho días no la había visto apartarse del cuenco vacío más de un paso. Ahora estaba echada a los pies de Dioniso, con el cuello delgado estirado sobre la losa y el vientre hinchado subiendo y bajando. No lo tocaba. Estaba cerca, y ya. Como un perro que sabe.
+La cosa de la fuente seca había dejado su rincón. Desde la noche en que la vio por primera vez no se había apartado del cuenco vacío más de un paso. Ahora estaba echada a los pies de Dioniso, con el cuello delgado estirado sobre la losa y el vientre hinchado subiendo y bajando. No lo tocaba. Estaba cerca, y ya. Como un perro que sabe.
 
 —No lo espantes —dijo Dioniso sin abrir los ojos—. Le costó cruzar.
 

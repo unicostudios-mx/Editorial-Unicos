@@ -40,7 +40,7 @@ Se levantó y los siguió a distancia, como un perro que no está seguro de que 
 
 Irene recogió de la cesta las cuatro cartas. Una carta sin abrir se archiva igual que una abierta, solo que en otra caja.
 
----
+***
 
 Alejandría hizo lo que hacía siempre que él aparecía: una fiesta. Inscribieron entre los efebos al hijo de la reina y de César, y al hijo mayor de Antonio le dieron la toga de hombre. Dos muchachos de dieciséis años recibiendo el traje de adultos, y la ciudad entera comiendo a cuenta de eso durante días.
 
@@ -74,7 +74,7 @@ Bromio tampoco dijo nada. Se despegó del marco y se fue por el corredor de las 
 
 —Sí, fría —repitió Eumelo, y siguió comiendo.
 
----
+***
 
 De día, la reina probaba venenos.
 
@@ -134,7 +134,7 @@ La mano izquierda le pidió el cálamo. No se lo dio.
 
 La carta salió en el corazón de un rollo en blanco, de papiro de segunda, entre otros veinte iguales. Los llevaba Hermias, el mercader del Emporio que le surtía a la cancillería desde hacía doce años y que cargaba para Rodas en la primera nave que se atreviera con el invierno. Irene le pagó el rollo al doble. Hermias no preguntó. Era el mejor rasgo de su casa.
 
----
+***
 
 Dormía en Racotis dos noches de cada siete. Tais la esperaba con el telar todavía andando y la cena fría, y le contaba el barrio por orden de calles.
 

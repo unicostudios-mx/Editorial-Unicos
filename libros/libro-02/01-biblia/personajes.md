@@ -26,7 +26,7 @@ Nadie en el libro dice «reencarnación». Ella dice «la otra vez», «la prome
 ### Tecla
 - **Origen:** Pérgamo. Familia cristiana de copistas; bautizada de niña. No se discute su fe en la página ni ella la discute: reza poco y en silencio. Tiene 44 años, canas, vista cansada, un dedo torcido de escribir.
 - **Oficio:** taquígrafa y copista. Trabaja para el médico Oribasio en la enciclopedia de medicina que Juliano le encargó. Él la manda por delante a Delfos a ver qué queda del archivo del santuario.
-- **Lo que sabe al empezar:** despertó a los 19. Recuerda fuego, una cuerda, una tinaja. Lleva veinte años buscando cuadernos suyos. En una caja de plomo en Éfeso encontró una línea: «Delfos. Con la cara de barro.»
+- **Lo que sabe al empezar:** despertó a los 19, copiando un Tucídides. Recuerda una puerta, un incendio, una tinaja; los finales mejor que lo demás. Lleva veinte años buscando cuadernos suyos. En una caja de plomo en Éfeso encontró, seis años antes de subir a Delfos, una línea: «Delfos. Con la cara de barro.»
 - **Carácter:** seca, paciente, con humor de oficina. No le reza a Dioniso ni le teme. Lo trata como a un testigo difícil y, al final, como a un moribundo.
 
 ## Él
@@ -37,14 +37,14 @@ Nadie en el libro dice «reencarnación». Ella dice «la otra vez», «la prome
 - **Qué quiere:** un hombre al que el mundo le rece, y ser quien lo hizo. Probó con Antonio. En Partia vio que no era, y empezó a preparar el regalo para el siguiente: un enemigo vestido de dios oriental, un plan de batalla, y al final una ciudad castigada, porque cree que un dios nuevo necesita un Corinto.
 - **Su media razón:** «La gente le va a rezar a alguien. Mejor a uno solo, que se pueda ver y que cobre impuestos, que a cien que no contestan.»
 - **Con ella:** despertó antes y recuerda más. La reconoce por la letra en el 41. Le tiene algo parecido al cariño. Dice que ella lo ató con algo que escribió; ella no sabe de qué habla (es asunto de la saga).
-- **Los otros sospechosos:** **Lucio Munacio Planco**, que bailó pintado de azul como el dios marino Glauco en un banquete de la reina (Veleyo 2.83) y se pasó a Octaviano en el 32 con el secreto del testamento (*Ant.* 58); y **Alexas de Laodicea**, el griego que más influía en Antonio (*Ant.* 72).
+- **Los otros sospechosos:** **Lucio Munacio Planco**, que bailó pintado de azul como el dios marino Glauco en un banquete de la reina (Veleyo 2.83; la novela lo pone en Antioquía, invierno del 37–36) y se pasó a Octaviano en el 32 con el secreto del testamento (*Ant.* 58); y **Alexas de Laodicea**, el griego que más influía en Antonio (*Ant.* 72).
 - **En el 146:** el agente de un rey, que puja por un cuadro y con el precio le enseña a un general que eso se venera. Sin nombre.
 - **En el 362: Marcelo** (ficción), notario imperial que viaja con Oribasio. Trae el oráculo ya escrito.
 
 ## Los altos
 
 ### Dioniso (Bromio)
-- **44–30:** flaco en el 44, gordo y con la cara de Antonio para el 34, flaco otra vez en el 30. Forma de descanso: hombre joven que ya no lo es tanto, pelo largo, olor a mosto. La gente lo toma por «el tío de la compañía».
+- **44–30:** flaco en el 44, gordo y con la cara de Antonio para el 34 (barba de soldado, cuello ancho, cicatriz en la ceja izquierda), flaco otra vez desde la primavera del 31. Forma de descanso: hombre joven que ya no lo es tanto, pelo largo, olor a mosto. **La gente común no lo ve**: pasan a través de él. Solo lo ven ella, en cualquiera de sus vidas, y los otros altos. Eumelo le habla hacia donde cree que está y nunca acierta.
 - **362:** las cinco señales. La corona de hiedra seca; una mancha de vino en la túnica que no sale; suda; ya no huele a nada; no aguanta sentado junto a su tumba. Su corte se fue: solo queda Sileno, y se va en el capítulo 18.
 - **Voz (capítulos de testimonio):** la del borrador anterior: sensual, digresiva, cómplice, le habla a «escribana». Ahora puede mentir, y miente.
 - **Seña al mentir:** convida. Cuando miente ofrece el odre.
@@ -73,7 +73,39 @@ Nadie en el libro dice «reencarnación». Ella dice «la otra vez», «la prome
 
 ## Los de ficción
 
-- **Eumelo** (72–después del 30), actor de los Artistas de Dioniso, último de una familia que guarda el **molde de barro** de la máscara sonriente del Forastero de *Bacantes*. Nariz rota, mechón blanco desde Éfeso. Saludo de familia: dos dedos en la frente y «buenos días, patrón». Lleva el molde y el rollo a Delfos en el invierno del 30–29.
-- **Aristón** (146): actor de veinte años, antepasado de Eumelo.
+- **Eumelo** (72–después del 30), hijo de Filón, actor de los Artistas de Dioniso (compañía de Teos), último de una familia que guarda el **molde de barro** de la máscara sonriente del Forastero de *Bacantes*. Nariz rota (en una taberna de Roma), mechón blanco sobre la frente desde Éfeso (41). No ve al dios nunca. Casa en Priene desde el 32; en Alejandría desde el invierno del 31–30. Saludo de familia: dos dedos en la frente y «buenos días, patrón». Lleva el molde y el rollo a Delfos en el invierno del 30–29.
+- **Aristón** (146): muchacho de unos doce años, nieto de actor; bisabuelo de Eumelo (cap. 1, 6 y 9). Saca el molde de Corinto.
+- **Filón**, padre de Eumelo: actor calvo, de más de cincuenta años en el 44; canta en el funeral de César y manda el molde al Pireo desde Ostia (cap. 3 y 5).
 - **Petosiris**, padre de Irene. **Tais**, su hermana menor, tejedora en Racotis.
-- **Timo**, la Pitia del 362: viuda de sesenta años, lavandera, última de su oficio.
+- **Timo**, la Pitia del 362: unos sesenta años, viuda de un cabrero, lavandera, no sabe leer. Lleva **doce años** de Pitia (cap. 11 y 26). Última de su oficio.
+
+## Nombres menores fijados por el Borrador 0 (versión 2)
+
+Todos de ficción salvo donde se indica. No cambiar sin pasar por continuidad.
+
+| Nombre | Quién es | Cap. |
+|---|---|---|
+| **Hilas** | Esclavo de Delio. Tracio, de la edad de su amo, cojea de la izquierda; pelo blanco en el 30. Delio lo llama por su nombre delante de todos. Se infiltra en Alejandría en el invierno del 31–30 (pregunta en Racotis por la casa de Petosiris; sirve agua en palacio con túnica parda) y lleva a Antonio el falso aviso de la muerte de la reina. **No se le nombra ni se le describe (tracio, cojo) en capítulos I antes del 22:** en el 7 y el 15 es «su esclavo». | 10, 22, 23, 29, 30, 31 |
+| **Hermias** | Mercader de papiro del Emporio; surte a la cancillería desde hace doce años. Lleva la carta a Areo y trae la respuesta. | 25, 27 |
+| **Nicanor** | Guardia macedonio de palacio, el más viejo; Delio lo hace reír en el 41. | 7 |
+| **Arquias** | Guardia del campamento de Accio, con una llaga en el pie. | 22 |
+| **Nicón** | Esclavo de Proculeyo, el más joven; subió segundo por la ventana. Le dice a Delio quién avisó. | 30 |
+| **Vetio** | Centinela de Octaviano, de Mútina. | 23 |
+| **Talo** | Esclavo joven que le sirve el agua a Octaviano. | 23 |
+| **Arsames** | Copero del rey de Armenia. | 16 |
+| **Hipólito** | Sacerdote de Delfos, unos cincuenta años, nariz roja, cortés. No ve a Dioniso. | 2, 18, 26, 32, 34 |
+| **Nicandro** | El sacerdote viejo y sordo de Delfos; cuida la lámpara. Tecla averigua su nombre al final. | 2, 26, 35 |
+| **Mirto** | La muchacha que barre el templo. Distinta de Timo. | 2, 4, 26, 32, 35 |
+| **Filotas de Anfisa** (histórico, *Ant.* 28) | Estudiante de medicina en la cocina de los ocho jabalíes. | 12 |
+| **Seleuco** (dos, históricos) | El comandante que entrega Pelusio (*Ant.* 74) y el administrador de la reina (*Ant.* 83). En el cap. 31 al segundo se le llama «el administrador» para no confundirlos. | 27, 31 |
+
+## Objetos (estado al final del libro)
+
+- **Molde:** en su anaquel del cuarto de ofrendas de Delfos (tercero de abajo). Frío.
+- **Rollo de Irene:** diez columnas; lo sacó de la cancillería el 1 de agosto del 30. Con la tira reintegrada, se lo lleva Tecla.
+- **Tira arrancada:** seis renglones; Dioniso la arrancó a mano en la primavera del 29 y la guardó en el hueco entre su tumba y el muro, detrás de dos odres vacíos.
+- **Cálamo de Corinto:** tajado para zurda; regalo de Delio en Antioquía (37–36). Irene no lo usa; va en el fondo de su caja.
+- **Caja de cálamos de doble fondo:** ahí guarda Irene su lista de tres columnas (títulos, fechas, quién tuvo el borrador). La reina se queda con la hoja que Irene le lleva en Éfeso; Irene conserva su copia.
+- **Tablillas de Roma** (las del foro, con la hoja doblada) **y los borradores con el «quizá sea más exacto»:** bajo el umbral de la casa de Racotis desde el 4 de agosto del 30.
+- **Hoja de plomo de Tecla:** nueve renglones; en el hueco de la tumba de Dioniso, detrás de los dos odres.
+

@@ -15,3 +15,8 @@
 - **Qué se hizo:** llegó el concepto de la saga. El borrador anterior se movió a `archivo-v1/`. Brief, biblia (personajes, reglas y cronología) y arquitectura nuevos: 35 capítulos con el final decidido.
 - **Qué se decidió:** D2-18 (forma: Irene, Tecla, testimonio de Dioniso y «Él»), D2-19 (el antagonista es Quinto Delio), D2-20 (qué consigue ella y qué le cuesta), D2-21 (Tecla), D2-22 (archivo).
 - **Qué sigue:** Borrador 0 nuevo, pase de crítico y continuidad, y entrega.
+
+## 2026-12-23 — Pase de continuidad sobre el Borrador 0 (versión 2)
+- **Qué se hizo:** lectura completa de los 35 capítulos contra biblia, notas, arquitectura y decisiones. 39 correcciones numeradas, con ediciones en 23 capítulos (detalle en `continuidad-borrador0-v2.md`); el cap. 19 se reordenó para seguir a Plutarco (Éfeso, Samos, Atenas). Biblia, notas y arquitectura actualizadas; nombres menores y objetos subidos a la biblia.
+- **Qué se decidió:** D2-23 (desviaciones de escaleta aceptadas; Delio cambió de bando tres veces).
+- **Qué sigue:** diez pendientes para el editor en el informe; los de más peso, el traslape de los caps. 19 y 20 y el cap. 10, que señala a Delio antes del 22.

@@ -86,7 +86,7 @@ Luego, porque era copista antes que cualquier otra cosa, revisó el final del ro
 
 No estaba podrido. Estaba rasgado.
 
-Era un corte irregular pero limpio, de arriba abajo, con las fibras todavía tiesas. Alguien le había arrancado al rollo la última columna. Con la mano, de un tirón. Y no hacía poco: el borde estaba igual de oscuro que el resto.
+Era un corte irregular pero limpio, de arriba abajo, con las fibras todavía tiesas. Alguien le había arrancado al rollo la última columna. Con la mano, sin cuchillo. Y no hacía poco: el borde estaba igual de oscuro que el resto.
 
 Tecla envolvió el molde y el rollo en su propio manto y salió al frío sin él.
 

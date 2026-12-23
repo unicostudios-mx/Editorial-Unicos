@@ -18,7 +18,7 @@ Irene dejó el cálamo. Tomó una tablilla limpia y escribió cuatro renglones, 
 
 *Afrodita viene a festejar con Dioniso por el bien de Asia.* Esa la había copiado ella cuarenta veces, a los diecinueve años.
 
-*Hijo legítimo de César.* Esa estaba en su letra y no era suya.
+*Hijo verdadero de César.* Esa estaba en su letra y no era suya.
 
 *Antonio va a mudar la capital del mundo al Nilo.*
 

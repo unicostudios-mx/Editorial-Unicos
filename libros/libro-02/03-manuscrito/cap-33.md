@@ -1,6 +1,6 @@
 # 33. La función
 
-*Delfos, diciembre de 362. Testimonio, novena noche.*
+*Delfos, diciembre de 362. Testimonio, noche 9.*
 
 Estaba en un patio, escribana. A cuatro calles.
 
@@ -10,7 +10,7 @@ Tú me pediste el ruido. Yo te lo di, y me quedé como un odre al que le sacan h
 
 A Eumelo lo encontré la tarde del día nueve, haciendo una cara.
 
-Era un patio de vecindad en el barrio de los griegos pobres, cerca del puerto de poniente, el que llaman del Buen Regreso. Un pozo en medio, ropa tendida, una higuera, cuatro puertas de cuartos de alquiler. Él estaba sentado a la sombra, con el molde entre las piernas. La máscara de Samos, la que llevaba nueve años fría, se le había rajado de la frente a la barbilla, por en medio de la sonrisa. La tenía a un lado, sobre una tela, como a un muerto que todavía no recoge nadie.
+Era un patio de vecindad en el barrio de los griegos pobres, cerca del puerto de poniente, el que llaman del Buen Regreso. Un pozo en medio, ropa tendida, una higuera, cuatro puertas de cuartos de alquiler. Él estaba sentado a la sombra, con el molde entre las piernas. La máscara de Samos, la que nunca se le puso tibia, se le había rajado de la frente a la barbilla, por en medio de la sonrisa. La tenía a un lado, sobre una tela, como a un muerto que todavía no recoge nadie.
 
 Tú sabes cómo se hace; lo viste en Tarso. Te lo cuento de todos modos, porque es lo más bonito que sé. Se le unta al molde una capa de grasa. Se mojan en yeso aguado tiras de lino del ancho de dos dedos, y se van poniendo una por una, cruzadas, alisándolas con el pulgar para que entren en la comisura, en el hueco de los ojos, en el surco de la nariz. Tres capas. Cuatro, si va a durar. Se deja al sol. Luego se despega con un cuchillo delgado, por las orillas, como una costra. Y queda en la mano una cara blanca, hueca, liviana, que tiene la forma del barro y todavía no se parece a nadie.
 
@@ -47,6 +47,8 @@ Y la máscara se puso tibia.
 Yo no entro en el actor, escribana. Nunca. Entro en la máscara: en el hueco de lino donde está su cara, entre su cara y la pintada. Ahí hay un lugar delgado como una hoja, del tamaño exacto de un rostro. Cuando el público acepta el juego, cuando la vieja que no entiende se inclina hacia adelante y el soldado deja el casco en el suelo y una niña le aprieta la mano a su mamá porque el señor de la sonrisa da miedo, ese lugar se abre y yo quepo.
 
 Cupe entero. Hacía diez años que no. Desde Éfeso entraba como entra un gordo en la ropa de su juventud, a medias, reventando costuras, y los actores decían en los camerinos «hoy tampoco». Esa noche entré flaco, sin nombre prestado, con mi cara, la que me toqué con las dos manos en la puerta de la ciudad después de darte lo que me pediste.
+
+No me preguntes con qué, si en el escalón te dije que no me iba a quedar ni para una máscara. Con lo mío, no: eso no volvió. Con lo que pusieron ellos esa noche, la vieja, la niña, el soldado. Era poco, y una máscara no pide más: lo que le den ahí mismo, mientras dure.
 
 Y desde adentro vi lo que ve la máscara. El patio. Las lámparas. Los de Rodas, callados. El soldado con la boca un poco abierta. Vi que todos sabían que el hombre de enfrente no era un dios. Todos; la niña la primera, que le había mojado el pincel en la tarde. Nadie estaba engañado, y nadie se iba a ir igual que como llegó.
 
@@ -102,13 +104,13 @@ Subió aquí con la primera nieve. Los sacerdotes de entonces, que eran muchos y
 
 En la primavera, antes de devolverle la casa a mi hermano, arranqué la hoja.
 
-Me costó. Tú has visto que mi ropa no levanta polvo; rasgar un papiro de arriba abajo, sin partir un renglón, me dejó en los huesos hasta las fiestas. Y sí: me llevé también lo que no era mío. El escondite. El nombre. Las manos. Cinco renglones que eran para ti, por quitar uno que era para mí.
+Me costó. Tú has visto que mi ropa no levanta polvo; rasgar un papiro de arriba abajo, sin partir un renglón, me dejó en los huesos hasta las fiestas. Y sí: me llevé también lo que no era mío. El escondite. El nombre. Las señas. Cinco renglones que eran para ti, por quitar uno que era para mí.
 
 —Lleva dos días aquí —dices—. Con su marfil.
 
 Ya sé.
 
-—Lo habría sabido desde que se quitó los guantes.
+—Lo tuve que sacar yo sola, por el modo. Con esto lo habría sabido desde que se quitó los guantes.
 
 Por eso te dije el primer día que no te iba a alcanzar. No es disculpa. Es para que lo apuntes donde va.
 
