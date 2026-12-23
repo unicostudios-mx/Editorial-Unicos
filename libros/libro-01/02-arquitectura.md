@@ -1,6 +1,6 @@
 # Arquitectura — Libro 1 (nuevo), «El nombre borrado» (título de trabajo)
 
-**Estado: SUPUESTA**, sobre Amarna como época. 32 capítulos y un epílogo, 55,000 a 65,000 palabras. Puntos de vista: **N** Naya (21 capítulos), **M** Mahu (7), **A** Ay (4).
+**Estado: TOMADA**, sobre Amarna (época ratificada por Nico el 2026-12-22). 32 capítulos y un epílogo, 55,000 a 65,000 palabras. Puntos de vista: **N** Naya (21 capítulos), **M** Mahu (7), **A** Ay (4).
 
 ## Los tres misterios
 

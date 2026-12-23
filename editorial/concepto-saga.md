@@ -98,7 +98,7 @@ Orden cronológico: ella acumula vidas y él también, y el lector que siga la s
 
 | # | Acontecimiento | El cambio de dioses | Lo bueno que ella consigue | Estado |
 |---|---|---|---|---|
-| 1 | **Ajetatón (Amarna), Egipto, c. 1340 a.C.** | Un rey prohíbe a todos los dioses menos uno y manda borrar sus nombres a cincel | La gente aprende a rezar sin intermediario | **Propuesto para abrir** |
+| 1 | **Ajetatón (Amarna), Egipto, c. 1340 a.C.** | Un rey prohíbe a todos los dioses menos uno y manda borrar sus nombres a cincel | La gente aprende a rezar sin intermediario | **Elegido por Nico (2026-12-22)** |
 | 2 | **Alejandría, 44–30 a.C.** | Del dios al gobernante: Roma absorbe a Grecia y Egipto | La ciudad no es arrasada | **Elegido por Nico (2026-12-22)**; en adaptación |
 | 3 | Alejandría y Roma, 391–394 | El imperio se hace cristiano y cierra los templos | Por definir | Semilla |
 | 4 | Islandia, año 1000 | Un pueblo vota cambiar de dioses para no matarse | Por definir | Semilla |
@@ -135,7 +135,7 @@ Las decide el hilo del Libro 2; aquí solo van los límites.
 
 | # | Pregunta | Supuesto mientras tanto |
 |---|---|---|
-| 1 | ¿Qué época abre la saga? | Amarna |
+| 1 | ¿Qué época abre la saga? | **Respondida: Amarna** |
 | 2 | ¿Narración en tercera persona, sin marco en el presente? | Sí |
 | 3 | ¿Ella no recuerda al nacer y despierta por la escritura? | Sí |
 | 4 | ¿El antagonista es Lugal-Ane, atado a ella por el poema que ella escribió? | Sí |

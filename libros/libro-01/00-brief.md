@@ -1,7 +1,7 @@
 # Brief — Libro 1 (nuevo): «La escribana de los dioses»
 
 **Título de trabajo interno: «El nombre borrado».** El título ratificado (D-023) se conserva hasta que Nico diga otra cosa.
-**Estado: SUPUESTO.** Depende de que Nico confirme Amarna como época que abre la saga (tarjeta del 2026-12-22). Si elige otra, este brief se archiva y se hace uno nuevo. Universo: `editorial/concepto-saga.md`.
+**Estado: época RATIFICADA por Nico (Amarna, 2026-12-22); el resto del brief es supuesto del estudio, revertible.** Universo: `editorial/concepto-saga.md`.
 
 ## Premisa
 
