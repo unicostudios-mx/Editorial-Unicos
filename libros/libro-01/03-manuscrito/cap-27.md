@@ -44,7 +44,7 @@ Naya sintió que se le iba la sangre de las manos. La cola de carpintero. La hab
 
 —Lo escoges tú. Lo escogiste las cuatro veces.
 
-—Puede ser. —Lo concedió con un gesto, como se concede una cuña—. Entonces escoge tú esta. Me dices qué hay en cada una y él sube contigo por esa rampa. Vuelve a su potro. No te pido más que lo que me has estado cobrando en incienso.
+—Puede ser. —Lo concedió con un gesto—. Entonces escoge tú esta. Me dices qué hay en cada una y él sube contigo por esa rampa. Vuelve a su potro. No te pido más que lo que me has estado cobrando en incienso.
 
 Ella había venido a eso. Lo había pensado toda la tarde, contra la pared, y no le había hallado otra salida que la más simple.
 
@@ -52,11 +52,11 @@ Ella había venido a eso. Lo había pensado toda la tarde, contra la pared, y no
 
 —Esa ya la sabía.
 
-—La séptima de la derecha. El de la cabeza de ave. Se fue hace una luna. Está en la barda de un corral, en el norte, del tamaño de un gavilán, cuidando a los que no tienen padre.
+—La séptima de la derecha. El de la cabeza de ave. Se fue hace nueve días, delante de ti, mientras me preguntabas cómo estaba. Lo llamaron del norte, los del corral, los que no tienen padre.
 
 Ay no se movió.
 
-—La de tres más allá. La que ofrecía la frente. Está en el patio de una parida de la aldea, echada junto a una cabra. La angosta, el que comía bueyes: ese no fue a ningún lado bueno. Está en una mesa del templo, con los que no pueden tragar. A ese lo perdiste tú, por tenerlo a oscuras tantos años.
+—La de tres más allá. La que ofrecía la frente. Está en el patio de una parida de la aldea, echada junto a una cabra. La angosta, el que comía bueyes: ese no fue a ningún lado bueno. Está en una mesa del templo, con los que no pueden tragar. A ese lo perdiste tú, por tenerlo a oscuras tantos años. Y el de la maza no quiso hacerse chico: se fue por su pie detrás de los soldados del norte, a ver a quién le quita algo.
 
 —Sigue.
 
@@ -66,7 +66,7 @@ Ay no se movió.
 
 —Todas menos una.
 
-Arriba, muy lejos, ladraban los perros de la ciudad.
+Arriba, muy lejos, ladraban los perros de la ciudad. Ay alzó la cara hacia la rampa y esperó un momento. No bajaba nadie.
 
 Ay bajó de la caja. Lo hizo sin quejido, cosa rara. Tomó una lámpara del suelo y caminó hasta la séptima de la derecha. Sacó del cinto una navaja corta, de escriba, de las de raspar papiro. Cortó la cuerda. El sello de barro cayó y se partió en dos.
 
@@ -104,17 +104,19 @@ Naya miró. Arriba, un poco a la izquierda. Luego de frente, a los ojos de piedr
 
 —Hace tres años te lo dije. Y esta tarde te habría dicho «habitada» de las diecinueve. —No apartó la vista—. ¿Cuál de las dos veces me crees?
 
-Ay tardó. Se le movió la quijada, como a quien le cambian una pesa en la balanza cuando ya había cerrado el trato.
+Ay tardó. Se le movió la quijada.
 
 —Hori —dijo—. Ven acá, hijo. Aquí, junto a mí.
 
 El muchacho se acercó, con la mecha en la mano. Miraba la figura de oro. No entendía nada y sonreía un poco, por si era una fiesta.
 
-Ay le puso una mano en la nuca pelada. Con cariño. Con la misma mano que tenía la navaja.
+Ay volvió a mirar la rampa. Seguía vacía. Naya le vio hacer una cuenta corta, de horas, y no gustarle.
+
+Le puso al muchacho una mano en la nuca pelada. Con cariño. Con la misma mano que tenía la navaja. Los dedos se le acomodaron mal en el mango, dedos de uno que siempre mandó a otro, y el filo quedó a un dedo de la piel, temblando un poco. A Naya ese temblor le dio más miedo que el hombre ancho.
 
 —Te lo pregunto otra vez —dijo—. Con él aquí.
 
-A Naya le zumbaban los oídos. Tenía a diez pasos la cara de Hori, ancha, con sus muelas, y detrás una calle de la aldea y un tiesto con dos signos de carbón. Dijo lo que traía, y lo dijo parejo, como se lee una tablilla ya copiada.
+A Naya le zumbaban los oídos. Tenía a diez pasos la cara de Hori, ancha, con sus muelas, y detrás una calle de la aldea y un tiesto con dos signos de carbón. Dijo lo que traía, y lo dijo parejo.
 
 —Si lo tocas, te digo una. La que tú quieras. La doce. La cuarta de la izquierda. La del león. Te la digo llorando, de rodillas, y me vas a mirar los ojos y van a estar donde deben. ¿Y luego? ¿La abres y le ves la cara a quién? —Tragó—. Me enseñaste tú. Tres años, una vez cada luna, con esa lámpara. No hay nadie en las Dos Tierras que le mienta mejor a tu cara que yo. Con miedo no se dice la verdad. Con miedo se dice lo que el otro quiere oír. Tú lo sabes; has hecho hablar a gente.
 
@@ -128,7 +130,7 @@ La mano seguía en la nuca del muchacho.
 
 Hori había dejado de sonreír. Miraba a uno y a otra.
 
-—Ahora cuenta tú —dijo Naya—, que es lo que sabes. Veintiocho cajas. Veintisiete son leña con oro encima. Una vale un país. No puedes subir ninguna a Tebas y decir «aquí está su señor, entero», porque en tres crecidas la gente nota que reza y no hay nadie, y viene por ti. No puedes arrancarle la lámina a ninguna y echarla al horno, porque puede ser esa. Las tienes que guardar todas. Darles incienso a todas. Cargarlas a donde vayas, hasta que te mueras, y tocarlas con los nudillos.
+—Ahora cuenta tú —dijo Naya—, que es lo que sabes. Veintiocho cajas. Veintisiete son leña con oro encima. Una vale un país. No puedes subir ninguna a Tebas y decir «aquí está su señor, entero», porque en tres crecidas la gente nota que reza y no hay nadie, y viene por ti. No puedes arrancarle la lámina a ninguna y echarla al horno, porque puede ser esa.
 
 Él no dijo nada.
 
@@ -164,11 +166,11 @@ Ay se dio vuelta. Estaba viejo de golpe; se le había caído la cara por los lad
 
 —Entonces déjalo subir.
 
-—Eso se lo voy a tener que explicar a Najt en la rampa. Y Najt no es de explicaciones largas.
+—Najt ya tendría que estar aquí —dijo Ay, más para él que para ella. Tenía todavía la navaja en la mano. La miró, y luego al muchacho, y no la guardó.
 
 Arriba, en la nave, crujió la tapa de tablas.
 
-—Ahí está —dijo Ay.
+Ay no dijo nada. Apretó el mango.
 
 Hori se había pegado a Naya. Olía a paja y a dátil. Ella le agarró el puño cerrado con las dos manos y sintió adentro los dos tiestos, tibios.
 

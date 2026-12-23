@@ -106,7 +106,7 @@ Mahu tardó en contestar. No sabía que alguien lo mirara correr.
 
 —Todavía corro, señor.
 
-—Haces bien. Yo dejé de montar tres meses, por una rodilla, y cuando volví los caballos ya querían más a mi cochero. —Sonrió con toda la cara—. A ver. Cuéntenme. Primero tú, Meryra, que estás en tu casa.
+—Haces bien. Yo dejé de llevar las riendas tres meses, por una rodilla, y cuando volví los caballos ya querían más a mi cochero. —Sonrió con toda la cara—. A ver. Cuéntenme. Primero tú, Meryra, que estás en tu casa.
 
 Meryra contó. Luego contó Mahu, y Ay lo dejó llegar hasta el final sin interrumpirlo ni una vez, con los ojos puestos en él, asintiendo en los sitios donde había que asentir. Preguntó cómo se llamaban los muertos. Repitió los nombres: Hapu, Senbi. Preguntó si el cantero tenía mujer. Mahu no lo sabía, y le dio vergüenza no saberlo.
 

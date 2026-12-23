@@ -2,7 +2,7 @@
 
 La barca era de las de palacio, larga, con una caseta de esteras a popa, y la habían arrimado a la puerta que da al agua antes de que hubiera luz.
 
-No llevaba insignia. Seis remeros, un piloto viejo, y a media cubierta, amarrada con correas a dos argollas, una caja de madera oscura con un león tallado. Habían pasado diez días desde la noche de la rampa. Al rey lo tenían en natrón. La reina despachaba sola, con el visir de pie; al Padre del Dios se le veía en todas las ceremonias, a la derecha, con la pelusa del duelo, sin faltar a una.
+No llevaba insignia. Seis remeros, un piloto viejo, y a media cubierta, amarrada con correas a dos argollas, una caja de madera oscura con un león tallado. Habían pasado diez días desde la noche de la rampa. Al rey lo tenían en natrón. La reina despachaba sola, con el visir de pie; al Padre del Dios se le veía en todas las ceremonias, a la derecha, con la pelusa del duelo, sin faltar a una. Esa madrugada, viniendo por la ribera, Naya había visto salir carros cubiertos del patio de los almacenes, de dos en dos, con mozos de cuadra a los lados. No supo cuántos. Se le acabó la calle antes que los carros.
 
 Kiya salió con un lío de ropa y una maceta.
 
@@ -12,23 +12,19 @@ Kiya salió con un lío de ropa y una maceta.
 
 Lo dijo alto. El piloto miró a Henut, que estaba en la puerta con las manos juntas; Henut miró el agua. La planta subió.
 
-Su señora se volvió hacia Naya. Le habían dado una túnica de viaje y un manto para taparse la cabeza hasta pasar la última estela. Debajo del manto tenía los ojos hinchados.
+Su señora se volvió hacia Naya. Debajo del manto de viaje tenía los ojos hinchados.
 
-—Vente —dijo en hurrita—. No te lo pregunto. Hay sitio en la caseta. Allá el aire es seco y hay una vieja en la casa de mi hermano que cura el pecho con humo de no sé qué. Aquí no te queda nadie.
+—Vente —dijo en hurrita—. Hay sitio en la caseta. Aquí no te queda nadie.
 
-—Me quedan unos cuantos.
-
-—Una lavandera y una partera.
-
-—Y un cervecero. —Naya quiso sonreír—. La reina me manda al sur. Dice que allá barren los patios y no saben qué poner en ellos. Que les enseñe a rayar un tiesto.
+—Me quedan unos cuantos. Y la reina me manda al sur. Dice que allá barren los patios y no saben qué poner en ellos.
 
 —La reina. —Kiya chasqueó la lengua—. Esa te gasta y luego manda picar tu nombre.
 
 —Yo no tengo nombre en ninguna pared, mi señora. Es una ventaja.
 
-Su señora le agarró la cara. Le pasó los pulgares por debajo de los ojos, como para quitarle una tizne.
+Su señora le agarró la cara y le apretó los pómulos.
 
-—Te enseñé los árboles —dijo—. Tu padre te enseñó lo demás. No sé quién te enseñó lo otro, eso que haces de mirar por encima de la gente. No me lo expliques. —Le apretó los pómulos—. Come.
+—Come —dijo.
 
 Subió a la barca sin ayuda.
 
@@ -62,13 +58,13 @@ Vino la risa. Corta, de garganta.
 
 —Lo demás, entonces.
 
-—Lo demás no es mío. Yo no ato. Yo no sé hacer que nadie vuelva; ni yo vuelvo a donde quiero, ya viste. A mí me cantan y yo oigo, y si me gusta, pego. —Se inclinó desde lo alto de la caja, con sus ojos de miel vieja—. Eso que dices lo dejaste tú. En barro del mejor. Con mi nombre arriba, para que pesara, y el tuyo abajo, para que se supiera de quién era la mano.
+—Lo demás no es mío. Yo no ato. Yo no sé hacer que nadie vuelva; ni yo vuelvo a donde quiero, ya viste. Tú sí vuelves, y no por mí: porque lo pediste. Eso ya lo traías cuando llegaste a mi casa. Le habías prometido a alguien que te quedabas. Nunca supe a quién; a mí no fue. A mí me cantan y yo oigo, y si me gusta, pego. —Se inclinó desde lo alto de la caja, con sus ojos de miel vieja—. Eso que dices lo dejaste tú. En barro del mejor. Con mi nombre arriba, para que pesara, y el tuyo abajo, para que se supiera de quién era la mano.
 
 —Yo no sabía que duraba.
 
 —Sí sabías. Para eso lo cociste.
 
-Naya no tuvo qué contestar. Sintió la mano derecha, colgando junto al muslo, como se siente una herramienta ajena.
+Naya no tuvo qué contestar. Sintió la mano derecha colgando junto al muslo, ajena.
 
 —Tú la escribiste —dijo la mujer—. Tú escribes.
 
@@ -77,8 +73,6 @@ Naya no tuvo qué contestar. Sintió la mano derecha, colgando junto al muslo, c
 —Yo menos. No sé escribir.
 
 El león bostezó. Tenía más dientes que la Grande.
-
-—Te vi en la bóveda —añadió la Señora, enderezándose—. Lo dejaste sin ojos, con la pura verdad, y cuando te subieron por la rampa no volteaste. No fue por orgullo. Fue porque si volteabas le ibas a ver la nuca. —Alzó una ceja—. Por ahí será, digo yo. Pero no me hagas caso. Yo soy de las que pegan.
 
 El piloto soltó el cabo. La barca se despegó del escalón con el empujón de un remo.
 
@@ -92,7 +86,7 @@ Naya se lo gritó de vuelta. Le costó un ataque de tos que la sentó en el esca
 
 Henut esperó a que se le pasara. Luego dijo que la otra barca, la chica, estaba donde la piedra entra al agua, y que no iba a esperar al sol.
 
-Era lejos para sus piernas. Meryt la llevó casi cargada.
+Era lejos para sus piernas. Meryt la llevó casi cargada. En el camino de la ribera tuvieron que orillarse para dejar pasar otros dos carros cubiertos, que iban al sur.
 
 El bastón seguía ahí.
 
@@ -100,7 +94,7 @@ Diez días, y nadie lo había tocado. Estaba clavado en la arena dura, derecho, 
 
 Junto al agua había una barca de junco, de las de pescador, con un barquero flaco al remo. Ipu estaba hincada en la arena, cambiándole una venda a un hombre sentado.
 
-Naya tardó en conocerlo. No traía la peluca de soldado. Tenía el pelo gris, cortado al ras por alguna mano de la aldea, y un faldellín de cargador. Sin el bastón le sobraban los brazos. Lo habían tenido diez días en un cuarto de la cuarta calle, entre preñadas, mientras medio palacio lo buscaba con mucho empeño río abajo.
+Naya tardó en conocerlo. No traía la peluca de soldado. Tenía el pelo gris, cortado al ras por alguna mano de la aldea, y un faldellín de cargador. Sin el bastón le sobraban los brazos. Lo habían tenido diez días en un cuarto de la cuarta calle, entre preñadas, mientras medio palacio lo buscaba río abajo.
 
 —Ya cerró por fuera —dijo la partera, apretando el nudo—. Por dentro va a tardar. No remes. No cargues. No te agaches.
 
@@ -130,29 +124,25 @@ La partera miró la figura. Le había sobado la panza treinta años. Naya vio a 
 
 —Era. La mía ya se acostumbró a una jarra, y yo a hablarle a la jarra; a mis años no me cambio de pared. —Le cerró a Mahu los dedos sobre el barro, con sus dos manos cortas—. Tú no tienes a quién hablarle. Te vi en mi cocina, cómo la agarrabas. A ti se te murió una pariendo.
 
-Mahu no dijo que sí.
-
-—No sé qué se le dice.
+—Por ella le pagué el recado a un rapado y nunca supe si llegó —dijo Mahu—. No sé qué se le dice.
 
 —Lo que hay de comer. Quién viene. No es difícil.
 
 La guardó. De pie, entre sus trapos, para que no se le despostillara la cabeza.
 
-Entonces miró a Naya. La contó, como contaba todo: el trapo, el vestido que le quedaba grande, la lavandera sosteniéndola del codo.
+Entonces miró a Naya. La contó: el trapo, el vestido que le quedaba grande, la lavandera sosteniéndola del codo.
 
 —Lo tuyo lo tengo apuntado aparte —dijo—. Desde la sangre del primer día. Nunca te pregunté.
 
 —Pregunte.
 
-—Una sola. —Volvió los ojos hacia el norte, por donde se veía el muro del corral vacío—. La noche que los saqué. Arriba de la puerta, en la barda. Algo sacudió las alas. Yo estaba contando y no alcé la cara.
+—Una sola. —Volvió los ojos hacia el norte, por donde se veía el muro del corral vacío—. La noche que los saqué. Arriba de la puerta, en la barda. Un pájaro sacudió las alas. Yo estaba contando y no alcé la cara.
 
-—Había.
+Naya miró la barda, vacía contra el cielo que clareaba. Tardó.
 
-—¿Sigue ahí?
+—No me digas —dijo Mahu, antes de que ella hallara qué—. Pájaros hay muchos. Me quedo con que lo oí.
 
-—Se fue con ellos. A la otra orilla.
-
-Mahu asintió despacio. No pidió que se lo explicara. Era un hombre al que le acababa de salir una cuenta, y por una vez no parecía que eso le quitara el sueño.
+Asintió despacio, para sí. Era un hombre al que una cuenta se le quedaba abierta, y por una vez no parecía que eso le quitara el sueño.
 
 —Dile al pintor de mi tumba que no la acabe —le dijo a Ineni, que había venido a despedirlo y estaba tieso, a tres pasos—. Me dejó entregando presos al visir. Ya no sé si es eso lo que quiero dejar dicho.
 

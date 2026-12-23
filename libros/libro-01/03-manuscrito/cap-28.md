@@ -32,7 +32,7 @@ Tenía el oro de doce hornadas y el rollo de un escriba muerto.
 
 Era bastante. Con menos había entrado una vez por la puerta de un canal.
 
-Ella iba a reinar; eso ya no lo paraba él esa noche ni le convenía. Que reinara. Que abriera los patios del sur, que dejara de romper, que cargara ella con los rapados cuando subieran a pedir cada uno su parte. Tres crecidas. Cinco. Una mujer sola en esa silla, con seis hijas enterradas o por casar, no dura lo que un hombre, y él había esperado diecisiete años a que se gastara un rey. El niño iba a tener entonces doce, trece. Iba a necesitar quien le leyera las cartas y le dijera si el que leía mentía. Ay lo había educado justo para eso.
+Ella iba a reinar; eso ya no lo paraba él esa noche ni le convenía. Que reinara. Que abriera los patios del sur, que dejara de romper, que cargara ella con los rapados cuando subieran a pedir cada uno su parte. Tres crecidas. Cinco. Una mujer sola en esa silla, con seis hijas enterradas o por casar, no dura lo que un hombre, y él había esperado diecisiete años a que se gastara un rey. El niño iba a tener entonces trece, catorce. Iba a necesitar quien le leyera las cartas y le dijera si el que leía mentía. Ay lo había educado justo para eso.
 
 Iba a ganar. Lo supo sin alegría, como se sabe que un caballo llega.
 
@@ -44,7 +44,7 @@ El de la cabeza de ave lo miró con sus ojos de piedra. Hermoso. Lo había sido 
 
 Nada.
 
-Se había ido hacía una luna, decía ella. A la barda de un corral. O no se había ido. O no había estado nunca, ni en esa ni en ninguna, y lo que la muchacha miraba un poco arriba de las cosas era su propia cabeza, y él había matado a cuatro hombres y a un intérprete por el delirio de una enferma.
+Se había ido hacía nueve días, decía ella, delante de él, mientras él preguntaba cómo estaba. Al norte, a un corral. O no se había ido. O no había estado nunca, ni en esa ni en ninguna, y lo que la muchacha miraba un poco arriba de las cosas era su propia cabeza, y él había matado a cuatro hombres y a un intérprete por el delirio de una enferma.
 
 No. Eso no. Había frenado en el escalón. Había dicho su nombre con el golpe en su sitio.
 
@@ -76,7 +76,7 @@ Llegó a la caja chica, la acostada. Se sentó. Le dolía la rodilla hasta la in
 
 En Ur lo perdió todo en una mañana, y supo exactamente qué. Podía haberlo dictado, con la mejilla en el ladrillo: la ciudad, los graneros, treinta y ocho años. Esto era distinto. No sabía si había perdido. Iba a despertarse cada día de los que le quedaran sin saberlo, y luego, si la pieza de ella seguía haciendo su trabajo, iba a abrir los ojos de niño en otra parte con el ladrillo de siempre y con esto encima.
 
-Las iba a guardar. Las veintisiete. Ya lo había decidido antes de sentarse; ella se lo había dictado y él lo firmaba. Incienso, agua, el arpista. A donde fuera la corte irían las cajas, en carros cubiertos, y él iría detrás tocándolas con los nudillos.
+Las iba a guardar. Las veintisiete. Ya lo había decidido antes de sentarse; ella le había dejado la suma a medias y el renglón que faltaba lo ponía él. Incienso, agua, el arpista. A donde fuera la corte irían las cajas, en carros cubiertos, y él iría detrás tocándolas con los nudillos.
 
 Se rio. Le salió un ruido feo, de perro viejo.
 

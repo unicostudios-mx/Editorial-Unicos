@@ -124,7 +124,7 @@ Najt lo esperaba bajo los sicomoros, con las manos colgando. Era un hombre de es
 
 Ay no se movió. En el estanque cantaban las ranas. Sintió, muy lejos, el ladrillo tibio contra la cara.
 
-Un ciego de Mitanni, discípulo de un babilonio. Claro. Las escuelas la seguían copiando. Él mismo se la había topado una vez, a los veinte años, en la tablilla de ejercicios de un mercader, y tuvo que sentarse. Novecientos años, y todavía se la hacían aprender a los niños a varazos. Con el nombre adentro.
+Un ciego de Mitanni, discípulo de un babilonio. Las escuelas la habían copiado durante siglos y luego la soltaron. Quedaba en tablillas viejas y en la cabeza de algún maestro terco. Él mismo se la había topado una sola vez, a los veinte años, en un pedazo que un mercader usaba de cuña para una puerta, y tuvo que sentarse. Novecientos años, y a ese babilonio todavía le había dado por meterla a varazos. Con el nombre adentro.
 
 Si el viejo la sabía entera, la muchacha podía oír ese nombre cualquier noche de estas. Antes de que él estuviera listo. Antes de las cajas.
 

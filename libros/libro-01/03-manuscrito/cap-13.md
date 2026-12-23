@@ -30,7 +30,7 @@ El rey habló con la reina. La reina tardó en asentir.
 
 La orden le llegó a Mahu al mediodía, en el puesto, por boca de un escriba del visir que no se quitó el trapo de la boca para decirla.
 
-Eran dos cosas. La primera era para las cuadrillas: volver a todas las piedras escritas de la ciudad y del país, y quitar a cincel no ya los nombres, que estaban quitados, sino la palabra misma con que se decía que eran varios. El escriba se la dibujó en el aire: tres astas con su banderín, una junto a otra. Donde hubiera tres, que quedara una o ninguna.
+Eran dos cosas. La primera era para las cuadrillas: volver a las piedras escritas de la ciudad y, donde alcanzaran, a las del país, y quitar a cincel no ya los nombres, que estaban quitados, sino la palabra misma con que se decía que eran varios. El escriba se la dibujó en el aire: tres astas con su banderín, una junto a otra. Donde hubiera tres, que quedara una o ninguna.
 
 La segunda era para los medyay.
 

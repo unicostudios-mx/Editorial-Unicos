@@ -16,7 +16,7 @@ La caja la usó. Su padre no tenía la culpa de la madera. El grano se lo dio a 
 
 —El grano tampoco tiene la culpa —dijo la partera, y lo puso a remojar.
 
-Se quedó en la aldea. No lo decidió: fue a dejar el saco y no halló para qué volver a una casa con una mesa. Dormía en la cocina, junto a las jarras. De día molía hierbas al lado de un viejo de cráneo rapado que había aparecido ahí una noche y al que Ipu llamaba «mi primo el sordo». El primo no era sordo. Molía bien y canturreaba cosas del sur entre dientes.
+Se quedó en la aldea. Fue a dejar el saco y no halló para qué volver a una casa con una mesa. Dormía en la cocina, junto a las jarras. De día molía hierbas al lado de un viejo de cráneo rapado que había aparecido ahí una noche y al que Ipu llamaba «mi primo el sordo». El primo no era sordo. Molía bien y canturreaba cosas del sur entre dientes.
 
 De él supo que no lo habían matado en el embarcadero, y por qué. De Meryt supo lo demás: que al jefe de los medyay lo había mandado llamar el visir, que habían estado gritándole media mañana, que tenía a todos sus hombres río arriba y río abajo buscando a un cervecero, y que él los mandaba a buscar con mucho empeño adonde no estaba.
 
@@ -110,41 +110,37 @@ Ella se abrazó las rodillas. Sin haberlo pensado, empezó a contarle lo de la b
 
 —¿Pueden salir?
 
-—¿A la gorda de la partera le quitaron su barro?
+No contestó. El ojo siguió abierto, sin prisa.
+
+Naya se contestó sola, a tropezones, porque aquel silencio empujaba.
+
+—A la Grande le quitaron su barro. A la de la partera. Se lo llevaron en una bolsa. —Lo estaba viendo: aquel bulto del tamaño de un cuenco, encaramado en el borde, de malas, y a Ipu picando cebolla y hablándole a la jarra como si nada—. Y no se fue. Se sentó en una jarra. Nadie le dio permiso.
+
+—No.
+
+—Se hizo chica. —Miró el terrón—. Usted cabe en medio puño y ella en el borde de una jarra. No es el barro. Es que Ipu le siguió hablando, y ella se fue a donde le hablaban.
 
 —Sí.
 
-—¿Y dónde está?
+—Entonces los de la bóveda podrían. Si alguien los llamara desde otro lado.
 
-—Sentada en una jarra.
+—Tenían un país para eso.
 
-—¿Pidió permiso?
+—El país tiene miedo. Les rompen lo que hallan. Les raspan las paredes. —Se le juntaban las cosas más rápido de lo que podía decirlas—. Pero les hallan lo que abulta. Y lo que tiene nombre. A la Grande nadie le dice el nombre de las paredes. «La Grande, no le digas de otro modo», me regañó la partera. Eso no lo pica una cuadrilla, porque no está en ninguna piedra. Es como le decía la abuela de alguien.
 
-Naya no contestó. Lo estaba viendo: aquel bulto del tamaño de un cuenco, encaramado en el borde, de malas, y a Ipu picando cebolla y hablándole a la jarra como si nada.
+—No van a querer —dijo la voz, sin alzarse—. Hacerse chico duele. Pregúntale a la gorda.
 
-—Se hizo chica —dijo, despacio.
+—La Grande quiso.
 
-—Se mudó. A donde le hablaban de veras. No hace falta más que eso.
+—La Grande nunca tuvo lago.
 
-—Los de abajo no tienen quién les hable.
+Naya se quedó con eso un momento.
 
-—Tenían un país.
+—Algunos querrán. —Lo dijo terca, como corregía un signo—. Yo no puedo bajar a decírselo. No vuelvo ahí. Pero a mí no tienen que oírme. Tienen que oír que los llaman. Una que muele, una que pare. Como el viejo a usted.
 
-—El país tiene miedo. Les rompen lo que hallan. Les raspan las paredes.
+—El viejo lleva cuarenta años. No se le olvida.
 
-—Les hallan lo que abulta. —La voz no se alzó ni se apuró—. Un terrón. Una uña de loza. Tres palabras dichas al moler. ¿Quién registra eso?
-
-—Yo no puedo bajar a decirles que se muden. No vuelvo ahí.
-
-—A ti no tienen que oírte. Tienen que oír que los llaman de otro lado, por el apodo que les decía la abuela de alguien. Eso lo hace una cocinera. No tú. —El ojo la midió—. ¿Tú qué haces?
-
-—Escribo.
-
-—Pues eso.
-
-—La gente no lee. Y si pongo un nombre de los que no se dicen, lo pica la primera cuadrilla.
-
-—No pongas nombres. El mío es que no se dice, y mira. —Hubo algo que en otro habría sido risa—. Y no es para que lean. Es para que tengan hacia dónde voltear.
+—A los demás sí. Con miedo se olvida. —Ahí le faltaba un pedazo, y lo supo. Lo buscó en lo oscuro y no lo halló.
 
 La mecha chisporroteó bajo su mano. Le dolía ya la ceja de verdad, y sintió la gota tibia bajarle al labio.
 
@@ -180,7 +176,7 @@ Se lo dijo. Se lo hizo repetir. Tres palabras caben en cualquier cabeza.
 
 —¿Y eso lo cura?
 
-—No sé. —Era la verdad y no tenía otra—. Es para que tenga hacia dónde voltear.
+—No sé. —Era la verdad y no tenía otra—. Es para que no se le olvide hacia dónde.
 
 Nebamón se había acercado. Miró el tiesto sin tocarlo, moviendo los labios. No sabía leerlo. Se pasó el antebrazo por los ojos y volvió a su mortero.
 
@@ -200,6 +196,6 @@ Volvió a su casa esa noche por la caja de arcilla y por la paleta de su padre. 
 
 Pensó que era el relevo. Los medyay andaban todos en el río.
 
-El hombre se levantó al verla. No traía bastón ni peluca de soldado. Tenía las piernas arqueadas de los que montan desde chicos, y aun a diez pasos olía a caballo y a paja. Naya lo conocía. Lo había visto durante un año, cada tres días, cepillando a los castaños en el patio de la casa del sur.
+El hombre se levantó al verla. No traía bastón ni peluca de soldado. Tenía el andar de los que andan entre caballos desde chicos, y aun a diez pasos olía a caballo y a paja. Naya lo conocía. Lo había visto durante un año, cada tres días, cepillando a los castaños en el patio de la casa del sur.
 
 —Buenas noches —dijo el mozo, con respeto, quitándose de en medio para que ella llegara a su puerta—. El Padre del Dios quiere saber que llegas bien.

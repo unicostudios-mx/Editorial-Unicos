@@ -76,9 +76,9 @@ Porque aquello era escritura. No de la de Egipto, con sus pájaros y sus hombrec
 
 Y uno de los dos estaba mal.
 
-Le faltaba un trazo. Era una cosa mínima, una cuña corta arriba a la izquierda que debía cerrar la figura y que no estaba, o que el pulgar había borrado al alisar. A Naya le molestó como molesta una piedra en la sandalia. Detrás de ella el asirio gemía, el rey cantaba a los peces del río, alguien por fin pedía a voces un médico, y ella tenía los ojos puestos en un hueco del tamaño de una uña.
+Le faltaba un trazo. Era una cosa mínima, una cuña corta arriba a la izquierda que debía cerrar la figura y que no estaba, o que el pulgar había borrado al alisar. A Naya le molestó como molesta un grano de arena en el pan. Detrás de ella el asirio gemía, el rey cantaba a los peces del río, alguien por fin pedía a voces un médico, y ella tenía los ojos puestos en un hueco del tamaño de una uña.
 
-No lo decidió. Eso también lo pensaría después.
+No lo decidió.
 
 Su mano derecha bajó sola al suelo, donde la cerveza derramada había hecho con el polvo de cal una pasta lisa. Con el dedo dibujó el signo. Entero. Rápido, sin dudar en ningún trazo, de arriba abajo y de izquierda a derecha, con la cuña que faltaba puesta en su sitio. Le quedó perfecto. Le quedó como no le había quedado nunca nada en la mesa de su padre.
 

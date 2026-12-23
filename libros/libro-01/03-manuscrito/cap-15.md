@@ -66,6 +66,14 @@ Naya no pudo. Se le fueron las lágrimas y siguió caminando, y oyó a su espald
 
 No sabía cómo se llamaban. Había crecido en una ciudad donde esos nombres no se decían. Sabía solamente que aquellos habían tenido casas más grandes que el palacio, gente que les lavaba la cara cada mañana con agua de su lago, y que ahora estaban en fila, a oscuras, como vasijas.
 
+El que seguía no la miró.
+
+Estaba de pie delante de su caja, armado: un escudo al brazo, una maza en el puño, el cuerpo echado hacia adelante de quien va a dar el paso. No se había apagado como los otros. Se había agriado. Tenía el brillo turbio de la cerveza que se pasó, y un calor seco, de fragua, que a ella le llegó a la mejilla desde tres pasos.
+
+Miraba al fondo de la bóveda, hacia la cosa despierta. No a la lámpara ni al aceite. Aquello no era hambre. Naya había visto esa cara en la fila del grano, en la mujer que cuenta los cuencos que le sirven a la de adelante. Apretaba la maza y no la alzaba. Llevaba quién sabe cuánto sin dar ese paso y sin dejar de estar a punto de darlo.
+
+Ella siguió por en medio, con los ojos al frente.
+
 El de la caja angosta le dio miedo.
 
 No estaba sentado ni echado. Estaba de pie, agarrado con las dos manos a las hojas de su puerta, y se le había empezado a ir el cuello. Lo tenía largo, delgado, de un grosor que no iba a sostener mucho más la cabeza. La panza le había crecido hacia adelante, tirante. La boca todavía era una boca. Pero la tenía fruncida, chica, y la movía sin parar, y los ojos se le fueron detrás de la lámpara, del aceite de la lámpara, con una fijeza que Naya había visto cien veces encima de las mesas del templo.

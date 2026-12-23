@@ -94,7 +94,7 @@ Salieron a la azotea para no hablar delante de él.
 
 —Dime lo del nombre.
 
-Se lo dijo. Hablaba bajo, con pausas para la tos, y ordenado, como lee uno una tablilla que ya copió muchas veces. Que los dos signos no eran rey y cielo. Que en una lengua que ya nadie hablaba se leían juntos, y que juntos eran un hombre que tomó una ciudad del este hacía novecientos años. Que ese hombre estaba en un poema viejo, de los que se aprenden en las escuelas de su oficio, y que su padre se lo había dicho entero la víspera, por primera vez.
+Se lo dijo. Hablaba bajo, con pausas para la tos, y ordenado, como lee uno una tablilla que ya copió muchas veces. Que los dos signos no eran rey y cielo. Que en una lengua que ya nadie hablaba se leían juntos, y que juntos eran un hombre que tomó una ciudad del este hacía novecientos años. Que ese hombre estaba en un poema viejo, de los que las escuelas de su oficio ya habían soltado, y que su padre, que lo tenía de un maestro terco, se lo había dicho entero la víspera, por primera vez.
 
 —¿Y un muerto de hace novecientos años anda sellando bocas?
 
@@ -104,7 +104,9 @@ Se lo dijo. Hablaba bajo, con pausas para la tos, y ordenado, como lee uno una t
 
 —Yo. Delante de usted.
 
-Mahu esperó. Ella siguió. La nodriza del este y el escalón. La risa, cuando supo dónde iba la cuña. Que su padre le había dicho a ese mismo señor, bajando ese mismo escalón, que se sabía el poema entero y que se lo iba a decir a ella. Y el saco: el nudo doble era el de las cuadras de la casa del sur; ella llevaba un año recibiéndolo.
+Mahu esperó. Ella puso lo demás en dos frases, sin adornarlo: un escalón avisado en esa lengua, y su padre diciéndole a ese mismo señor que se sabía el poema y a quién se lo iba a decir.
+
+—Y el saco —dijo—. El nudo doble es el de las cuadras de la casa del sur. Llevo un año recibiéndolo.
 
 —Hay algo más. —Tosió—. Usted contó veintiocho bultos de leña. Debajo de esa nave hay una bóveda. Se baja por una rampa, al fondo, bajo una tapa de tablas. Hay cajas, del alto de una persona, en dos hileras. Él me llevó. Dijo que a apartar tablillas.
 
@@ -118,13 +120,7 @@ Debajo del sol. No en Tebas, no lejos. Debajo. Había estado parado encima, cont
 
 Era verdad. No era todo. Él la había oído mentir una sola vez, hacía un año, y sabía cómo lo hacía: quitaba palabras. Ahora mismo las estaba quitando. La sangre en la pechera, la manera de mirar un nicho vacío, lo que hubiera pasado en esa bóveda para que saliera de ahí con once días de fiebre. Lo apuntó aparte, con lo demás. No le preguntó.
 
-—Ese hombre te dio de comer un año —dijo en cambio—. Le pagó el médico a tu padre.
-
-—Y a usted le sacó mi nombre con buenas maneras, junto a un carro. Me lo contó él mismo.
-
-Mahu no contestó.
-
-—No tengo nada que enseñarle al visir —dijo ella—. Ya lo sé. Una frase de nodriza. Una risa. Un nudo.
+—No tengo nada que enseñarle al visir —dijo ella—. Ya lo sé. Una frase de nodriza y un nudo.
 
 —No. No tienes nada.
 
@@ -132,7 +128,7 @@ Mahu no contestó.
 
 —Yo tengo a un viejo que mañana va a pagar por esto. —Se puso de pie. Le tronó la rodilla—. Atranca. Ruru se queda en tu puerta.
 
-Mandó a Ineni a dormir a su casa. Ineni lo miró un momento más de lo debido, por primera vez en ocho años, y se fue sin preguntar.
+Mandó a Ineni a dormir a su casa. Ineni lo miró un momento más de lo debido, por primera vez en nueve años, y se fue sin preguntar.
 
 Abrió la reja él mismo.
 
@@ -166,6 +162,10 @@ Nebamón no se movió. Se le veía el cráneo, sin peluca, gris bajo la luna.
 
 Mahu vio el rollo abierto sobre el poyo. Doce veces, en tinta roja, la pluma larga en su mango.
 
-La había visto mil veces más. En las fiestas, en la ventana del puente, en lo alto, dándole sombra a la cabeza del rey.
+La pluma la conocía de sobra: en las fiestas, en la ventana del puente, en lo alto, dándole sombra a la cabeza del rey. La muchacha le había dado un escalón y un nudo, y eso no se le lleva a un visir. Un rollo sí. Tinta roja, doce veces, encima de la firma del tesoro.
 
-—El que sostiene el abanico —dijo.
+—Entra ya —dijo—. Que no te agarre el alba afuera.
+
+No volvió al puesto. Esperó la luz en el patio de los almacenes, sentado en el poyo. Meryra salió con el manojo agarrado, lo vio, y se detuvo antes de llegar.
+
+—Ya no lo tengo, jefe —dijo—. Lo mandó recoger ayer tarde el Padre del Dios. Para tenerlo a salvo.

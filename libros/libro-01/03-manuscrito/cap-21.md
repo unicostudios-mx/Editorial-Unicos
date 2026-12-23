@@ -4,9 +4,13 @@
 
 A la segunda crecida después de su padre, Naya dejó de contar los tiestos.
 
-Los había llevado en rayas de carbón en la pared de la cocina, de diez en diez, como Senbi sus bultos. Una noche Ipu se paró delante con el cuchillo de la cebolla en la mano y dijo que una pared con mil rayas también abultaba. La rasparon entre las dos. Ya no hacía falta la cuenta. Hacía mucho que los tiestos no salían solo de su mano.
+Los había llevado en rayas de carbón en la pared de la cocina, de diez en diez, como Senbi sus bultos.
 
-Salían de todas. Eso fue lo que no previó. Ella rayaba veinte en una noche, con el clavo, hasta que el pecho le avisaba; Meryt los repartía por las ocho casas donde lavaba, y los barqueros a los que Ipu había sacado al mundo los llevaban río arriba metidos en el pan. Pero las palabras corrían más que el barro. Tres palabras caben en cualquier cabeza. La gente las oía, agarraba un pedazo de jarra y copiaba las marcas del tiesto de la vecina, sin saber de qué lado empezaban.
+Luego fue lo de Kha, el yesero de la segunda calle. Había copiado el suyo en una tapa de tinaja, grande, para que su mujer lo viera desde la estera, y lo tenía recargado en la pared del cuarto. Se lo hallaron en un registro. Los hombres del visir lo sacaron a la calle, le dieron cuarenta varas en las plantas de los pies delante de sus hijos y lo apuntaron en la lista de la piedra. Volvió a las cinco lunas, con manos de cargador; no pudo enyesar más. Desde entonces Naya no entregaba un tiesto sin decir lo mismo: que cupiera en el puño, y el puño en el delantal.
+
+Esa noche Ipu se paró delante de las rayas con el cuchillo de la cebolla en la mano y dijo que una pared con mil rayas también abultaba. La rasparon entre las dos. Ya no hacía falta la cuenta. Hacía mucho que los tiestos no salían solo de su mano.
+
+Salían de todas. No lo previó. Ella rayaba veinte en una noche, con el clavo, hasta que el pecho le avisaba; Meryt los repartía por las ocho casas donde lavaba, y los barqueros a los que Ipu había sacado al mundo los llevaban río arriba metidos en el pan. Pero las palabras corrían más que el barro. La gente las oía, agarraba un pedazo de jarra y copiaba las marcas del tiesto de la vecina, sin saber de qué lado empezaban.
 
 Les quedaban chuecas. A algunas les sobraban cuñas y a otras les faltaba la mitad.
 
@@ -29,6 +33,10 @@ Nebamón molía. Seguía siendo el primo sordo de la partera, y con tres años d
 —El último que le lavó la cara, antes de coserlo en la estera. Era primo mío. Le dijo al oído «aquí espérame». Lo mataron en el camino.
 
 Naya rayó. *El de Lejos. Mira.* Dejó el hueco del tercer nombre.
+
+—¿Y el de la maza? El que se fue detrás de los soldados.
+
+—Ese ya no tiene apodo —dijo Ipu desde la tabla—. A los que se ponen así mi abuela les decía celosos. No se les llama. Se les deja pasar.
 
 —¿Y a quién se lo doy? ¿Quién tiene más hijos sin padre en esta tierra?
 
@@ -88,7 +96,7 @@ En el altar, el rey había bajado los brazos antes de terminar. Los servidores l
 
 Miró hasta que la sacaron.
 
-La clase era por la tarde. El príncipe ya no escribía «caballo». Había cumplido nueve, le habían cambiado el bastoncito de ébano por uno más largo, con puño de marfil, y escribía cartas. Esa tarde le escribió una al rey de Babilonia: le decía que era su hermano y que le mandara un león, vivo, que oro ya tenía.
+La clase era por la tarde. El príncipe ya no escribía «caballo». Había cumplido diez, le habían cambiado el bastoncito de ébano por uno más largo, con puño de marfil, y escribía cartas. Esa tarde le escribió una al rey de Babilonia: le decía que era su hermano y que le mandara un león, vivo, que oro ya tenía.
 
 —Te sobra una cuña en «hermano» —dijo Naya.
 
@@ -98,9 +106,9 @@ La clase era por la tarde. El príncipe ya no escribía «caballo». Había cump
 
 El niño lo pensó. Dijo que entonces le mandara las dos cosas. Naya se rio, y la risa se le fue en tos, y tuvo que volver la cara hacia el jardín con el trapo en la boca. Cuando se enderezó, el niño le estaba ofreciendo su cuenco de agua con las dos manos, muy serio. Había crecido viendo toser a su padre.
 
-Hori trajo el carro al patio. Tenía dieciséis años y la voz hecha. Le habían salido espaldas de mozo y unas manos que los castaños obedecían sin que las alzara; comía tres veces, dormía junto a la cuadra, y cada vez que ella cruzaba el portón levantaba el puño cerrado, con las muelas de fuera. Naya le contestaba igual. Se lo debía a Ay. Eso seguía siendo lo peor, después de tres años: la lista de lo que le debía.
+Hori trajo el carro al patio. Tenía dieciséis años y la voz hecha. Le habían salido espaldas de mozo y unas manos que los castaños obedecían sin que las alzara; comía tres veces, dormía junto a la cuadra, y cada vez que ella cruzaba el portón levantaba el puño cerrado, con las muelas de fuera. Naya le contestaba igual. Se lo debía a Ay. Eso no acababa de asentársele, después de tres años: la lista de lo que le debía.
 
-—Hoy bajamos —dijo Ay, acomodándose en el carro con su quejido—. Llevo una luna sin hacer cuentas.
+—Hoy bajamos —dijo Ay, acomodándose en el carro—. Llevo una luna sin hacer cuentas.
 
 Bajaban cada luna. Él lo llamaba tasar.
 
@@ -116,21 +124,27 @@ Llevaba la tablilla de cuentas en la rodilla y la caña detrás de la oreja. En 
 
 Naya miró.
 
-Hacía tres años, ahí había un alto de espaldas, color de polvo, quieto como un perro sin dueño. La luna pasada había vuelto el pico hacia la rampa. Esta vez, encima de la caja no había más que el hueco: tibio todavía, como una estera de la que alguien acaba de levantarse.
+Hacía tres años, ahí había un alto de espaldas, color de polvo, quieto como un perro sin dueño. La luna pasada había vuelto el pico hacia la rampa. Ahora estaba de pie.
 
-Meryt había ido al norte hacía nueve días. Los muchachos de la piedra copiaban rápido.
+De pie sobre su caja, con la cabeza ladeada, oyendo algo que no venía del arpa. Naya no lo oía. Veía que él sí: se le alisaban las plumas del cuello, una por una. Meryt había ido al norte hacía nueve días. Los muchachos de la piedra copiaban rápido.
 
-—Habitada —dijo.
+—¿Cómo está? —preguntó Ay. Tenía la caña sobre el renglón y los ojos en los de ella.
+
+El alto bajó de la caja. Pisó el suelo y no pesó. Era más bajo que un momento antes. Pasó entre la lámpara y Ay, a un palmo del manto, y la llama no se movió. Naya dejó los ojos donde estaban: un poco arriba de la caja, un poco a la izquierda, sobre nada. Le ardían de las ganas de volverlos. Lo sintió cruzar a su espalda hacia la rampa, cada paso más chico que el anterior, y luego un roce de plumas que subía y se iba hacia el norte.
+
+—Habitada —dijo. La voz le salió casi bien.
 
 Ay apuntó.
 
-—¿Cómo está?
+—¿Y cómo está?
 
 —Mejor. Ya voltea.
 
 —Eso es el incienso —dijo él, satisfecho, y pasó a la siguiente.
 
-Fue así con todas. La de la hembra ancha, la del vaho de establo, llevaba vacía desde antes de la cosecha: Naya la había vuelto a ver en el corral de Renut, del tamaño de una ternera de días, echada junto a la cabra, mientras la niña de Renut le jalaba una oreja que no podía agarrar. «Habitada. Tranquila.» La caja angosta estaba vacía de otra manera. Al del cuello no lo había llamado nadie. Una mañana no estaba, y ella creyó reconocerlo después sobre una mesa del Gran Templo, con una oca entre las manos, empujándola contra una boca que ya era un punto. A ese no pudo hacerle nada. Se lo había dicho al Oculto y el Oculto había contestado que comía por diez.
+Encima de la séptima quedaba el hueco, tibio todavía. Naya pasó a su lado sin respirar.
+
+Fue así con todas. La de la hembra ancha, la del vaho de establo, llevaba vacía desde antes de la cosecha: Naya la había vuelto a ver en el corral de Renut, del tamaño de una ternera de días, echada junto a la cabra, mientras la niña de Renut le jalaba una oreja que no podía agarrar. «Habitada. Tranquila.» La del armado estaba vacía y fría. A ese sí lo llamaron: la viuda de un arquero, desde un fogón de la orilla, con su tiesto. No quiso hacerse chico. Naya lo había visto una vez después, en el embarcadero, de su tamaño, parado en la proa de una barca de soldados del norte, con la maza por fin en alto y aquella misma cara vuelta hacia los de la barca de junto. «Habitada. Inquieta.» La caja angosta estaba vacía de otra manera. Al del cuello no lo había llamado nadie. Una mañana no estaba, y ella creyó reconocerlo después sobre una mesa del Gran Templo, con una oca entre las manos, empujándola contra una boca que ya era un punto. A ese no pudo hacerle nada. Se lo había dicho al Oculto y el Oculto había contestado que comía por diez.
 
 —Habitada —dijo—. Necesita que le canten más cerca.
 
@@ -146,7 +160,7 @@ La Señora de Nínive estaba donde siempre, de pie sobre su león tallado, con l
 
 Naya no movió la cara.
 
-—A todos esos los enseñaste a caber en una mano —siguió la mujer—. A mí ni me lo propongas. Vine en carro, con cantoras. En carro me voy.
+—A todos esos los enseñaste a caber en una mano —siguió la mujer—. Menos al de la maza, que prefirió irse a pelear por las sobras. A mí ni me lo propongas. Vine en carro, con cantoras. En carro me voy.
 
 —Habitada —dijo Naya, en la lengua de Egipto.
 
@@ -158,7 +172,7 @@ Era la primera verdad de la tarde. Ay se rio, bajito.
 
 —Dile que es lo único que sé hacer.
 
-Volvieron hacia la rampa. Naya iba haciendo su propia cuenta, la que no estaba en ninguna tablilla. Veintiocho cajas. Una mujer de pie y veintisiete huecos, unos fríos y otros tibios. Él caminaba delante, rozando la madera con los nudillos, contento, y ella sintió por un momento, viéndole la nuca gris, algo que no quiso mirar de cerca.
+Volvieron hacia la rampa. Naya iba haciendo su propia cuenta, la que no estaba en ninguna tablilla. Veintiocho cajas. Una mujer de pie y veintisiete huecos, unos fríos y otros tibios. Él caminaba delante, rozando la madera con los nudillos, contento, y ella sintió por un momento, viéndole la nuca rapada, algo que no quiso mirar de cerca.
 
 Al pie de la rampa, donde antes estaban los cestos de tablillas, había un bulto cubierto con un lienzo.
 
@@ -166,8 +180,12 @@ Ay dejó la lámpara en el suelo. Tiró del lienzo con cuidado, como se destapa 
 
 Era una caja. Alta como las otras, con su puerta de dos hojas, su cuerda y su sello. La madera era cedro claro. Naya sintió antes que nada el olor: resina fresca, y debajo, tenue, la cola que hierven los carpinteros.
 
-—Esta no viene de Tebas —dijo Ay—. Viene de mi tierra. La tuvo un primo mío en un granero, debajo de la paja, desde que cerraron las casas. Su mujer le hablaba todas las noches. —Le puso la palma encima, y luego la quitó, como quien se acuerda de que no sirve de nada—. Llegó anoche. No la he apuntado.
+Miró. De frente, y luego de lado. No había hueco tibio ni hueco frío. No había nada, ni el clavo en la ceja: era una artesa nueva, una cosa que no había sido nunca de nadie.
+
+—Esta no viene de Tebas —dijo Ay—. Viene de mi tierra. La tuvo un primo mío en un granero, debajo de la paja, desde que cerraron las casas. Su mujer le hablaba todas las noches. —Le puso la palma encima, y luego la quitó—. Llegó anoche. No la he apuntado.
 
 Sacó la caña de detrás de la oreja. La miraba a ella, a la cara, con la lámpara entre los dos.
+
+Naya abrió la boca y no tenía qué poner en ella. Para una caja así no había aprendido ninguna cara.
 
 —Dime qué ves.

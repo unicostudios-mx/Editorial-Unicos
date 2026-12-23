@@ -4,7 +4,7 @@ Mil ciento cuarenta.
 
 Mahu se detuvo ahí porque se le acabó la hilera, no porque se acabaran. Se limpió el sudor de los ojos con el antebrazo y miró hacia atrás, a lo que llevaba contado, y luego hacia adelante.
 
-Estaban más allá de las tumbas de los grandes, donde el farallón se abre en una hondonada que no se ve desde el río. Eran hoyos. No hondos: lo que cava un hombre cansado en media mañana. Encima de cada uno, cuatro o cinco piedras para los chacales, y a veces un palo. Ningún nombre. Los habían hecho en filas al principio, cuando alguien todavía se tomaba el trabajo, y Mahu había podido contar por hileras de veinte. De la mitad en adelante ya no había filas. Estaban donde habían cabido.
+Estaban más allá de las tumbas de los grandes, donde el farallón se abre en una hondonada que no se ve desde el río. Eran hoyos. No hondos: lo que cava un hombre cansado en media mañana. Encima de cada uno, cuatro o cinco piedras para los chacales, y a veces un palo. En muchos había dos, y en algunos tres, puestos uno encima del otro. Ningún nombre. Los habían hecho en filas al principio, cuando alguien todavía se tomaba el trabajo, y Mahu había podido contar por hileras de veinte. De la mitad en adelante ya no había filas. Estaban donde habían cabido.
 
 Los más viejos tenían las piedras hundidas y arena encima. Los nuevos se conocían por el color.
 
@@ -30,13 +30,9 @@ La estera se había abierto por una orilla. Asomaba un brazo delgado, con el pol
 
 Mahu se agachó. No tocó. En el canto del tiesto había rayas, hechas con un clavo, de las que él había visto una vez en un trapo durante cinco días seguidos y luego en la boca de un ciego. Estas no decían lo mismo. No sabía qué decían. Sabía de qué mano habían salido las primeras, y sabía que hacía tres años que las veía en los puños de las lavanderas, de los aguadores, de la mitad de sus propios hombres, y que no había detenido a nadie.
 
-Eso también estaba en el aparte.
-
 Se quedó hasta que pusieron las piedras. Luego terminó de contar.
 
 De regreso pasó junto al corral. Humo de boñiga, espino, una sola puerta. Por encima del muro llegaba el ruido de siempre, el de muchos que no hablan. Contra la pared de afuera seguía la enramada de palma. Había nueve acostados.
-
-Y parado en la barda, al sol, había un gavilán. Mahu lo miró porque miraba todo. El pájaro no se movió. Tenía la cabeza vuelta hacia adentro del corral, fija, como la tiene un perro delante de una puerta.
 
 Esa noche no cenó. Se sentó en el banco del puesto, desató la bolsa del cinto y puso lo que había dentro sobre la mesa, como cada vez que no hallaba el sueño. Veintitrés uñas de loza azul. Una hembra de río de barro, del tamaño de un pan, con la panza gastada.
 
@@ -62,7 +58,7 @@ Contó ochocientos pasos hasta el primer pozo. Se dio de plazo las casas de los 
 
 Nunca en doce años le había hablado. No se le habla. El muchacho de las riendas volvió la cabeza con los ojos muy abiertos. Ineni, del otro lado del carro, perdió el paso.
 
-El rey tardó. Bajó la cara despacio, como quien vuelve de lejos, y lo buscó. Tenía los ojos largos y húmedos. Lo halló.
+El rey tardó. Bajó la cara despacio y lo buscó. Tenía los ojos largos y húmedos. Lo halló.
 
 —Mahu —dijo.
 
@@ -70,7 +66,7 @@ Sabía su nombre. Mahu no había pensado en eso y por poco se le va lo que traí
 
 —Señor, en el norte. Detrás del farallón, donde no se ve. Los muchachos que sacan la piedra de su casa. Los conté ayer. —Lo llevaba ordenado desde el primer pájaro, de corrido—. Mil cuatrocientos doce, señor. En hoyos. Y siguen. Uno de doce años, ayer, con el canasto.
 
-El rey lo escuchaba. Eso fue lo que lo engañó: que lo escuchaba, con toda la cara, con una atención que Mahu no le había visto ponerle a nadie.
+El rey lo escuchaba. Lo engañó eso: que lo escuchaba, con toda la cara, con una atención que Mahu no le había visto ponerle a nadie.
 
 —Los muchachos —dijo el rey.
 
@@ -94,7 +90,7 @@ El rey frenó antes del puente, o frenó el muchacho. Los quince se detuvieron. 
 
 Mahu levantó la cara. Un momento nada más, como cada mañana de su vida en esa ciudad.
 
-Daba en el carro, en los caballos, en las cabezas de sus hombres. Daba, allá, detrás del farallón, en una hondonada con piedras de cinco en cinco. El rey tenía razón en eso: no escogía. Les llegaba igual. A los de los hoyos y al gavilán de la barda y a él, que traía en la bolsa una hembra de barro que había apuntado rota.
+Daba en el carro, en los caballos, en las cabezas de sus hombres. Daba, allá, detrás del farallón, en una hondonada con piedras de cinco en cinco. El rey tenía razón en eso: no escogía. Les llegaba igual. A los de los hoyos y a él, que traía en la bolsa una hembra de barro que había apuntado rota.
 
 Lo que salía por ahí no le había pedido a nadie que acarreara piedra. Eso lo pidió otro, y otros lo firmaron, y él cuidó la puerta.
 
@@ -104,7 +100,7 @@ No se le había quitado nada. Lo buscó, como se busca un diente con la lengua d
 
 —Ineni —dijo—. Te quedas con ellos.
 
-Ineni lo miró. Tenía doce años de no preguntar y se le notaba el esfuerzo.
+Ineni lo miró. Se le notaba el esfuerzo.
 
 —¿Jefe?
 

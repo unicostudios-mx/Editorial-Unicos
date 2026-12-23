@@ -16,7 +16,15 @@ Naya se lo sopló a su padre en hurrita, su padre lo dijo en la lengua de las cu
 
 No lo había oído bien. Estaba mirando al último de la fila.
 
-Hacía un año que la nariz no le sangraba más que una gota. Había aprendido: de lado, nunca de frente; las hilas amargas en el cinto; no cruzar por delante del Gran Templo. Desde la mañana de los collares no había vuelto a alzar la vista hacia ningún altar. Aquella vez no contestó. Se le fue la sangre, se le doblaron las piernas, y su padre la sacó de la fila explicándoles a todos que era el sol. La pregunta se le había quedado adentro como una espina que la carne acaba por envolver. Tenía diecinueve años, iba cada tres días a enseñarle cuñas a un príncipe, y casi había conseguido vivir como si no viera.
+Hacía un año que la nariz no le sangraba más que una gota. Había aprendido: de lado, nunca de frente; las hilas amargas en el cinto; no cruzar por delante del Gran Templo. Desde la mañana de los collares no había vuelto a alzar la vista hacia ningún altar.
+
+Aquella mañana la tenía entera. La pregunta le llegó mansa, por encima de las pelucas, y ella tuvo la respuesta en la boca. Era corta: no. No venía a pedirle nada; venía cargando un estuche. La tuvo contra los dientes lo que tarda una gota en caer de la barbilla al lino. Y pensó en lo que venía después de contestar. Aquello ya la había notado; si le hablaba, la iba a conocer. Al que contesta se le vuelve a preguntar. Su padre estaba a un palmo, oliendo la sangre, y los guardias de la reina a veinte pasos.
+
+Cerró la boca. Bajó los ojos porque quiso, la única vez en toda la mañana, y entonces sí se le fueron las piernas. Su padre la sacó de la fila agarrada del codo, explicando a derecha e izquierda que era el sol, que a la muchacha el sol le hacía eso desde chica. Ella iba mirando el suelo. Hasta la esquina del puente sintió en la nuca aquel calor de muro, que esperaba todavía.
+
+Las primeras lunas buscó a su señora. Le preguntó por ella a Henut dos veces, envuelto en otra cosa, y Henut, que venía cada cuatro días por lo que el policía hubiera contado, pesó su lino, cobró su informe y no oyó la pregunta. La camarera vieja ya no se tapó los oídos: cambió de acera. Al Maru-Atón le habían puesto en la puerta el nombre de la hija mayor del rey, y guardias nuevos que no la conocían. Una tarde se quedó frente a ese muro hasta que uno le preguntó qué vendía. No volvió. No se le olvidó. Se le acabaron las paredes donde tocar, y lo supo, y lo dejó.
+
+Tenía diecinueve años, iba cada tres días a enseñarle cuñas a un príncipe, y casi había conseguido vivir como si no viera.
 
 Lo que había debajo del último marinero no era de lo que ella conocía.
 
@@ -42,7 +50,9 @@ El rey cantó más. Dobló las cargas de las mesas. Los servidores del templo ca
 
 Ella aprendió a saber. No quería. Pasaba por una puerta marcada con cal y, si el suelo de adentro era suelo, el enfermo se levantaba. Si por el umbral salía aquel calor sin calor, a la tarde siguiente había un bulto envuelto en estera camino del farallón. No se equivocó ni una vez. No se lo dijo a nadie, porque no servía para nada: no había a quién avisar ni de qué.
 
-En la azotea, de noche, su padre recitaba para los dos. Había tomado la costumbre desde el año anterior. Llegaba hasta el hoyo, se callaba, y ella ponía los seis versos sin que ninguno comentara nada. Después él seguía un trecho y volvía a perderse. Decía que era como buscar una sandalia a oscuras: sabía que estaba en el cuarto.
+En la azotea, de noche, su padre recitaba para los dos. Había tomado la costumbre desde el año anterior. Llegaba hasta el hoyo, se callaba, y ella ponía los seis versos sin que ninguno comentara nada. Después él seguía un trecho y volvía a perderse. Decía que era como buscar una sandalia a oscuras: sabía que estaba en el cuarto. La noche del marinero llegó dos versos más allá que la vez anterior, hasta donde la mujer del poema deja de contar lo que le quitaron y empieza a pedir. Ahí se le fue.
+
+—Mañana sale otro —dijo, contento.
 
 Meryt llegó una tarde con el cesto vacío y la cara gris.
 
@@ -142,4 +152,4 @@ Al día siguiente tocaba clase. Naya cruzó la ciudad con los ojos ardiendo, peg
 
 Naya esperó.
 
-—Es la segunda —dijo Tey—. Meketatón. Tiene fiebre desde anoche.
+—Es la segunda —dijo Tey—. Meketatón. Tiene fiebre desde anoche. —Bajó la voz—. Y allá no preguntan qué se le da. Preguntan quién, en el horizonte del rey, sigue dándole de comer a otros. Lo oí dos veces antes de llegar a la cama de la niña.

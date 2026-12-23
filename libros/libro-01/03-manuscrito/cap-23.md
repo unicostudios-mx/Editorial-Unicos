@@ -10,11 +10,11 @@ Miró arriba de la caja y un poco a la izquierda. Le tembló una aleta de la nar
 
 —Habitada. Viene cansada del camino. Que le pongan agua.
 
-Ay apuntó. Le dio las gracias. La subió al carro, mandó a Hori que la llevara despacio por los baches, y se quedó en el patio de los almacenes hasta que dejó de oírse la rueda.
+Ay movió la caña sobre la tablilla sin tocar el barro. Le dio las gracias. La subió al carro, mandó a Hori que la llevara despacio por los baches, y se quedó en el patio de los almacenes hasta que dejó de oírse la rueda.
 
 Después bajó otra vez, solo, y se sentó en la caja chica, la acostada, que era su sitio.
 
-No le dio rabia. Llevaba tres días esperándola, a la rabia, como se espera un dolor de muelas que avisó, y no llegaba. Lo que le había dado en el patio fue risa. Una sola, corta, por la nariz. Le había puesto agua a un saco de serrín. Durante tres años le había puesto incienso del bueno, flores, un arpista de Ajmín con casa y comida, a lo que ella le fuera señalando con esos ojos tan bien enseñados. Le había corregido la letra a los dieciocho años y luego le había llevado las cuentas chuecas hasta los veintidós, renglón por renglón, y él, que detectaba un tejo de oro de menos en una hornada de cien, no había visto nada.
+No le dio rabia. Llevaba tres días esperándola, a la rabia, como se espera un dolor de muelas que avisó, y no llegaba. Lo que le había dado en el patio fue risa. Una sola, corta, por la nariz. Le había puesto agua a un saco de serrín. Durante tres años le había puesto incienso del bueno, flores, un arpista de Ajmín con casa y comida, a lo que ella le fuera señalando con esos ojos tan bien enseñados. Le había corregido la letra a los dieciocho años y luego le había llevado las cuentas chuecas hasta los veintitrés, renglón por renglón, y él, que detectaba un tejo de oro de menos en una hornada de cien, no había visto nada.
 
 Era buena. Siempre había sido mejor que él en lo suyo. En Ur también.
 
@@ -40,13 +40,15 @@ Preguntó con maña, que era lo suyo. Media cuadra traía uno. Las lavanderas. L
 
 Ahí sí se sentó a pensar.
 
+Tres años, y media cuadra suya. Se lo apuntó con su risa corta: tenía mozos en todas las cervecerías para saber quién juntaba gente, y un tiesto no junta a nadie. Llevaba dos vidas mirando hacia arriba, a los rapados, a la reina, a los cuartos del fondo. Nunca se le ocurrió mirarle el puño al que le cepillaba los caballos.
+
 No era un robo. Eso lo entendió enseguida, y le molestó más que si lo fuera. Ella no le estaba quitando nada de las cajas: estaba regalando en la calle lo mismo que él guardaba para vender. Tres palabras y un tiesto. Sin casa grande, sin hombre rapado, sin nadie que llevara el recado. Un país que aprende a rezar en el puño no va a pagar un trono por que le devuelvan un cuarto del fondo.
 
 Mal negocio, para el que vende cuartos del fondo.
 
 En Ur ya se lo había hecho, a su modo. Él tenía las lanzas, los graneros, la puerta del canal. Ella tenía una pieza que cualquier niño se aprendía en dos tardes.
 
-Guardó el tiesto. Subió la rampa agarrado a la pared.
+Guardó el tiesto. Le mandó al mudo de las lámparas sacar esa misma noche la caja del serrín y echarla a un horno; no había llegado a apuntarla. Subió la rampa agarrado a la pared.
 
 La otra que regalaba era su propia hija de leche, y a esa la fue a ver de día.
 
@@ -84,13 +86,13 @@ Era lo que él mismo le había dicho a otra muchacha, casi con las mismas palabr
 
 No había subido la voz. Tenía las manos quietas en los brazos de la silla.
 
-Ay la miró. Llevaba cinco años haciéndose una pregunta delante de ella y nunca se la había hecho en voz alta: cuánto sabía. Había una cuerda cortada en la última caja, la del león. La encontró así una noche, unos meses antes de la recepción, y no la repuso para acordarse. Por esos días la de Mitanni, la que gritaba todo, dejó de aparecer, y a su nombre le pasaron el cincel en veinte paredes por orden de esta misma mujer. Ay había sacado la cuenta más cómoda: que su niña había visto un peligro para él y lo había quitado de en medio, callada, como se le quita una piedra del camino a un padre que ya no ve bien.
+Ay la miró. Llevaba cinco años haciéndose una pregunta delante de ella y nunca se la había hecho en voz alta: cuánto sabía. Había una cuerda cortada en la última caja, la del león. La encontró así una noche, unos meses antes de la recepción, y no la repuso para acordarse. Al hombre de las llaves lo sacaron del río esa luna; de eso se había ocupado él, y el hombre se fue sin decir a quién le había abierto. Por esos días la de Mitanni, la que gritaba todo, dejó de aparecer, y a su nombre le pasaron el cincel en veinte paredes por orden de esta misma mujer. Ay había sacado la cuenta más cómoda: que su niña había visto un peligro para él y lo había quitado de en medio, callada, como se le quita una piedra del camino a un padre que ya no ve bien.
 
 Era una cuenta que salía entera. Ahora sabía qué clase de cuentas le salían enteras.
 
 —Tú dime qué quieres que haga —dijo— y lo hago.
 
-—Que descanses. —La reina se levantó entonces, y le puso un momento la mano en la cabeza gris, como él se la había puesto a ella mil veces—. Has cargado mucho. Deja que lo demás lo cargue yo.
+—Que descanses. —La reina se levantó entonces, y le puso un momento la mano en la cabeza, como él se la había puesto a ella mil veces—. Has cargado mucho. Deja que lo demás lo cargue yo.
 
 Salió de ahí con la bendición y sin el negocio.
 
@@ -104,7 +106,7 @@ Tenía una carta, llegada del norte hacía cuatro días: el general le mandaba d
 
 Tenía el oro de doce hornadas, que no figuraba en ningún rollo desde que el rollo de Userhat dormía en su cofre.
 
-Tenía al niño. Nueve años, un pie malo, la única cabeza de varón en una casa llena de hijas. Una reina puede firmar junto a un rey; cuando el rey se acaba, las Dos Tierras quieren ver a alguien con trenza de lado subir a esa ventana. El que tenga al niño esa noche tiene la ventana.
+Tenía al niño. Diez años, un pie malo, la única cabeza de varón en una casa llena de hijas. Una reina puede firmar junto a un rey; cuando el rey se acaba, las Dos Tierras quieren ver a alguien con trenza de lado subir a esa ventana. El que tenga al niño esa noche tiene la ventana.
 
 Y tenía una sola manera de saber qué había en sus cajas, que era la misma de siempre, solo que ahora había que cobrarla.
 
@@ -118,7 +120,7 @@ Tey lo esperaba en el portón, con el chal en los hombros a pesar del calor. La 
 
 —Vino la que lava en palacio —dijo—. Esta mañana no pudo subir al carro. Lo cargaron. Dice que echó sangre en el lienzo, mucha, y que la reina mandó cerrar las puertas del templo chico para que nadie lo viera bajar.
 
-Ay bajó del carro con su quejido. Le temblaba la rodilla y no era de pena.
+Ay bajó del carro. Le temblaba la rodilla y no era de pena.
 
 —¿Dónde está el príncipe?
 

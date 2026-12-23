@@ -14,7 +14,7 @@ En la esquina de abajo, aparte, puso el primer signo otra vez, solo. Con su cuñ
 
 La dejó a secar en el brazo de la silla grande, donde a él le gustaba apoyar el codo.
 
-Ay entró cuando el niño iba por su tercer caballo. Traía todavía la pelusa gris del duelo. Dijo «buenas tardes», le preguntó a ella si había comido, le revolvió al niño la trenza, y fue a sentarse con su quejido de costumbre.
+Ay entró cuando el niño iba por su tercer caballo. Traía todavía la pelusa gris del duelo. Dijo «buenas tardes», le preguntó a ella si había comido, le revolvió al niño la trenza, y fue a sentarse.
 
 Vio la tablilla antes de apoyar el codo.
 
@@ -146,7 +146,7 @@ Del lado de las cuadras llegó una risa. No era la del príncipe. Era más grues
 
 Naya se puso de pie sin darse cuenta.
 
-Por el sendero de los sicomoros venía el potro castaño, y lo traía del cabestro un muchacho flaco, rapado, con una túnica limpia que le quedaba grande. El príncipe iba montado, agarrado a la crin. Tey caminaba al lado, con una mano en la espalda del niño. El muchacho del cabestro volteó hacia la sala, la vio en la puerta y levantó el puño. Lo tenía cerrado sobre algo.
+Por el sendero de los sicomoros venía un carro chico, al paso, con el potro castaño enganchado, y lo traía del cabestro un muchacho flaco, rapado, con una túnica limpia que le quedaba grande. El príncipe iba arriba, agarrado al barandal. Tey caminaba al lado, con una mano en la espalda del niño. El muchacho del cabestro volteó hacia la sala, la vio en la puerta y levantó el puño. Lo tenía cerrado sobre algo.
 
 —Hori, hijo de Bak —dijo Ay a su espalda. Se había levantado también, con el quejido—. Me lo pediste hace un año y te fallé; perdona la tardanza. Lo saqué del norte antier. Sabe de burros, y con los caballos aprende rápido.
 

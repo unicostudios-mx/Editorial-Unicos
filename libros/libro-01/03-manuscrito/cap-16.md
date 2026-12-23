@@ -14,13 +14,13 @@ Era su nombre. El de entonces.
 
 Salió al jardín. Tuvo que sentarse en el borde del estanque, entre las ranas, con el rollo en las rodillas. Le temblaban las manos, y se las miró con curiosidad, porque hacía años que no le temblaban por nada.
 
-Novecientos años. En todo ese tiempo nadie se lo había dicho a la cara. Lo habían cantado, lo habían copiado en las escuelas, lo habían escrito chueco diez mil niños con la vara encima. Pero dicho así, por esa boca, con ese desprecio tan bien educado, solo una vez antes: en un patio, delante de sus hombres.
+Novecientos años. En todo ese tiempo nadie se lo había dicho a la cara. Lo habían cantado, lo habían copiado en las escuelas mientras las escuelas quisieron, lo habían escrito chueco diez mil niños con la vara encima, y luego lo fueron soltando. Pero dicho así, por esa boca, con ese desprecio tan bien educado, solo una vez antes: en un patio, delante de sus hombres.
 
 No le dio rabia. Eso fue lo que más le extrañó. Le dio algo parecido a lo que siente un hombre que vuelve a su pueblo y lo saluda por su apodo el único que queda vivo.
 
 Se estuvo ahí hasta que se le aquietaron las manos. Luego hizo cuentas.
 
-Ya no había duda, y la duda había sido lo más caro de mantener. Era ella. Veía. En la bóveda se lo había dado todo sin querer, como da un potro la mano que le duele: un respingo en la séptima caja de la derecha, cuando él la tocó. Lágrimas tres cajas después. La mano en la boca frente a la angosta. Y en la última, la del norte, había hablado en voz alta, en la lengua vieja, con alguien que estaba más arriba que él.
+Ya no había duda, y la duda le había costado más que los caballos. Era ella. Veía. Había pedido bajar ella misma, además, con la boca seca, creyendo que lo llevaba a él del cabestro; Ay tenía el favor preparado desde que empezaron los registros y no llegó a pedirlo. En la bóveda se lo había dado todo sin querer, como da un potro la mano que le duele: un respingo en la séptima caja de la derecha, cuando él la tocó. Lágrimas tres cajas después. La mano en la boca frente a la angosta. Y en la última, la del norte, había hablado en voz alta, en la lengua vieja, con alguien que estaba más arriba que él.
 
 Cuatro cajas de veintiocho. De las otras no sabía nada: había pasado seis con los ojos en el suelo, la muy terca, y él no podía distinguir si frenaba ante las llenas o ante las vacías, si lloraba por lo que había o por lo que faltaba. Le había leído los ojos y le faltaba la lengua. Para eso la necesitaba despierta, entera y de su lado.
 
@@ -54,7 +54,7 @@ Al sexto día Ay lo acompañó al carro. Lo llevaba del brazo por el corredor co
 
 —¿Qué hombre?
 
-—Uno al que la sacerdotisa le desea de todo. Tiene un nombre de dos palabras que a mi maestro le daba mucha risa; decía que era el más maldecido de todas las escuelas, porque no había niño de Babilonia a Nínive que no lo hubiera escrito cien veces. —Sonrió hacia donde creía que estaba Ay—. Me faltan diez versos para el final. Cuando ella despierte se la voy a decir completa. Será la primera vez que alguien en mi casa oye una cosa entera.
+—Uno al que la sacerdotisa le desea de todo. Tiene un nombre de dos palabras que a mi maestro le daba mucha risa; decía que en otro tiempo fue el más maldecido de todas las escuelas, cuando no había niño de Babilonia a Nínive que no lo escribiera cien veces, y que ahora quedaban él y una tablilla rajada. —Sonrió hacia donde creía que estaba Ay—. Me faltan diez versos para el final. Cuando ella despierte se la voy a decir completa. Será la primera vez que alguien en mi casa oye una cosa entera.
 
 Ay lo ayudó a subir al carro. Le acomodó la paleta en el hombro.
 
@@ -62,7 +62,7 @@ Ay lo ayudó a subir al carro. Le acomodó la paleta en el hombro.
 
 Se quedó en el patio hasta que dejó de oírse la rueda. Era un buen hombre. Llevaba doce años poniéndole a las cartas de los reyes del norte una gracia que no tenían, y Ay iba a echarlo de menos cada vez que leyera una traducida por otro.
 
-Pero el viejo no iba a darle un poema. Iba a darle el nombre con todo lo que ella le había colgado: los espinos, el cuchillo, la ciudad que lo escupe. Se lo iba a dar en la azotea, de noche, con cariño, y la muchacha bajaría de esa azotea odiándolo con novecientos años de ventaja. Ay conocía esa pieza. No dejaba sitio para una conversación.
+Pero el viejo no iba a darle un poema. Iba a darle el nombre con todo lo que ella le había colgado: los espinos, el cuchillo, la ciudad maldita por su culpa. Se lo iba a dar en la azotea, de noche, con cariño, y la muchacha bajaría de esa azotea odiándolo con novecientos años de ventaja. Ay conocía esa pieza. No dejaba sitio para una conversación.
 
 El nombre tenía que dárselo él. En su sala, con pan y con cerveza, cuando ella hubiera comido un año más en su mesa y pudiera oírlo de la boca de un hombre y no de la de un verso.
 
@@ -80,7 +80,7 @@ El rey se detuvo.
 
 Ay miraba desde el pilar. Vio a aquel hombre largo y roto doblarse, meter la mano junto a la del niño, y quedarse así. Luego lo levantó del suelo, con trabajo, porque no tenía fuerza en los brazos, y se lo puso contra el pecho, y el niño, que se dejaba cargar por cualquiera, le echó los suyos al cuello.
 
-Una hija menos. Quedaban cinco, y el niño. De ahí a sentarlo a la derecha en las fiestas había un año. De ahí a darle a una de las hermanas, cinco.
+Una hija menos. Quedaban tres en pie, que él supiera, y el niño. De ahí a sentarlo a la derecha en las fiestas había un año. De ahí a darle a una de las hermanas, cinco.
 
 La reina no miraba al niño. Lo miraba a él, por encima del hombro de su marido, con aquellos ojos largos que Ay había visto abrirse por primera vez. No estaba enojada. Estaba tomando nota. Él le sonrió. La había criado demasiado bien, y eso también era una cuenta por hacer, pero no esa mañana.
 

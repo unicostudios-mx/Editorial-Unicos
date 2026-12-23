@@ -2,7 +2,7 @@
 
 Bajaron con la corriente, y Naya hizo el trabajo en la barca porque no sabía si iba a alcanzarle la orilla.
 
-La noticia había llegado a la cervecería con los barqueros: que en el horizonte del Disco estaban cargando los carros. Que ya no había reina, sino un rey con trenza de lado, y que la casa del rey se iba, entera, río abajo, a las ciudades de antes. Que de aquello no iba a quedar ni el portero.
+La noticia había llegado a la cervecería con los barqueros: que el horizonte del Disco se estaba adelgazando. Que la reina seguía en su silla, pero los grandes iban cerrando sus casas una por una, y la gente chica se volvía río arriba, a los pueblos de antes, con la puerta al hombro. Que de la casa de las cartas ya habían sacado los rollos, y lo demás no lo quería nadie.
 
 —Llévame —le dijo a Meryt—. Tengo que dejar una cosa donde nadie se la lleve.
 
@@ -60,19 +60,19 @@ La dejó a secar a la sombra de la caseta. Hori se quedó mirándola del derecho
 
 —Esa no.
 
-El embarcadero de la piedra estaba lleno de barcas que no eran de pescador. Las cargaban desde hacía días: arcones, sillas, tinajas selladas, camas con las patas al aire. Los cargadores no cantaban. En la calle de los extranjeros la mitad de las puertas no tenía hoja; se las habían llevado, que la madera es cara. La suya tampoco. Naya no entró.
+En el embarcadero de la piedra había cuatro barcas que no eran de pescador. Las cargaban sin prisa: arcones, sillas, tinajas selladas, una cama con las patas al aire. Los cargadores no cantaban. En la calle de los extranjeros la mitad de las casas estaba cerrada, y a las cerradas les habían quitado la hoja de la puerta, que la madera es cara. A la suya también. Naya no entró.
 
 Hori la llevaba en brazos. Pesaba lo que pesa un lío de ropa.
 
 Pasaron frente al taller del escultor. La puerta estaba abierta y adentro no había nadie. Seguían las repisas, y en las repisas las caras: el viejo de las bolsas bajo los ojos, la mujer de la boca torcida, princesas con la cabeza como un huevo. Las del rey, largas, tiradas en un rincón. En un estante alto, sola, pintada, con su corona azul, había una de la reina que miraba hacia la puerta. Le faltaba un ojo. Nadie se la había llevado.
 
-—Ipu no se va —dijo Meryt, que había ido a la aldea y había vuelto—. Dice que mientras quede una preñada tras ese muro, ella tiene jarra. Anda con un chamaco pegado a la falda, el de la que se le murió de calenturas. El que no lloraba. Lo deja en el suelo y se arrastra hasta donde da el sol.
+—Ipu no se va —dijo Meryt, que había ido a la aldea y había vuelto—. Dice que mientras quede una preñada tras ese muro, ella tiene jarra. Anda con un chamaco pegado a la falda, el de la que se le murió de calenturas. El que no lloraba. Lo deja en el suelo y camina hasta donde da el sol.
 
 Naya cerró los ojos un momento.
 
 La Casa de la Correspondencia no tenía portero.
 
-Olía igual: a arcilla y a lámpara apagada. Habían venido por lo que servía. Faltaban las mesas, las esteras, el cesto del barro. Los rollos de papiro, que pesan poco, se los habían llevado todos. Lo demás estaba en sus nichos, en sus cestos, como lo había visto cada mañana de su vida desde los cinco años: las cartas de Babilonia, las de Asiria, las de las ciudades de la costa que juraban siete veces y siete veces. Barro. Pesaba mucho, estaba en una lengua de fuera, y los reyes que lo mandaron ya eran otros.
+Olía igual: a arcilla y a lámpara apagada. Estaba a medio vaciar. Habían venido por lo que servía: faltaban las mesas del fondo, las esteras buenas, el cesto del barro. Los rollos de papiro, que pesan poco, se los habían llevado todos. Lo demás estaba en sus nichos, en sus cestos, tal como lo había visto cada mañana de su vida desde los cinco años: las cartas de Babilonia, las de Asiria, las de las ciudades de la costa. Barro. Pesaba mucho, estaba en una lengua de fuera, y los reyes que lo mandaron ya eran otros.
 
 Nadie carga cartas viejas.
 
@@ -88,17 +88,21 @@ Puso la suya debajo. Con la cara del rey de la batalla hacia arriba, para quien 
 
 Afuera sonaban ruedas.
 
-Venían por el Camino Real, hacia el embarcadero, y la poca gente que quedaba había salido a las puertas sin hoja. Hori la sostuvo en el umbral de la Casa. Primero los corredores, descalzos, con el bastón cruzado a la espalda; delante de ellos, Ineni, con las sienes blancas. Luego portadores de abanicos. Luego un carro dorado, al paso, y en el carro, de pie, agarrado a la baranda, un muchacho de unos once años con dos coronas que le quedaban grandes y un bastón largo bajo el brazo.
+Venían por el Camino Real, hacia el embarcadero, y la gente que quedaba había salido a las puertas. Hori la sostuvo en el umbral de la Casa.
 
-Miraba todo. Las casas, las puertas, la gente. Vio la Casa de la Correspondencia. Vio a quién traían cargada en el umbral.
+—También ese se va río abajo —dijo una vieja en la puerta de junto—. Con todo y cuadra.
 
-Se le fue la cara de rey.
+Primero dos mozos a pie, abriendo calle. Luego un carro, al paso, con dos castaños lustrosos, y en el carro, de pie, agarrado a la baranda, un muchacho de unos doce años, con la trenza de lado y un bastón largo bajo el brazo.
+
+Miraba todo. Las casas cerradas, las puertas, la gente. Vio la Casa de la Correspondencia. Vio a quién traían cargada en el umbral.
+
+Se le fue la cara de príncipe.
 
 —¡Ya no le sobra ninguna pata! —gritó.
 
-Alguien, detrás, le tocó el codo. El muchacho se enderezó.
+El que llevaba las riendas le tocó el codo. El muchacho se enderezó.
 
-Era el que iba en el carro de atrás. Manejaba él mismo, dos castaños que brillaban como muebles. Sesenta y seis años. Rapado, con las manos de escriba en las riendas. No llevaba el abanico: ya había quien lo llevara por él.
+Manejaba él mismo, a sus sesenta y seis años. Rapado, con las manos de escriba en las riendas.
 
 Detrás de su carro venían otros, de carga, cubiertos con lienzo, tirados por bueyes. Iban despacio, con cuidado en los baches. Naya los contó sin querer. Bajo cada lienzo, un bulto del alto de una persona de pie.
 
@@ -130,9 +134,9 @@ La mano derecha se le movió sobre la manta. Poco.
 
 Tomó aire, y el aire no entró. No dolió. No había más sitio.
 
-Tenía veinticuatro años. El río empezó a subir once días después.
+Tenía veinticinco años. El río empezó a subir once días después.
 
-En Ajetatón, ese verano, el viento del desierto entró por las puertas sin hoja. Metió arena en el taller de las caras, en los patios del templo, en una pila de piedra que tenía un tiesto en el fondo. En la Casa de la Correspondencia se cayó primero el techo y luego la pared del oriente.
+En Ajetatón, con los años, se fueron los que quedaban, y el viento del desierto entró por las puertas sin hoja. Metió arena en el taller de las caras, en los patios del templo, en una pila de piedra que tenía un tiesto en el fondo. En la Casa de la Correspondencia se cayó primero el techo y luego la pared del oriente.
 
 Los cestos se pudrieron. Las tablillas se quedaron donde estaban, unas encima de otras, las de Babilonia, las de Asiria, las de los perros fieles de la costa. Debajo de las de Mitanni había una chica, con cuatro renglones por una cara y, por la otra, una costra de barro más fino que empezaba a levantarse por las orillas.
 

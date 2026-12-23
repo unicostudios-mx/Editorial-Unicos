@@ -60,7 +60,7 @@ Las manos de su señora se le quedaron quietas en los pómulos, en el mismo siti
 
 Kiya no se volvió.
 
-—No conspiro. Pregunto por un muerto. —Lo dijo en egipcio, alto, y luego bajó la voz de golpe, como quien se acuerda de un golpe viejo—. Perdón. Ya no grito. Me lo quitaron.
+—No conspiro. Pregunto por un muerto. —Lo dijo en egipcio, alto, y luego bajó la voz de golpe—. Perdón. Ya no grito. Me lo quitaron.
 
 Se sentaron en el suelo, las dos, debajo de la planta que no crecía. Su señora no le soltaba una mano. Olía a tierra regada y a comino.
 
@@ -102,7 +102,7 @@ Kiya se rio. Era la risa de antes, la de corregir tiestos a punta de alfiler, y 
 
 Se inclinó hacia la lámpara.
 
-—El rey no llega a la crecida. El día que pase, el Padre del Dios va a subir a Tebas con veintiocho cajas a vender lo que yo quiero dar. No puedo acusarlo de nada; lo que hay debajo de esa nave lo sé por una mujer que no existe y por ti, que eres hija de un intérprete y dices que ves. Necesito una de dos cosas. O el rollo de un escriba del tesoro que murió con barro en la boca, que tiene cuarenta entradas con una pluma roja encima y que él guarda en su casa. O las cajas. Tú entras a las dos partes.
+—El rey no llega a la crecida. El día que pase, el Padre del Dios va a subir a Tebas con veintiocho cajas a vender lo que yo quiero dar. No puedo acusarlo de nada; lo que hay debajo de esa nave lo sé por una mujer que no existe y por ti, que eres hija de un intérprete y dices que ves. Necesito una de dos cosas. O el rollo de un escriba del tesoro que murió con barro en la boca, que tiene cuarenta entradas con una pluma roja encima y que alguien se llevó de su repisa. O las cajas. Tú entras a las dos partes.
 
 —No le hace falta ninguna.
 
@@ -120,7 +120,7 @@ La camarera vino desde la puerta del agua con las manos juntas. Era una mujer de
 
 —Enséñale —dijo Naya—. Lo que traes en el cinto, del lado de adentro.
 
-Henut se puso del color de la cal. Miró a la reina. Miró a Naya como se mira a quien lo ha vendido a uno.
+Henut se puso del color de la cal. Miró a la reina. Miró a Naya.
 
 —Enséñame —dijo la reina.
 

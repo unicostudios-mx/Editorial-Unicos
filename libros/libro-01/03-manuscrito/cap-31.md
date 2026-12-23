@@ -2,7 +2,7 @@
 
 En Tebas los patios estaban barridos y nadie sabía qué poner en ellos.
 
-Eso fue lo que Naya halló al llegar, dos crecidas atrás, y lo que seguía hallando. La casa grande del sur tenía las puertas atrancadas desde hacía más de diez años y los nombres picados hasta donde alcanzaba una escalera. Pero alguien barría el primer patio cada mañana. Alguien dejaba un cuenco de agua en el umbral. Los medyay de allá miraban el río, como estaba mandado, y la gente pasaba por delante del cuenco con la cabeza baja, apurada, sin atreverse a más.
+Así los halló Naya al llegar, dos crecidas atrás, y así seguían. La casa grande del sur tenía las puertas atrancadas desde hacía más de diez años y los nombres picados hasta donde alcanzaba una escalera. Pero alguien barría el primer patio cada mañana. Alguien dejaba un cuenco de agua en el umbral. Los medyay de allá miraban el río, como estaba mandado, y la gente pasaba por delante del cuenco con la cabeza baja, apurada, sin atreverse a más.
 
 Nebamón había vuelto a hacer cerveza a dos calles de ese muro. No le salía mal. En el fondo del local, donde antes de la clausura había tenido otro oficio, puso un ladrillo, y sobre el ladrillo el terrón del carnero, que se había traído envuelto en su propia peluca.
 
@@ -16,7 +16,7 @@ Había aprendido solo, en la barca, de tanto mirarla. Tenía dieciocho años, lo
 
 —Así se entiende.
 
-Ya no se lo corregía con la mano. No podía. Hacía tres lunas que el clavo se le caía de los dedos, y dos que no se paraba sin que Meryt le metiera el brazo por la espalda. Tenía veinticuatro años. Tosía de día y de noche, y lo que dejaba en el trapo ya no se quitaba ni con sal.
+Ya no se lo corregía con la mano. No podía. Hacía tres lunas que el clavo se le caía de los dedos, y dos que no se paraba sin que Meryt le metiera el brazo por la espalda. Tenía veinticinco años. Tosía de día y de noche, y lo que dejaba en el trapo ya no se quitaba ni con sal.
 
 El escriba vino por primera vez con el calor, a la hora en que la cervecería estaba sola.
 
@@ -34,7 +34,7 @@ Se lo dijo. Él las repitió, moviendo los labios, y frunció la frente.
 
 —Tres caben en cualquier cabeza.
 
-—En la mía cabe más. —No lo dijo por presumir. Lo dijo como una queja—. Me llamo Pawah. Soy escriba de las ofrendas, en la casa nueva que la reina tiene aquí. Peso pan para un altar al que le da el sol. Antes de eso pesaba pan en la casa de enfrente, de muchacho, cuando había a quién pesárselo. —Señaló con la barbilla hacia el muro de las puertas atrancadas—. Paso todos los días. Veo el cuenco.
+—En la mía cabe más. —No lo dijo por presumir. Lo dijo como una queja—. Me llamo Pawah. Soy escriba de las ofrendas del Oculto, en la casa nueva que la reina tiene aquí. Le dejan un altar al fondo y a mí me dejan pesarle el pan. La casa grande sigue atrancada. Antes de eso pesaba pan en la casa de enfrente, de muchacho, cuando había a quién pesárselo. —Señaló con la barbilla hacia el muro de las puertas atrancadas—. Paso todos los días. Veo el cuenco.
 
 —¿Y?
 
@@ -48,9 +48,9 @@ Naya miró al escriba. Tenía la cara de un hombre que ha estado mucho tiempo co
 
 —¿Dónde?
 
-—Usted sabrá. Yo no leo lo de aquí. Lo mío es corto porque es para la que lava y para el que carga, y porque un tiesto cabe en el puño cuando registran. Lo que importa no es que sea corto. —Tosió; esperó—. Es que lo diga usted. Sin nadie en medio. Sin que otro le lleve el recado.
+—Usted sabrá. Yo no leo lo de aquí. Lo mío es corto porque es para la que lava y para el que carga, y porque un tiesto cabe en el puño cuando registran. Lo que importa no es que sea corto. —Tosió; esperó—. Es que lo diga usted.
 
-—Eso estuvo prohibido aun antes de que cerraran. Le hablaban los grandes. Uno pagaba.
+—Eso no se usaba, aun antes de que cerraran. Adentro le hablaban los grandes; uno lo veía pasar en su barca los días de fiesta, y pagaba el recado.
 
 —Ya sé. A mí me lo contó un hombre que pagó una vez y nunca supo si había llegado.
 
@@ -58,13 +58,13 @@ Pawah se quedó callado. Luego se bebió la cerveza de un trago, dejó en el ban
 
 No volvió en veinte días.
 
-Cuando volvió no pidió nada. Traía los ojos colorados y las manos manchadas hasta la muñeca, de negro y de rojo.
+Cuando volvió no pidió nada. Traía los ojos colorados y la voz gastada, de haber dictado.
 
 —Ya lo puse —dijo—. No en un tiesto.
 
 —¿Dónde?
 
-—En una tumba, del otro lado, en el cerro. Una vieja, de un señor de otros tiempos; tiene una pared lisa junto a la entrada que nadie pintó. La escogí porque ahí no registran y porque el muerto no se va a quejar. —Le temblaba la boca—. Me salió larga. Muchos renglones. Le puse el año, el tres de la reina, para que conste cuándo. Y le puse el nombre. El de él. Entero, con sus signos. Es la primera vez que lo escribo desde que cerraron.
+—En una tumba, del otro lado, en el cerro. La de un sacerdote suyo, del tiempo del rey viejo; tiene una jamba lisa al fondo de la sala que nadie pintó. La escogí porque ahí no registran y porque el muerto no se va a quejar. —Le temblaba la boca—. Me salió larga. Muchos renglones. Lo dije yo; lo escribió mi hermano Batjay, que dibuja contornos en la misma casa. Le pusimos el año, el tres de la reina, para que conste cuándo. Y el nombre. El de él. Entero, con sus signos. Es la primera vez que lo pongo para mí y no para una cuenta de panes.
 
 Nebamón se sentó en un saco. Despacio, como un hombre al que le fallan las rodillas.
 
@@ -74,7 +74,7 @@ Nebamón se sentó en un saco. Despacio, como un hombre al que le fallan las rod
 
 —Venga.
 
-La cruzaron de noche. Hori la bajó a la barca en brazos, como se baja un bulto de ropa mojada, y del otro lado se la echó a la espalda. Meryt iba delante con la mecha tapada. Nebamón detrás, sin peluca, resollando; llevaba algo apretado en el puño.
+La cruzaron de noche. Hori la bajó a la barca en brazos, y del otro lado se la echó a la espalda. Meryt iba delante con la mecha tapada. Nebamón detrás, sin peluca, resollando; llevaba algo apretado en el puño.
 
 El cerro olía a piedra caliente y a murciélago. Subieron entre puertas negras. Naya, con la cara en la nuca de Hori, contó los pasos del muchacho porque no podía contar los suyos.
 
@@ -82,21 +82,21 @@ La tumba tenía un patio chico y una entrada baja. Adentro cabían diez personas
 
 Pawah alzó la lámpara.
 
-Estaba en la pared de la izquierda. Naya no lo leía. Vio lo que ve el que no lee: renglones, muchos, parejos, de tinta negra, bajando por el yeso como una tela bien tejida, y aquí y allá un signo en rojo. La mano era buena. Apretaba un poco de más al principio de cada línea, como aprieta alguien que lleva años aguantándose.
+Estaba en la jamba de una puerta, al fondo. Naya no lo leía. Vio lo que ve el que no lee: renglones, muchos, de tinta negra, bajando por el yeso, unos más cargados que otros. La mano del hermano tenía prisa. Se le notaba en los finales de línea, que se iban hacia arriba, de alguien que escribe oyendo y no quiere que el otro se arrepienta.
 
 —Léala —dijo.
 
-El escriba puso el dedo en el primer renglón. Se aclaró la garganta dos veces.
+El escriba puso el dedo en el primer renglón y no lo miró. Lo traía de memoria. Se aclaró la garganta dos veces.
 
-Leyó en el habla de Egipto, la buena, la de las casas grandes, con palabras que Naya solo había oído en los himnos del otro. Pero esto no era un himno. No hablaba de pollos en el huevo ni de peces en el río. Hablaba un hombre. Decía que le dolía. Decía, si ella entendía bien, que qué bueno era decir ese nombre, que sabía a pan para un niño, a ropa para el que no tiene. Decía que se le habían ido los días mirando lo oscuro.
+Leyó en el habla de Egipto, la buena, la de las casas grandes, con palabras que Naya solo había oído en los himnos del otro. Pero esto no era un himno. Hablaba un hombre. Decía que tenía ganas de verlo. Decía, si ella entendía bien, que qué bueno era decir ese nombre, que sabía a pan para un niño, a ropa para el que no tiene. Decía que lo habían hecho mirar lo oscuro.
 
-Y en un sitio, casi al principio, alzando la voz sin darse cuenta:
+Y en un sitio, hacia la mitad, alzando la voz sin darse cuenta:
 
 —Vuelve a nosotros.
 
-Luego dijo el nombre.
+Y volvió a decir el nombre. Lo había dicho al empezar, tan quedo que ella no lo pescó.
 
-Lo dijo entero. Dos golpes, cortos. Naya lo conocía solo metido dentro de otro, el de un viejo que hacía cerveza, y dicho siempre bajito. Nadie de su edad lo había oído suelto, en voz alta, en una boca que no tuviera miedo.
+Ahora lo dijo entero. Dos golpes, cortos. Naya lo conocía solo metido dentro de otro, el de un viejo que hacía cerveza, y dicho siempre bajito. Nadie de su edad lo había oído suelto, en voz alta, en una boca que no tuviera miedo.
 
 *Amón.*
 
@@ -124,7 +124,7 @@ Naya lo vio con toda claridad y no quiso verlo. El amarillo se le había puesto 
 
 —Está cansado.
 
-—Me sobraba medio terrón. Diez años comiéndome lo que me sobraba. Ya no me sobra. —Lo dijo como quien dice la hora—. Y ahora esto. Una pared. Luego van a ser dos. Luego las puertas, el lago, el oro hasta el techo. Me van a hacer grande otra vez.
+—Me sobraba medio terrón. Diez años comiéndome lo que me sobraba. Ya no me sobra. —Lo dijo sin queja—. Y ahora esto. Una pared. Luego van a ser dos. Luego las puertas, el lago, el oro hasta el techo. Me van a hacer grande otra vez.
 
 —¿No quiere?
 

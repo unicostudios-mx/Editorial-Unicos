@@ -32,11 +32,11 @@ No le daba igual. Tenía los ojos colorados y no era por la cebolla. En tres dí
 
 Naya no supo qué contestar, porque era verdad.
 
-Desde que murió la princesa, el rey ya no iba al Gran Templo al amanecer. Iba al pequeño, el de junto a su casa, a pie. Y los que cargaban la ofrenda del pequeño habían caído casi todos: de ocho panaderas quedaban tres. Nadie llevaba ya la lista de quién entraba con un cesto en la cabeza. Meryt le consiguió uno, con veinte hogazas todavía tibias y un trapo encima.
+Desde que murió la princesa, el rey ya no iba al Gran Templo al amanecer. Iba al pequeño, el de junto a su casa, a pie. Y los que cargaban la ofrenda del pequeño habían caído casi todos: de ocho panaderas quedaban tres. Nadie llevaba ya la lista de quién entraba con un cesto en la cabeza. Meryt, que había vuelto del norte con que Hori pasó el noveno y seguía en la enramada sin levantarse, le consiguió uno, con veinte hogazas todavía tibias y un trapo encima.
 
 Mahu estaba en la puerta con sus hombres. La vio venir en la fila de las cargadoras. La contó, como contaba todo, y volvió la cara hacia la calle.
 
-El templo pequeño tenía tres patios, uno detrás de otro, y las mesas eran pocas: unas decenas, no cientos. Había flacos encima, pero se podían contar. Naya dejó sus panes donde le señalaron, en el primer patio, y en lugar de salir con las otras se quedó junto al muro, detrás de un pilar, con el cesto vacío abrazado.
+El templo pequeño tenía tres patios, uno detrás de otro, y las mesas eran menos: un centenar en el primer patio, no un campo entero. Había flacos encima, pero se podían contar. Naya dejó sus panes donde le señalaron, en el primer patio, y en lugar de salir con las otras se quedó junto al muro, detrás de un pilar, con el cesto vacío abrazado.
 
 El rey ya estaba en el altar del fondo. Se le veía chico a esa distancia: una raya blanca con los brazos en alto. No cantaba. Hablaba, y la voz delgada llegaba deshecha, una palabra sí y tres no. Preguntaba algo. Lo preguntaba muchas veces.
 
@@ -132,7 +132,11 @@ Naya lo pensó dos días.
 
 Las llaves las tenía Meryra, que no le abría a un bastón. A Mahu no podía pedírselo: se había llevado a la Grande contra el pecho, y ella no sabía todavía qué quería decir que no la hubiera echado al montón. La reina habría bajado con veinte guardias y habría hecho con lo de abajo lo mismo que con una tablilla en un aguamanil. Y su señora había visto, y lo había escrito, y ya no estaba en ninguna pared.
 
-No había puerta. Lo pensó moliendo el grano, lo pensó en la Casa detrás de la mesa de su padre, lo pensó en la azotea mientras él recitaba y se perdía.
+No había puerta para una muchacha. Lo pensó moliendo el grano, lo pensó en la Casa detrás de la mesa de su padre, lo pensó en la azotea mientras él recitaba. Ya iba por donde la mujer del poema pide que alguien suba a contarlo, y ahí se perdía.
+
+La halló en su propia calle. La segunda tarde, los del bastón sacaron de la casa del mercader de lana dos cestos de tablillas, y la vecina dijo desde su umbral adónde iban: a los almacenes del Gran Templo, con las demás, hasta que una cuadrilla tuviera tiempo de deshacerlas. Una cuadrilla no leía cuñas. Alguien iba a tener que apartarlas, y a ese alguien había que abrirle.
+
+Ella conocía a un hombre al que Meryra no le negaba una llave. Ya le había dado dos cosas sin que las pidiera, y la única que pidió seguía sin llegar. Se pasó la noche armando esta para que pareciera un servicio.
 
 Al tercer día tocaba clase. El portón de la casa del sur volvía a abrirse para ella, con la condición de lavarse manos y pies en una tina de natrón antes de pisar la sala. El niño estaba pálido de tanto encierro y escribió «caballo» cuatro veces, cada una con una pata distinta.
 
@@ -142,16 +146,20 @@ Ay entró cuando ya recogían. Había envejecido en esos días. Tenía la cabeza
 
 Le tocó la cabeza al niño. Tey se lo llevó.
 
-Naya enrollaba el trapo de la arcilla. Le dolía verlo así, y le dolía que le doliera.
+Naya enrollaba el trapo de la arcilla. Le dolía verlo así, y le dolía que le doliera. Lo traía dicho por dentro desde la azotea y aun así le salió con la boca seca.
 
-—Tengo que pedirte un favor, y es un favor feo —dijo Ay—. Con las casas que están registrando, a Meryra le han llenado el templo de cosas que nadie sabe qué son. De la calle de los tuyos sacaron cestos enteros de tablillas. Y hay más, viejas: las cuentas que vinieron con los regalos de los reyes del norte, desde el tiempo del rey anterior. Están revueltas. Cartas, listas, rezos. —Se frotó los ojos—. La orden dice que donde haya un nombre de los que no deben estar, se deshace. Una cuadrilla no sabe leerlas. Las van a deshacer todas, las cuentas también, y dentro de un año Tutu va a preguntarme cuánto lapislázuli nos debía Babilonia.
+—Señor. De mi calle sacaron ayer dos cestos de tablillas. Dicen que van a los almacenes del Gran Templo y que ahí las deshacen. —No lo miró—. Casi todo son cuentas. Y ha de haber más, viejas, de las que vinieron con los regalos de los reyes del norte. Una cuadrilla no sabe cuál es cuál. Yo sí. Si alguien me abriera, en dos tardes las aparto: esto se queda, esto no.
 
-—Mi padre…
+Ay se frotó los ojos. Tardó, como tarda un hombre al que le hablan de trabajo en mitad de un duelo.
 
-—Tu padre no ve. Tú sí. Nada más hay que apartarlas: esto se queda, esto no. Dos tardes.
+—Las van a deshacer todas —dijo—. Las cuentas también. Y dentro de un año Tutu va a preguntarme cuánto lapislázuli nos debía Babilonia. —Dejó caer la mano—. Tu padre…
 
-Ella tenía el trapo a medio enrollar.
+—Mi padre no ve. Yo sí.
 
-—¿Dónde están, señor?
+—Tú sí. —La miró un momento—. Es un favor feo el que me ofreces, hija. Hoy mismo se lo digo a Meryra.
+
+Ella tenía el trapo a medio enrollar. Había pedido y le habían dicho que sí, y pensó, con una vergüenza chica, que había sido fácil.
+
+—¿Dónde las tienen, señor?
 
 —En los almacenes del Gran Templo. Meryra las mandó a la última nave de la segunda hilera, abajo, que es lo más fresco y el barro no se cuartea. —Ay alzó la cara y le sonrió, cansado, con la sonrisa de siempre—. No te mando sola a un sótano, no te asustes. Bajo contigo. Yo mismo te sostengo la lámpara.

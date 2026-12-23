@@ -94,7 +94,7 @@ Salían flacos, blancos de polvo hasta las pestañas, con la estera enrollada ba
 
 Cien. Trescientos. Ochocientos.
 
-Arriba de la puerta, en la barda, algo sacudió las alas. Mahu no levantó la vista. Estaba contando.
+Arriba de la puerta, en la barda, un pájaro sacudió las alas. Mahu no levantó la vista. Estaba contando.
 
 Mil doscientos. Mil seiscientos.
 
@@ -110,7 +110,7 @@ Mandó a cuatro hombres con esteras para cargarlos.
 
 Mil ochocientos cuarenta y uno, con los once.
 
-Le habían dicho tres mil. Lo había dicho el Padre del Dios, lo repetía el visir, estaba en una tabla. Mahu hizo la resta, de pie junto a la puerta abierta de un corral vacío, y supo dónde estaba la diferencia porque la había contado él mismo, piedra por piedra, veinte días atrás. Y esos eran solo los que tenían hoyo.
+Le habían dicho tres mil. Lo había dicho el Padre del Dios, lo repetía el visir, estaba en una tabla. Mahu hizo la resta, de pie junto a la puerta abierta de un corral vacío, y le puso al lado lo que había contado él mismo, piedra por piedra, veinte días atrás. No cerraba. Ni con los hoyos de a dos ni con los de a uno: sobraban o faltaban, según de qué lado empezara, y por primera vez no supo cuál de las dos cosas era peor.
 
 Echó a andar.
 
@@ -118,7 +118,7 @@ Había que pasar por delante del palacio del norte. No había otro camino: de un
 
 Los seis estaban de espaldas.
 
-Miraban al sur, hacia el centro, hacia las azoteas. Ninguno volvió la cabeza. Por debajo de ellos pasaron mil ochocientos cuarenta y un muchachos descalzos, de tres en fondo, sin hablar, y no sonó en lo alto ni una tos.
+Miraban al sur, hacia el centro, hacia las azoteas. Ninguno volvió la cabeza. Por debajo de ellos pasaron mil ochocientos cuarenta y uno, descalzos, muchachos y muchachas, más de ellas que de ellos, de tres en fondo, sin hablar, y no sonó en lo alto ni una tos.
 
 Mahu no supo de quién era ese favor. Lo apuntó aparte.
 
@@ -158,7 +158,7 @@ Lo contó. Una mano a la vista, la izquierda. La derecha no colgaba igual: la tr
 
 —Tú le llevabas el grano al ciego —dijo Mahu—. Cada luna. Te conocía los pasos.
 
-Najt no contestó. No era hombre de contestar.
+Najt no contestó.
 
 —¿Te abrió él?
 

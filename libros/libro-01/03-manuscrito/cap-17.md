@@ -44,7 +44,7 @@ Ella lo tapó. Los seis versos: la casa, los espinos, la corona, el cuchillo. Y 
 
 —Sigue.
 
-Siguió. Era la parte nueva, la destapada, y la decía más despacio, pisando con cuidado. La mujer del poema ya no le hablaba a la Señora de sus poderes. Le pedía que fuera a contarle al cielo lo que le habían hecho, y quién. Y dijo quién.
+Siguió. Era la parte nueva, la destapada, y la decía más despacio, pisando con cuidado. La mujer del poema ya no le hablaba a la Señora de sus poderes. Pedía que le contaran al cielo lo que le habían hecho, y quién. Y dijo quién.
 
 Fueron dos palabras. Su padre las juntó en una sola, con el golpe mal puesto, a la manera del norte.
 
@@ -64,7 +64,7 @@ Abrió los ojos. Tenía la caña entre los dedos; no recordaba haberla tomado. E
 
 Rey. Cielo.
 
-No decían rey y cielo. Nunca lo habían dicho. No eran un insulto ni un rezo, ni el título del Oculto, ni nada de lo que había pensado el jefe de los medyay contando con los dedos. En la lengua vieja se leían de otro modo, y leídos así eran un hombre. Uno solo. Lo que había en la boca de Hapu, y de Senbi, y del escriba del tesoro, era una firma.
+No decían rey y cielo. Nunca lo habían dicho. No eran un insulto ni un rezo, ni nada de lo que había pensado el jefe de los medyay contando con los dedos. En la lengua vieja se leían de otro modo, y leídos así eran un hombre. Uno solo. Lo que había en la boca de Hapu, y de Senbi, y del escriba del tesoro, era una firma.
 
 —Hija. —Su padre había vuelto la cara hacia ella—. Estás respirando raro.
 
@@ -124,7 +124,7 @@ A Naya se le enfrió la espalda de arriba abajo.
 
 La había tenido once días. Dormida, sin fuerza para alzar una mano. Le había puesto paños. Si la quisiera muerta, estaría en el farallón envuelta en una estera, una más de la calentura, y nadie habría preguntado. La quería viva. La quería para lo de la bóveda. Lo pensó así, con mucha claridad, y de ahí sacó que tenía tiempo.
 
-En su padre no pensó. Eso lo pensaría después, cada día de los que le quedaban.
+En su padre no pensó.
 
 Pensó en un bastón. Uno solo en toda la ciudad no era de aquel hombre, y lo llevaba alguien que había salido de la cocina de Ipu con la Grande apretada contra el pecho y no la había echado al montón.
 
