@@ -4,31 +4,23 @@
 
 Le hicieron una cueva encima de mi teatro.
 
-Empiezo por ahí, escribana, porque si empiezo por otro lado me voy por las ramas, y en esta historia sobran ramas: la cosa estaba hecha de ellas. Sobre la grada más alta del teatro de Atenas, el mío, el del pie de la Acrópolis, Antonio mandó levantar una enramada. Un techo de follaje recién cortado, puesto sobre postes, para que pareciera una de las grutas donde mis nodrizas me escondían de niño. De las ramas colgó panderos, pieles de cervato, tirsos, cascabeles, todos los juguetes de mi culto, como quien adorna un árbol para una fiesta. Y ahí se echaba con sus amigos desde el amanecer, a beber, con músicos traídos de Italia. Lo vio un griego de Rodas y lo puso por escrito. Los atenienses subían a verlo beber como se sube a ver una función.
+Empiezo por ahí, escribana, porque si empiezo por otro lado me voy por las ramas, y en esta historia sobran ramas: la cosa estaba hecha de ellas. Sobre la grada más alta del teatro de Atenas, el mío, el del pie de la Acrópolis, Antonio mandó levantar una enramada. Un techo de follaje recién cortado, puesto sobre postes, para que pareciera una de las grutas donde mis nodrizas me escondían de niño. De las ramas colgó panderos, pieles de cervato, tirsos, cascabeles, todos los juguetes de mi culto. Y ahí se echaba con sus amigos desde el amanecer, a beber, con músicos traídos de Italia. Lo vio un griego de Rodas y lo puso por escrito. Los atenienses subían a verlo beber como se sube a ver una función.
 
 Yo también subí. Nadie me detuvo, porque nadie me ve, pero te juro que ese año me habrían dejado pasar aunque me vieran. Traía ya la barba corta, el cuello grueso, la manera de plantarme. Me eché en un cojín entre un tribuno y un liberto que contaba muy bien los chistes de Campania, y me reí de todos antes de que llegara el remate. Ya me los sabía. Se los sabía él.
 
 Desde ahí se veía todo. Abajo el teatro, blanco y vacío en la mañana de invierno, con la orquesta redonda donde se paran los coros. Alrededor, la ciudad. Y a la espalda la roca, y en la roca la casa de mi hermana.
 
-Te digo quién estaba con él, porque importa. No la reina: la otra. Octavia, la hermana del joven César, con la que se había casado para cerrar un pacto. Una mujer seria, más inteligente de lo que le convenía a un matrimonio así. Pasaron el invierno en Atenas. Él guardó en un cofre las insignias del cargo y se vistió de griego, con manto y sandalias blancas; hizo de director del gimnasio y separaba a los muchachos en la lucha con una vara. Un hombre de vacaciones de ser romano.
-
-Pero a la enramada ella no subía. A la enramada subíamos los amigos.
-
 Levantas la mano. Ya te conozco eso: vas a preguntar.
 
-—¿Y ella? En esos años.
+—¿Y la que escribió esto? —dices—. En esos años.
 
-—¿Octavia?
-
-—La que escribió esto.
-
-—En Alejandría. Con tu reina, con tus cuentas. —Busco el odre. Queda un fondo—. Apenas nos tratábamos, escribana. Tú allá, yo acá. Cinco años, seis. ¿Quieres? Hoy no está tan malo.
+En Alejandría. Con tu reina, con tus cuentas. Busco el odre; queda un fondo. Apenas nos tratábamos, escribana. Tú allá, yo acá. Cinco años, seis. ¿Quieres? Hoy no está tan malo.
 
 Se me fue la mano sola. Miras el odre, me miras a mí, apuntas algo chico al margen y me dices que siga.
 
 Sigo.
 
-De noche la fiesta subía. Cuenta el de Rodas que se lo llevaban hasta la Acrópolis y que Atenas entera se alumbraba para él, con antorchas colgadas de los techos. Y por toda la ciudad se pregonaba, por orden suya, que había llegado Dioniso. Ya no le bastaba con que se lo gritaran. Quería heraldo.
+De noche la fiesta subía. Se lo llevaban hasta la Acrópolis y que Atenas entera se alumbraba para él, con antorchas colgadas de los techos. Y por toda la ciudad se pregonaba, por orden suya, que había llegado Dioniso. Ya no le bastaba con que se lo gritaran. Quería heraldo.
 
 Me llegaba. Eso ya lo sabes: lo que le rezan a él con mi nombre me llega a mí, y engorda. Pero en Atenas llegó distinto. En Éfeso el nombre lo gritaba una ciudad asustada; en Alejandría, un palacio donde los reyes llevaban siglos jugando a ser yo. Aquí era mi casa. La ciudad que inventó la tragedia para mí, la que me dio la máscara y me hizo dios del escenario y no solo del monte, la que me conocía mejor que ninguna, le gritaba mi nombre a un hombre tirado en unas ramas, borracho desde el alba, sobre mi grada. Y yo, en la grada de junto, me lo tragaba.
 
@@ -42,7 +34,7 @@ Y entonces los atenienses hicieron lo que hacen cuando quieren algo de un podero
 
 Y pidió dote.
 
-Mil talentos. Lo cuenta un retórico romano que juntaba anécdotas para sus alumnos; otro pone otra cifra, y tú escoge la que te cuadre. Mil talentos es una flota. Es medio año de ejército. Es lo que Atenas no tenía.
+Mil talentos; hay quien pone otra cifra, y tú escoge la que te cuadre. Mil talentos es una flota. Es medio año de ejército. Es lo que Atenas no tenía.
 
 Yo estaba en la enramada cuando lo dijo. Las palabras no me las sé y no te voy a inventar ninguna. Te digo cómo me cayó: como el mejor chiste del mundo. Me reí hasta que se me salió el vino por la nariz. Me reí más que él. Era perfecto: la broma de campamento subida a la Acrópolis, la ciudad lambiscona atrapada en su propia lambisconería. ¿Me quieren dar a la diosa? Páguenme por llevármela. Me reí con todos los dientes. Con los dientes de él.
 
@@ -72,7 +64,7 @@ Tenía la voz fría. Siempre la tuvo, pero esa noche era la del agua del fondo d
 
 Traía hollín en el manto.
 
-No mucho. Una sombra en el hombro izquierdo y otra más abajo, en el pliegue, como si se hubiera recargado en la pared de una cocina. Mi hermana. La que no ha tenido una arruga en la ropa desde que salió armada de la cabeza de nuestro padre. Se dio cuenta de que yo miraba y se sacudió el hombro con dos dedos, de prisa, como se espanta una mosca. No salió. Se sacudió otra vez, más fuerte.
+No mucho. Una sombra en el hombro izquierdo y otra más abajo, en el pliegue, como si se hubiera recargado en la pared de una cocina. Mi hermana. La que no ha tenido una arruga en la ropa desde que salió armada de la cabeza de nuestro padre. Se dio cuenta de que yo miraba y se sacudió el hombro con dos dedos, de prisa. No salió. Se sacudió otra vez, más fuerte.
 
 Yo miré la serpiente del escudo. Muy interesante, la serpiente.
 
@@ -112,12 +104,12 @@ Terminas el renglón, soplas la tinta y no enrollas. Tienes una manera de no enr
 
 —¿Y Atenea?
 
-—No volví a subir. La vi de lejos, dos veces, tres. Ella hizo como que no.
+No volví a subir. La vi de lejos, dos veces, tres. Ella hizo como que no.
 
 —No te pregunté si la viste.
 
 Ya sé lo que preguntas. Me tardo. Afuera nieva sobre los pedestales, y en el rincón de la fuente mi hermano cambia de postura con un ruido de ramas secas.
 
-—La mancha no salió —te digo—. Empieza así.
+La mancha no salió, te digo. Empieza así.
 
 Y me miro la mía.

@@ -6,7 +6,7 @@ Cada mañana Irene pasaba lista a los que ya no estaban.
 
 Era una lista de dos columnas. A la izquierda, los que se había llevado la fiebre. A la derecha, los que se habían llevado solos, de noche, en barca o a nado, hacia las fogatas del otro lado del estrecho. En la izquierda había remeros, sobre todo; ya los reponían con arrieros y segadores levantados a la fuerza en los caminos de Grecia. En la derecha había dos reyes. Y Domicio, el de la barba roja, que se fue enfermo en un bote, y al que el general, con esa largueza suya que ya nadie sabía si era grandeza o costumbre, le mandó detrás el equipaje.
 
-El campamento olía a pantano y a letrina. No había trigo más que el que cruzaba el monte a lomo de hombre. Entre las tiendas de los enfermos, sentado en una piedra, estaba Bromio: flaco otra vez, con la barba dispareja y las manos temblonas, sin corte y sin jarra. Irene pasaba junto a él dos veces al día. No se hablaban mucho. En primavera un actor de nariz rota la había alcanzado a medio campamento para ponerle un higo en la mano, sin saber explicar por qué, y ella se lo había comido con cáscara. Con eso estaba dicho.
+El campamento olía a pantano y a letrina. No había trigo más que el que cruzaba el monte a lomo de hombre. Entre las tiendas de los enfermos, sentado en una piedra, estaba Bromio: flaco otra vez, con la barba dispareja y las manos temblonas, sin corte y sin jarra. Irene pasaba junto a él dos veces al día. No se hablaban mucho. Desde el higo de la primavera estaba dicho.
 
 Lo otro lo supo una noche de agosto, sin que pasara nada.
 
@@ -28,7 +28,7 @@ Las leyó como leía un contrato dudoso, buscando la mano. Tenían la misma hech
 
 No era una prueba. Era un estilo. Ella vivía de reconocer estilos.
 
-Planco llevaba más de un año en Italia. Alexas no escribía. Y en el fondo de su caja había un cálamo de Corinto que alguien le regaló una vez, con mucha amabilidad, cuando nadie en el mundo podía saber de dónde era ella.
+Planco llevaba más de un año en Italia. Alexas no escribía. Quedaba el que andaba en Judea y en Armenia cuando subieron dos de los papeles, y ella lo había absuelto por eso. Nunca corrigió un margen de su mano: los dictaba a amanuenses ajenos, donde estuviera, y los mandaba por el correo. La distancia era el método. Y en el fondo de su caja había un cálamo de Corinto que alguien le regaló una vez, con mucha amabilidad, cuando nadie en el mundo podía saber de dónde era ella.
 
 Se quedó mirando los cuatro renglones hasta que se acabó el aceite. Lo peor no era el nombre. Era acordarse de la escalera del puerto de Éfeso y de lo bien que le había caído.
 

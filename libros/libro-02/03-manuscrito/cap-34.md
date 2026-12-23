@@ -64,7 +64,7 @@ Tecla lo vio intentarlo. Vio que el cuello delgado trabajaba, que el vientre se 
 
 Timo esperaba. Le empezó a temblar la barbilla.
 
-Tecla conocía ese temblor. Lo había visto en copistas jóvenes frente a una hoja ilegible, un momento antes de inventar. La vieja no iba a decir lo que le pareciera sensato, como al del olivar. Había un enviado del emperador detrás de una tela y una cabra mojada en el patio. Iba a sacarse de adentro una voz que no tenía. Y si la voz no salía, ahí estaban los tres renglones del notario, blandos de tanto repetirlos, que cabían en una boca.
+Tecla conocía ese temblor. Lo había visto en copistas jóvenes frente a una hoja ilegible, un momento antes de inventar. La vieja no iba a decir lo que le pareciera sensato, como al del olivar. Había un enviado del emperador detrás de una tela y una cabra mojada en el patio. Iba a sacarse de adentro una voz que no tenía. Y si la voz no salía, ahí estaban los tres renglones del notario, blandos de tanto repetirlos, listos para decirse.
 
 Los labios de Timo se juntaron para una *efe*.
 

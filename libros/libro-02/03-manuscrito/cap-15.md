@@ -84,7 +84,7 @@ Era la única tienda caliente de la playa. Delio estaba sentado en un banco pleg
 
 —La de los mantos —dijo, y se le alegró la cara—. Siéntate, que afuera corta. Hazle lugar y tráele de lo caliente.
 
-Se lo dijo a su esclavo, por su nombre. El esclavo le puso a Irene en las manos un cuenco de vino con agua y miel, hirviendo.
+Se lo dijo a su esclavo, que le puso a Irene en las manos un cuenco de vino con agua y miel, hirviendo.
 
 Ella no había querido estar a solas con él desde Antioquía. El cálamo de Corinto iba en el fondo de su caja, envuelto, sin usar. A él lo tenía en su lista con los otros dos, y la lista no se había movido en un año: un hombre azul, un griego perfumado, y este, que le preguntaba su opinión.
 
@@ -94,7 +94,7 @@ Ella no había querido estar a solas con él desde Antioquía. El cálamo de Cor
 
 Leyó.
 
-Era buena. Eso fue lo peor. Era un griego limpio, de frase corta, sin un adorno: la salida del Éufrates; las máquinas de sitio, que venían atrás en trescientos carros, despacio, con dos legiones; la ciudad de los medos, que no se rendía; y el rey de Armenia, el aliado, el que había aconsejado la ruta, que una noche levantó el campo con su caballería acorazada y se fue a su casa. Después los partos cayeron sobre los carros, que ya nadie cubría. Ardieron las máquinas. Sin máquinas no hubo sitio; sin sitio hubo que volver; y volver, en ese mes, era la nieve.
+Era buena. Era un griego limpio, de frase corta, sin un adorno: la salida del Éufrates; las máquinas de sitio, que venían atrás en trescientos carros, despacio, con dos legiones; la ciudad de los medos, que no se rendía; y el rey de Armenia, el aliado, el que había aconsejado la ruta, que una noche levantó el campo con su caballería acorazada y se fue a su casa. Después los partos cayeron sobre los carros, que ya nadie cubría. Ardieron las máquinas. Sin máquinas no hubo sitio; sin sitio hubo que volver; y volver, en ese mes, era la nieve.
 
 Se oía el frío. Se veían los carros. Al terminar la página uno sabía de quién era la culpa de cada pie negro de la playa, y no era de nadie que estuviera en la playa.
 

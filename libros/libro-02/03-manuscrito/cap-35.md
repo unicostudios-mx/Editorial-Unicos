@@ -18,7 +18,7 @@ El médico se acomodó la tablilla bajo la ropa, del lado del corazón, como una
 
 —Ya sé. Por eso te pregunté a ti. —Arreó—. Abrígate. Tienes mal color.
 
-Las antorchas bajaron por donde habían subido. Marcelo salió un rato después, sin prisa, cuando ya no se veía la última. Se había despedido de Timo, del viejo, de la muchacha de la escoba, de cada uno por su nombre. A Tecla le hizo desde la mula una inclinación chica, de colega, y no dijo nada. Ella pensó que eso era todo, y se equivocó.
+Las antorchas bajaron por donde habían subido. Marcelo salió un rato después, cuando ya no se veía la última. Se había despedido de Timo, del viejo, de la muchacha de la escoba, de cada uno por su nombre. A Tecla le hizo desde la mula una inclinación chica, de colega, y no dijo nada. Ella pensó que eso era todo, y se equivocó.
 
 Volvió al templo.
 
@@ -90,7 +90,7 @@ Estuvieron callados. Afuera cantó un gallo del pueblo, muy abajo. La lámpara c
 
 Entonces él volteó la cabeza.
 
-No hacia ella, ni hacia el rincón. Hacia abajo: hacia la losa y a través de la losa, como se mira desde la última grada. Tecla miró también. Vio piedra, una hormiga con frío, la orilla de su propio manto.
+No hacia ella, ni hacia el rincón. Hacia abajo: hacia la losa y a través de la losa. Tecla miró también. Vio piedra, una hormiga con frío, la orilla de su propio manto.
 
 Le cambió la cara. No se la puso, como anoche. Le cambió sola. Primero se le fue el miedo, de la frente hacia abajo, como se va el agua de un paño tendido. Después le quedó otra cosa, que ella le había visto una sola vez, la sexta noche, cuando se rio de verdad: curiosidad.
 
@@ -110,7 +110,7 @@ Le cambió la cara. No se la puso, como anoche. Le cambió sola. Primero se le f
 
 —No me veo —dijo, sin susto.
 
-Regresó de allá con trabajo, como quien sube una escalera, y la buscó con los ojos.
+Regresó de allá con trabajo y la buscó con los ojos.
 
 —Escribana. No pongas que tuve miedo.
 
@@ -144,7 +144,7 @@ No tenía a quién cuidar y se quedó de todos modos, sentada en la losa, con la
 
 —Gracias, Mirto.
 
-Fue al cuarto de las ofrendas. El molde estaba en su anaquel, el tercero de abajo, en el paño limpio. Se arrodilló. Lo destapó y le puso dos dedos en la frente, por dentro, en el hueco donde la frente está al revés.
+Fue al cuarto de las ofrendas. El molde estaba en su anaquel, el tercero de abajo, en el paño limpio. Se arrodilló. El paño tenía el nudo del otro lado: ella anudaba a la izquierda, sin pensarlo, y este lo había hecho una mano derecha, parejo, con calma. Lo destapó y le puso dos dedos en la frente, por dentro, en el hueco donde la frente está al revés.
 
 Frío. Como debía.
 
@@ -164,7 +164,7 @@ Bajó a media mañana, con la caja a la espalda y la mula de Cirra detrás, que 
 
 —Ya se había despedido.
 
-—De la taquígrafa del médico. —Sonrió—. Estuvo muy bien lo de la fecha. Yo nunca fecho; es un defecto. No le guardo nada: una corrección buena se agradece. Mi príncipe sale en marzo contra Persia con tres renglones que no le van a gustar, y puede ser que no vuelva. Entonces vendrá otro. Siempre viene otro, y siempre le hace falta quien redacte.
+—De la taquígrafa del médico. —Sonrió—. Ya vi su cuarto del fondo. El renglón cuarenta y uno estaba bien asentado: lo destapé, lo miré y lo dejé donde estaba. El barro no me sirve. —Señaló con la barbilla la caja que ella traía a la espalda—. Lo otro va ahí, debajo de la cera virgen. No se lo pido. Prefiero saber quién lo lleva. Mi príncipe sale en marzo contra Persia con tres renglones que no le van a gustar, y puede ser que no vuelva. Entonces vendrá otro. Siempre viene otro, y siempre le hace falta quien redacte.
 
 —Usted piensa estar.
 

@@ -74,11 +74,9 @@ Era el gimnasio grande. Habían puesto la tribuna de plata, y encima dos tronos 
 
 —De general. Hoy sí.
 
-Detrás del trono de la reina estaba de pie la mujer alta, la que no respiraba. De eso no le dijo nada.
-
 —¿Los niños?
 
-Irene tardó. Los niños eran lo que más le había costado escribir, y verlo era peor. Alejandro, el gemelo, de seis años, traía ropa de los medos: la túnica de mangas y una tiara tiesa que le quedaba grande y se le iba hacia una oreja. Ptolomeo, el chiquito, de dos, traía botas, manto macedonio y el sombrero ancho con la diadema, como los sucesores del gran Alejandro, y se lo quería quitar. Una nodriza se lo volvía a poner desde atrás.
+Irene tardó. Los niños eran lo que más le había costado escribir, y verlos le costó más. Alejandro, el gemelo, de seis años, traía ropa de los medos: la túnica de mangas y una tiara tiesa que le quedaba grande y se le iba hacia una oreja. Ptolomeo, el chiquito, de dos, traía botas, manto macedonio y el sombrero ancho con la diadema, como los sucesores del gran Alejandro, y se lo quería quitar. Una nodriza se lo volvía a poner desde atrás.
 
 —Vestidos de sus reinos —dijo.
 
@@ -92,7 +90,7 @@ A Alejandro, Armenia, Media y la tierra de los partos, en cuanto se conquiste. A
 
 Y los títulos. *Reina de reyes*, para ella. *Reyes de reyes*, para los hijos.
 
-Eso era de Irene. Se lo habían pedido «a la altura de la ocasión», lo pensó dos noches y encontró que la manera más corta de decir que alguien manda sobre los que mandan era repetir la palabra. Cuando la multitud lo gritó de vuelta, tres veces, parejo, sintió algo que no le gustó sentir: el gusto del oficio. Estaba bien hecho. Corría.
+Eso era de Irene. Se lo habían pedido «a la altura de la ocasión», lo pensó dos noches y encontró que la manera más corta de decir que alguien manda sobre los que mandan era repetir la palabra. Cuando la multitud lo gritó de vuelta, tres veces, parejo, sintió algo que no le gustó sentir: orgullo de taller. Estaba bien hecho. Corría.
 
 Luego se acordó de quién le había enseñado a medir una frase por lo bien que corre, y se le quitó.
 
@@ -122,7 +120,7 @@ Diomedes volteó hacia ella sus ojos blandos, que ya no la veían.
 
 —Irene. Baja la voz.
 
-La bajó. Hizo la cuenta en silencio, que era peor. «Hijo de César» lo decía todo el mundo; estaba hasta en las piedras de los templos del sur. «Hijo verdadero» y «su mujer» eran otra cosa. Eran un grado más. Decían que en Roma había un muchacho que firmaba «hijo del dios» siendo un sobrino adoptado, y que aquí, en un gimnasio, sentado en un trono chico, estaba el de la sangre.
+La bajó, y siguió sumando por dentro. «Hijo de César» lo decía todo el mundo; estaba hasta en las piedras de los templos del sur. «Hijo verdadero» y «su mujer» eran otra cosa. Eran un grado más. Decían que en Roma había un muchacho que firmaba «hijo del dios» siendo un sobrino adoptado, y que aquí, en un gimnasio, sentado en un trono chico, estaba el de la sangre.
 
 No era una frase para Alejandría. Estaba hecha para leerse en voz alta en otra parte.
 

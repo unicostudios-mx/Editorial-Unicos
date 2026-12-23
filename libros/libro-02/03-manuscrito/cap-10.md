@@ -4,7 +4,7 @@
 
 Él tenía la tira sobre la rodilla y no la estaba leyendo.
 
-Se había lavado las manos antes de tocarla, en la jofaina que Hilas le dejaba junto al catre, y se las había secado dedo por dedo. Era una tira de papiro del barato, cortada a cuchillo. Se la había comprado esa tarde por un óbolo a un aguador que no sabía leer y la traía doblada en el cinto, contra las fiebres. A esa hora medio séquito se había hecho de una. La gente guarda lo que vio nacer. Él había comprado tres. Dos eran de letra redonda, de oficina, y las regaló. Esta era de las otras.
+Se había lavado las manos antes de tocarla, en la jofaina que su esclavo le dejaba junto al catre, y se las había secado dedo por dedo. Era una tira de papiro del barato, cortada a cuchillo. Se la había comprado esa tarde por un óbolo a un aguador que no sabía leer y la traía doblada en el cinto, contra las fiebres. A esa hora medio séquito se había hecho de una. La gente guarda lo que vio nacer. Él había comprado tres. Dos eran de letra redonda, de oficina, y las regaló. Esta era de las otras.
 
 La frase estaba bien. La conocía de sobra. Once palabras, ninguna difícil, con el peso al final, para que la boca descansara donde tenía que descansar. No la miró.
 
@@ -22,7 +22,7 @@ No en papiro. La había visto en cera, hacía ciento cinco años, en una tablill
 
 Recordaba bien. Él siempre recordaba bien. No lo tenía por un don: se lo habían hecho, y quien se lo hizo escribía así.
 
-Recordaba un patio de Corinto con olor a humo y a trementina. Cuatro soldados jugando a los dados sobre una tabla pintada. Recordaba haberse acuclillado junto a ellos y haber dicho una cifra, sin subir la voz, y la cara del tribuno cuando la cifra le entró. Con eso bastó. Una mesa de juego se volvió una cosa que se carga entre dos, con cuidado, y que se cuelga en un templo de Roma para que la gente baje la voz al pasar. Nunca había hecho un trabajo tan limpio con tan poco. Una cifra.
+Recordaba un patio de Corinto y una cifra dicha sin subir la voz, con la que una mesa de juego se volvió una cosa que se cuelga en un templo de Roma para que la gente calle al pasar.
 
 Recordaba también, más cerca, a un rey del Ponto, grande y desconfiado, que comía antídotos en el desayuno. A ese le había enseñado un nombre. Nada más: un nombre para firmar, el de un dios que la gente de Asia ya quería. El rey lo estrenó, le gustó cómo le quedaba, y con ese nombre al pie mandó la misma carta a todas las ciudades de la costa, para abrirse el mismo día. Aquella vez a ella no la encontró. La buscó, por costumbre, entre los escribas de los templos. No se le ocurrió mirar en las vinaterías.
 
@@ -44,29 +44,29 @@ En ella pensó sin odio. Nunca la había odiado, ni cuando hubiera sido lo sensa
 
 Siempre la encontraba igual. Parada delante de algo.
 
-—Hilas.
+Llamó a su esclavo. Le dijo su nombre, como siempre, sin alzar la voz.
 
-El esclavo entró agachando la cabeza bajo la lona. Era un tracio de cuarenta años que cojeaba de la izquierda cuando iba a llover.
+El esclavo entró agachando la cabeza bajo la lona. Era un tracio de cuarenta años, callado.
 
 —Señor.
 
-—¿Cómo va esa rodilla?
+—¿Ya cenaste?
 
-—Avisa, señor. Para mañana, agua.
+—Todavía no, señor.
 
-—Entonces mañana no cargas nada. Que cargue el muchacho. —Le tendió un óbolo, por la rodilla—. Quiero que me averigües una cosa, sin prisa y sin preguntarle a ella. La escriba chica de la reina. La que repartía en la orilla.
+—Entonces cena primero, y mañana no cargues nada. Que cargue el muchacho. —Le tendió un óbolo—. Quiero que me averigües una cosa, con calma y sin preguntarle a ella. La escriba chica de la reina. La que repartía en la orilla.
 
 —La de la mancha en el dedo.
 
 —Esa. De quién es hija. En qué barrio vive su gente. Quién le enseñó.
 
-Hilas esperó, por si había más. A veces había un porqué, y le gustaba oírlo.
+El esclavo esperó, por si había más. A veces había un porqué, y le gustaba oírlo.
 
 —¿Para mandarle algo, señor?
 
 —Más adelante. No hay prisa. A ella y a mí nunca nos ha corrido prisa.
 
-El esclavo no entendió y no preguntó. Salió. Él se quedó oyendo cómo se alejaba el paso desigual entre las tiendas.
+El esclavo no entendió y no preguntó. Salió. Él se quedó oyendo cómo se alejaban sus pasos entre las tiendas.
 
 Alisó la tira sobre la rodilla, con la palma, como se le alisa el pelo a una niña antes de mandarla a la calle. Pasó la yema por una *sigma*, por el ángulo de más. La tinta era buena y no manchaba.
 

@@ -70,7 +70,7 @@ Detrás de la silla había un altar chico, de viaje, de los que se desarman: una
 
 Con este sí.
 
-Lo supo con la misma tranquilidad con que, en la nieve de Armenia, había sabido que con el otro no. El otro quería que lo quisieran, y lo conseguía, y ahí se le acababa el camino: un hombre querido es un hombre al que se le perdona, y a lo que se le perdona no se le reza. Este no quería que lo quisieran. Quería que le debieran. Tenía un padre en el cielo por decreto y un altar que cabía en una caja, y con eso y con paciencia se podía hacer la obra entera. Bastaría con no estorbarle. Con ponerle delante, de vez en cuando, la frase.
+Lo supo con la misma tranquilidad con que, en la nieve de Armenia, había sabido que con el otro no. Este no quería que lo quisieran: quería que le debieran, y con eso, un altar que cabía en una caja y un poco de paciencia se podía hacer la obra entera.
 
 —Te vas a quedar —dijo el muchacho. No era una pregunta ni una invitación—. Vas a comer con los tribunos. Si lo que trajiste es cierto, hablamos después.
 

@@ -2,7 +2,7 @@
 
 *Samos y Priene, primavera del 32 a.C.*
 
-Irene contaba bueyes.
+Antes de Atenas hubo una isla, y antes de que Planco se fuera hubo una primavera en que nadie pensaba en irse. En Samos, Irene contaba bueyes.
 
 Cada ciudad había mandado uno para el sacrificio, por orden del general, y alguien tenía que saber cuáles ya habían cumplido. Llevaba noventa y siete. Los tenían en un corral junto al puerto de Samos, con las guirnaldas ya puestas, y los bueyes se las comían unos a otros con una calma que a ella le daba envidia. Del otro lado del estrecho, medio mundo fundía bronce y cortaba remos. Aquí había flautas.
 

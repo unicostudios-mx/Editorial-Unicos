@@ -24,7 +24,7 @@ Irene dejó de respirar un momento. Eran sus palabras, en su orden. Habían cruz
 
 —¿Con qué otra cosa?
 
-Tirso no contestó, y con eso contestó.
+Tirso no contestó. No hacía falta.
 
 Hablaron mucho. Irene hizo lo que le habían mandado: oyó. La reina pedía el reino para sus hijos. Tirso prometía esperanza, que es lo que promete el que no trae poderes. Ella preguntaba cuánta. Él decía que César era joven y que a los jóvenes les gusta ser generosos donde se vea. Dos veces la sandalia se acercó a la silla. Dos veces la reina se rio, con la risa de trabajo, la que Irene le conocía de las audiencias con acreedores.
 
@@ -108,9 +108,9 @@ Irene la oyó tres veces en un día. Se la dijo la pescadera de la puerta de la 
 
 Irene pidió que se la repitiera. Tais se la repitió igual. Ese era el asunto. La gente, cuando repite, cambia: quita, pone, exagera, se equivoca de nombre. Esta venía entera de boca en boca, como moneda recién acuñada. *César juró no dejar piedra sobre piedra; más vale morir en cada calle.*
 
-La escribió en la cera y la miró como miraba una firma dudosa. Dos mitades. La primera no se podía comprobar. La segunda no era una orden: era un consejo, y de los que suenan a valor. Cabía en una boca. No pedía nada para quien la inventó. Tenía la hechura de las otras cuatro: la del Cidno, la del gimnasio, la del Nilo, la de las velas.
+La escribió en la cera y la miró como miraba una firma dudosa. Dos mitades. La primera no se podía comprobar. La segunda no era una orden: era un consejo, y de los que suenan a valor. No pedía nada para quien la inventó. Tenía la hechura de las otras cuatro: la del Cidno, la del gimnasio, la del Nilo, la de las velas.
 
-Él estaba del otro lado del desierto, en el séquito del que venía. Pero nunca había necesitado estar para que sus frases caminaran. Alguien se la estaba sembrando adentro. Alguien había preguntado en Racotis por una casa.
+Él estaba del otro lado del desierto, en el séquito del que venía. Pero nunca había necesitado estar para que sus frases caminaran. Alguien se la estaba sembrando adentro, y él siempre había tenido quien le cargara las cosas. Hilas: la lana que el amo ya no usaba, los modales aprendidos de verlo, las manos lavadas en su jofaina. Ese era el que había preguntado en Racotis por una casa.
 
 Tardó una noche en entender para qué servía, y cuando lo entendió se levantó a vomitar.
 

@@ -26,7 +26,7 @@ La reina se detuvo delante de él. No era alta. No le hacía falta.
 
 —Entonces escribe más rápido. A ese paso, cuando termines la carta van a tener otro dictador y habrá que empezarla de nuevo.
 
-Al liberto se le cayó el cálamo. Iras, que doblaba vestidos en un rincón, se tapó la boca. Diomedes no levantó la cara de su hoja; la tenía a un palmo de la nariz, como siempre, y la reina le había dicho una vez, delante de todos, que por eso sus cartas olían mejor que las de nadie.
+Al liberto se le cayó el cálamo. Iras, que doblaba vestidos en un rincón, se tapó la boca. Diomedes no levantó la cara de su hoja; la tenía pegada a la cara, como siempre, y la reina le había dicho una vez, delante de todos, que por eso sus cartas olían mejor que las de nadie.
 
 Irene escribía de derecha a izquierda, con el pincel fino, y hasta ahí iba bien. Sabía las fórmulas. Su padre las copiaba en el templo de Serapis desde antes de que ella naciera y se las había hecho repetir en lugar de canciones. Se atoró en la cuarta frase.
 

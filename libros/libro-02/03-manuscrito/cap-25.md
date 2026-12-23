@@ -80,9 +80,13 @@ De día, la reina probaba venenos.
 
 Se hacía en el patio de la cárcel, con condenados a muerte, y el médico Olimpo llevaba la cuenta en una tablilla de tres columnas: qué, cuánto, en cuánto tiempo. Irene la pasaba en limpio cada tarde. Aprendió así que lo que mata rápido duele, y que lo que no duele tarda. La reina leía la lista como leía las de impuestos, con una uña en el margen. Fue tachando. Al final quedó un solo renglón sin raya, y no era una sustancia sino un animal: sueño pesado, sudor en la cara, nada más.
 
-La otra lista fue peor.
+La otra lista le costó más.
 
-Junto al templo de Isis la reina se había hecho construir un sepulcro de dos pisos, con puertas que no se abrían: se dejaban caer desde arriba, y ya. Ahí mandó subir todo. Irene estuvo nueve días con dos pesadores y un sacerdote que sellaba cada caja, y lo asentó como se asienta una cosecha. Oro, en lingote y labrado. Plata. Esmeraldas. Perlas, por peso, porque contarlas era ofenderlas. Ébano. Marfil. Canela, tantos fardos que al tercer día dejó de olerla. El décimo día subieron otra cosa, y esa no venía en ninguna orden escrita: leña de la que hace buena tea, y estopa. La acomodaron encima y alrededor, con oficio, dejando corredores para el aire.
+Junto al templo de Isis la reina se había hecho construir un sepulcro de dos pisos, con puertas que no se abrían: se dejaban caer desde arriba, y ya. Ahí mandó subir todo, y el inventario se lo encargó a Irene. Fue la única cuenta que le pasó por lo de Accio.
+
+—Lo de tu mesa —dijo, sin alzar la vista del sello—. Ya sé lo que pasa cuando un papel tuyo sale. Hazme uno que no salga.
+
+Irene estuvo nueve días con dos pesadores y un sacerdote que sellaba cada caja, y lo asentó como se asienta una cosecha. Oro, en lingote y labrado. Plata. Esmeraldas. Perlas, por peso, porque contarlas era ofenderlas. Ébano. Marfil. Canela, tantos fardos que al tercer día dejó de olerla. El décimo día subieron otra cosa, y esa no venía en ninguna orden escrita: leña de la que hace buena tea, y estopa. La acomodaron encima y alrededor, con oficio, dejando corredores para el aire.
 
 Irene escribió al pie: *leña, cuarenta cargas; estopa, dieciocho fardos*. Después hizo la suma de lo de arriba, porque una lista sin suma la ponía nerviosa.
 
@@ -124,7 +128,7 @@ No a César: a César no se le escribe desde una cancillería enemiga sin que la
 
 Usó la letra de entonces, redonda, de buena alumna, para que él supiera quién sin que hiciera falta firma.
 
-No pidió piedad. A un hombre así la piedad no le sirve: no puede repetirla en voz alta delante de un ejército. Le mandó tres frases, cortas, de las que caben en una boca. Había aprendido a hacerlas de quien mejor las hacía.
+No pidió piedad. A un hombre así la piedad no le sirve: no puede repetirla en voz alta delante de un ejército. Le mandó tres frases, cortas, de las que se pueden repetir. Había aprendido a hacerlas de quien mejor las hacía.
 
 *Por si un día tu discípulo necesita perdonar una ciudad y le hace falta un porqué, aquí van tres. Uno: la fundó Alejandro, y el que la respeta lo hereda. Dos: es la más grande y la más hermosa que va a tener; entera paga cada año, quemada paga una vez. Tres: tú. Que diga que lo hace por su maestro. A un hombre joven le cuesta menos deberle un favor a un filósofo que a una reina.*
 
@@ -132,7 +136,7 @@ Debajo dejó un espacio. Después, en letra más chica, lo que no podía decirse
 
 La mano izquierda le pidió el cálamo. No se lo dio.
 
-La carta salió en el corazón de un rollo en blanco, de papiro de segunda, entre otros veinte iguales. Los llevaba Hermias, el mercader del Emporio que le surtía a la cancillería desde hacía doce años y que cargaba para Rodas en la primera nave que se atreviera con el invierno. Irene le pagó el rollo al doble. Hermias no preguntó. Era el mejor rasgo de su casa.
+*Uno que no salga.* Salió en el corazón de un rollo en blanco, de papiro de segunda, entre otros veinte iguales. Los llevaba Hermias, el mercader del Emporio que le surtía a la cancillería desde hacía doce años y que cargaba para Rodas en la primera nave que se atreviera con el invierno. Irene le pagó el rollo al doble. Hermias no preguntó. Era el mejor rasgo de su casa.
 
 ***
 

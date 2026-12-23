@@ -6,7 +6,7 @@ Al tercer día Tecla ya tenía un método, y el método olía a lana hervida.
 
 De día, el cuarto de las ofrendas: anaquel por anaquel, de izquierda a derecha, cada cosa con su renglón. *Exvotos de barro, piernas, cuarenta y una. Orejas, diecisiete. Casco, uno, sin dueño.* De noche, el rollo. Había probado a abrirlo en seco la primera vez y crujió como una hoja de parra en noviembre, así que lo trataba como a un enfermo. Ponía sobre el brasero una olla de agua, atravesaba dos varas encima, acostaba el rollo en las varas bajo un lienzo húmedo y contaba hasta trescientos. Con el vapor el papiro se acordaba de que había sido planta. Entonces cedía un palmo. Un palmo era una columna. Si le pedía dos, crujía.
 
-Copiaba la columna en cera mientras seguía blanda, con su taquigrafía, y la pasaba luego a letra entera. Los renglones en los otros signos, los que no eran griegos, los copiaba como dibujos. Después lo dejaba descansar hasta la noche siguiente. Por el grueso del cilindro no quedaban muchas. Pocas más que días.
+Copiaba la columna en cera mientras seguía blanda, con su taquigrafía, y la pasaba luego a letra entera. Los renglones en los otros signos, los que no eran griegos, los copiaba como dibujos. Después lo dejaba descansar hasta la noche siguiente. Por el grueso del cilindro no quedaban muchas. Pocas más que días. Las leía con el tercer renglón por delante, *Esta ciudad no*, igual que se lee una cuenta de la que ya se sabe el total y no lo que se pagó. Eso estaba al final, y el final lo tenía otro.
 
 El agua caliente se la daba la Pitia.
 

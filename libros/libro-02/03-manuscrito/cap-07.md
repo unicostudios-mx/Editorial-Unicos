@@ -112,6 +112,8 @@ Irene hizo la cuenta con los labios.
 
 Así pasó la semana. Él preguntaba; ella contestaba cada vez más largo. Una tarde se descubrió esperando la pregunta, y eso la puso en guardia más que cualquier grosería.
 
+Entre las tablillas que él le prestaba de modelo venía una cuenta que no era de la barca: *Éfeso. Hiedra, tres días de carretas. Sátiros, por cabeza.* La fecha caía dos semanas antes de la entrada del general. Irene la copió con lo demás; copiaba todo.
+
 Fue por eso que lo dijo. Estaban solos al pie de la barca; el esclavo había ido por agua. Ella contaba remos y él revisaba el dorado de la popa con las manos a la espalda.
 
 —Yo lo vi a usted en Roma —dijo Irene, sin dejar de contar—. Hace tres años. En el funeral, junto a una estatua. Era el único que se había afeitado.

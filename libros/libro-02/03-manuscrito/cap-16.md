@@ -54,15 +54,7 @@ Con ese sí.
 
 Pero a ese no le había dado nada todavía, y no se llega a una casa nueva con las manos vacías. Tampoco con poca cosa. Tenía que ser un regalo que solo él pudiera hacer.
 
-El rey le ofrecía fruta. La aceptó, elogió los albaricoques secos, que eran de la tierra, y siguió pensando.
-
-¿Qué le faltaba al de Roma? Soldados tenía. Dinero, menos, pero eso se arregla. Le faltaba un enemigo que se pudiera enseñar. Romano contra romano era una guerra civil más, y de esas la gente estaba harta; nadie le levanta altares al que gana una guerra civil.
-
-Ahora bien: un rey de Oriente. Un hombre coronado de hiedra, vestido de azafrán, subido en un carro, haciéndose llamar dios en una ciudad extranjera, junto a una reina. Repartiendo provincias de Roma entre unos niños disfrazados.
-
-Contra eso sí se podía ser el salvador de algo.
-
-Y eso se podía fabricar. Estaba casi hecho. Le faltaba un grado.
+El rey le ofrecía fruta. La aceptó, elogió los albaricoques secos, que eran de la tierra, y siguió pensando. Lo que había que llevar ya lo sabía. Estaba casi hecho.
 
 Sonrió. El rey creyó que era por los albaricoques y sonrió también.
 

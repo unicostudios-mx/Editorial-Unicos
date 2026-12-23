@@ -4,59 +4,29 @@
 
 En la casa de Racotis se cenaba con una sola lámpara, y la lámpara tenía dueño.
 
-Era de Petosiris. La encendía él, le cortaba la mecha él y la ponía donde a él le servía, que era junto a su plato, porque después de cuarenta años de copiar himnos para el templo de Serapis ya solo veía lo que le quedaba a un palmo. Tais decía que en esa casa se cenaba a oscuras para que su padre pudiera encontrar las lentejas. Lo decía todas las noches, con las mismas palabras, y todas las noches Petosiris le contestaba que el aceite no lo regalaban.
+Era de Petosiris. La encendía él, le cortaba la mecha él y la ponía junto a su plato, porque después de cuarenta años de copiar himnos para el templo de Serapis ya solo veía lo que le quedaba a un palmo. Tais decía que en esa casa se cenaba a oscuras para que su padre pudiera encontrar las lentejas.
 
-Irene llegaba de palacio cuando ya habían servido y se sentaba en la orilla de la luz.
-
-Llevaba medio año de vuelta de Tarso y no le había contado a nadie lo que traía.
-
-No encontraba la redacción. Había tocado una cara de barro en un patio de servicio y se había muerto en una calle de Corinto, con las hormigas a un dedo de la boca, hacía ciento cinco años. No cabía en ninguna frase que se le pudiera decir a un padre. De aquella vida le quedaba el final completo, hora por hora, y del resto casi nada: el precio de una carta, el nombre de un perro, un banco entre dos columnas. Era como heredar el archivo de una casa y que solo se hubiera salvado el último rollo.
+Irene llegaba de palacio cuando ya habían servido y se sentaba en la orilla de la luz. Llevaba medio año de vuelta de Tarso y no le había contado a nadie lo que traía. No encontraba la redacción. Se había muerto en una calle de Corinto hacía ciento cinco años: eso no cabía en ninguna frase que se le pudiera decir a un padre.
 
 Y luego estaba la mano.
 
 —Sherit —dijo su padre, sin levantar la vista del plato—. La izquierda.
 
-La tenía sobre la mesa. Con la uña había estado rayando la madera: tres letras, y una de ellas era un círculo con un palito, que no pertenecía a ningún alfabeto que le hubieran enseñado en esa casa. La metió debajo del muslo y se sentó encima.
+La tenía sobre la mesa. Con la uña había estado rayando la madera: tres letras, y una de ellas no pertenecía a ningún alfabeto que le hubieran enseñado en esa casa. La metió debajo del muslo y se sentó encima.
 
-—Estaba quieta.
-
-—Esa mano nunca ha estado quieta. Está esperando a que yo me muera.
+—Esa mano nunca ha estado quieta —dijo Petosiris—. Está esperando a que yo me muera.
 
 —Entonces va a esperar mucho —dijo Tais—, porque usted no gasta ni en morirse.
 
-Petosiris se rio con la boca llena. Así cenaban. A veces Irene pensaba que podía quedarse en eso, sentada sobre su mano, y que lo de Tarso se le iría secando como una tinta mal hecha.
+Así cenaban. Luego amanecía y había que volver a palacio, y en palacio ese invierno nadie contaba el aceite.
 
-Luego amanecía y había que volver a palacio, y en palacio ese invierno nada se secaba.
-
-Diomedes la mandó a las cocinas con una tablilla para el mayordomo: la lista de los que cenaban esa noche con el general. Doce nombres.
-
-El mayordomo no estaba. Estaba un cocinero al que ella conocía de vista, de los de los asados, hablando con un muchacho griego de manto raído que traía bajo el brazo un estuche de médico y en la cara un hambre de estudiante. Se llamaba Filotas y era de Anfisa.
-
-—Vengan a ver —dijo el cocinero—. Esto no lo van a ver en otro lado.
-
-Los metió por una puerta baja. El calor les dio en la cara como una mano.
-
-Eran ocho jabalíes. Enteros, cada uno en su asador, cada asador con su esclavo dándole vuelta, y no iban parejos: el primero ya goteaba, dorado; el último estaba todavía pálido, con las cerdas del lomo recién chamuscadas.
-
-Filotas contó con el dedo.
-
-—¿Cuántos cenan?
-
-Irene levantó la tablilla.
-
-—Doce.
-
-—Doce —dijo el cocinero, encantado—. Pero el asado tiene un punto, y el punto dura lo que tarda uno en decirlo. Y nadie sabe a qué hora va a pedir de cenar el general. A lo mejor ahorita. A lo mejor pide vino primero y se le va la hora. Así que no se hace una cena. Se hacen ocho, escalonadas. A la hora que truene los dedos, hay una en su punto.
+Diomedes la mandó a las cocinas con la lista de los que cenaban esa noche con el general. Doce nombres. En los asadores había ocho jabalíes, enteros, y no iban parejos: el primero ya goteaba, dorado; el último estaba todavía pálido. El cocinero se lo explicó con orgullo. Nadie sabía a qué hora iba a pedir de cenar el general, así que no se hacía una cena: se hacían ocho, escalonadas, y a la hora que tronara los dedos había una en su punto.
 
 —¿Y las otras siete? —dijo Irene.
 
-—¿Qué tienen?
-
-—¿Quién se las come?
-
 El cocinero la miró como si le hubiera preguntado adónde se va el humo.
 
-Ella hizo la cuenta de todos modos: ocho jabalíes diarios por lo que faltaba de invierno. Con eso su padre habría alumbrado Racotis entero hasta la crecida.
+Ella sumó de todos modos: ocho jabalíes diarios por lo que faltaba de invierno. Con eso su padre habría alumbrado Racotis entero hasta la crecida.
 
 Junto al sexto jabalí había un hombre recargado en la pared.
 
@@ -102,7 +72,7 @@ Entonces se apagó la lámpara.
 
 No hubo viento. Fue un soplo, uno solo, por el ventanuco de la calle, bien apuntado. La oscuridad les cayó encima y Tais gritó. Afuera alguien se rio.
 
-No era la de la reina. Era de hombre, ancha, de campamento.
+La risa era de hombre, ancha, de campamento.
 
 —El viento —dijo Petosiris en lo oscuro.
 
@@ -119,6 +89,10 @@ Estaba recargado junto al ventanuco, doblado de risa. De cerca olía a mosto y a
 —No ve. Tarda. Le tiemblan las manos y no deja que nadie más la toque.
 
 Adentro se oía a Petosiris tentar la mesa, el pedernal que resbalaba, una maldición en voz baja dirigida a un dios menor.
+
+—Asómate —dijo Irene—. Ve cuánto tarda.
+
+Él se asomó, todavía sacudiéndose. Una chispa, otra. La mano del viejo buscaba la mecha con las yemas, la perdía, volvía a empezar. A la sexta chispa a él se le había acabado la risa en la cara, aunque el cuerpo se le siguió moviendo un poco, solo, igual que una cuerda después de la nota.
 
 —Esa risa no es tuya —dijo Irene—. Así se ríe él cuando a un criado se le cae la charola. Te la oí en las barcas. En Tarso te reías para adentro, como quien se acuerda de algo.
 
@@ -188,11 +162,17 @@ Irene se sentó dos escalones arriba, para no tener que mirarle la barba.
 
 —Un trago.
 
-Irene lo tomó para no despreciarlo. Bajó a su casa por las calles vacías con el sabor en la boca, haciendo planes como quien pasa en limpio.
+Irene lo tomó para no despreciarlo.
+
+—El día que zarpe, ven a este escalón —dijo él—. Aquí me vas a encontrar, viendo cómo se le achica la vela. Y para la crecida le llevo a tu padre una mecha encendida, con mi cara. Sin barba. Apúntalo, si quieres.
+
+Ella no lo apuntó. Contó los escalones desde el agua, que era su manera: el séptimo. Bajó a su casa por las calles vacías con el sabor en la boca, haciendo planes como quien pasa en limpio.
 
 En primavera el muelle se llenó de bultos. La reina despidió al general vestida de reina, de pie, con la espalda de los relieves. Irene estaba tres pasos atrás con la tablilla del embarque: tantas ánforas, tantos cofres, criados y músicos del general, tantos.
 
 Le faltaba cerrar ese renglón.
+
+Miró primero la escalinata. En el séptimo escalón alguien había dejado un costal.
 
 Lo vio cuando soltaron las amarras. Estaba en la cubierta de popa, entre los flautistas, ancho, con la barba al viento, y miraba hacia mar abierto. Un marinero pasó a través de él con un rollo de cuerda.
 

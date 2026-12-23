@@ -20,3 +20,9 @@
 - **Qué se hizo:** lectura completa de los 35 capítulos contra biblia, notas, arquitectura y decisiones. 39 correcciones numeradas, con ediciones en 23 capítulos (detalle en `continuidad-borrador0-v2.md`); el cap. 19 se reordenó para seguir a Plutarco (Éfeso, Samos, Atenas). Biblia, notas y arquitectura actualizadas; nombres menores y objetos subidos a la biblia.
 - **Qué se decidió:** D2-23 (desviaciones de escaleta aceptadas; Delio cambió de bando tres veces).
 - **Qué sigue:** diez pendientes para el editor en el informe; los de más peso, el traslape de los caps. 19 y 20 y el cap. 10, que señala a Delio antes del 22.
+
+## 2026-12-23 — Borrador 0 de la versión 2 y Puerta 2
+- **Qué se hizo:** 35 capítulos y nota final (67651 palabras). Pase de continuidad (39 correcciones) y de crítico (nueve de diez órdenes ejecutadas). Entrega en `04-entrega.md`.
+- **Qué se decidió:** D2-23 (desviaciones aceptadas) y D2-24 (cierre del pase; antagonista a la vista).
+- **Preguntas abiertas:** P11 a P14, con su suposición.
+- **Qué sigue:** Nico lee. Después: cotejo del investigador, alineación con el Libro 1 nuevo, espejo en inglés.

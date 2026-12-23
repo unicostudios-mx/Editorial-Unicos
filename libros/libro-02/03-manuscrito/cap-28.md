@@ -14,7 +14,7 @@ Era una buena respuesta. Te lo digo como gente de teatro: era la respuesta de al
 
 Esa noche Antonio cenó con sus amigos.
 
-Yo estaba en la puerta de servicio, en mi marco, que ya me conocía la espalda. Tú me habías pedido una cosa en el escalón del hielo y yo llevaba días cargándola como se carga una piedra en el zapato. Había dicho que sí. No había decidido nada. Conmigo son dos cosas distintas; pregúntale a quien quieras.
+Yo estaba en la puerta de servicio, en mi marco, que ya me conocía la espalda. Tú me habías pedido una cosa en el escalón del hielo y yo llevaba días cargándola. Había dicho que sí. No había decidido nada. Conmigo son dos cosas distintas; pregúntale a quien quieras.
 
 No me muevas el pie. Mi hermano tiene la cabeza encima y le costó llegar.
 
@@ -36,13 +36,13 @@ Yo soy Bromio. El que hace ruido. Es de las pocas cosas de mi nombre que nunca f
 
 A medianoche la ciudad estaba callada.
 
-No callada de dormir. Callada de miedo. Trescientas mil personas que saben que las van a tomar al amanecer y no saben cómo. Se oían perros. Se oía el mar contra Faro. Las ventanas cerradas y con luz detrás; nadie dormía. Hay una quietud que solo tienen las ciudades sitiadas, la de una grada llena un momento antes de que salga el actor. Esa.
+Callada de miedo, no de sueño. Trescientas mil personas que saben que las van a tomar al amanecer y no saben cómo. Se oían perros. Se oía el mar contra Faro. Las ventanas cerradas y con luz detrás; nadie dormía. Hay una quietud que solo tienen las ciudades sitiadas, la de una grada llena un momento antes de que salga el actor. Esa.
 
 Salí a la calle por donde sale la basura.
 
 Y empecé.
 
-Te voy a decir qué saqué, porque no fue magia. Fue inventario, y tú de eso entiendes. Uno de nosotros es lo que le dieron. No tengo otro material. Cada fiesta que me hicieron de verdad la traigo adentro, como un actor trae todas las funciones que hizo, y esa noche las saqué todas.
+Te voy a decir qué saqué, porque no fue magia. Fue inventario, y tú de eso entiendes. Esa noche saqué, una por una, las fiestas que me hicieron de verdad.
 
 Saqué una flauta. Una entrada de coro que una familia de actores se ha pasado de padre a hijo desde antes de Corinto, con una nota de más al final. La nota es un error. Alguien se equivocó hace siglos y nadie lo corrigió, y se fue heredando como se heredan las narices.
 
@@ -66,7 +66,7 @@ Mi sacerdote, el de aquí, lo escribió más de un siglo después, y lo escribi�
 
 Yo bajé de las calles del palacio a la calle grande, la de las columnas, la que cruza de puerta a puerta, y la tomé hacia el oriente. Iba adelante. Iba descalzo. Iba bailando, que es como camino, pero esa vez el baile no era para gustar. Era para llevar.
 
-Y fue la noche más lúcida que he tenido. Más que cualquiera sobrio. Iba borracho de todas mis fiestas juntas y veía con una nitidez que me daba miedo. Veía detrás de cada postigo la cara del que oía. Una vieja con un niño en brazos, tapándole la boca. Un panadero con las manos en la masa, quieto, la masa escurriéndosele entre los dedos. Un esclavo asomado a un techo, haciendo con la mano una seña egipcia contra el mal. Un muchacho que se rio en su ventana, con los ojos muy abiertos, igual que uno se ríe en el teatro la primera vez que entra el coro.
+Y fue la noche más lúcida que he tenido. Más que cualquiera sobrio. Iba borracho de todas mis fiestas juntas y veía con una nitidez que me daba miedo. Veía detrás de cada postigo la cara del que oía. Una vieja con un niño en brazos, tapándole la boca. Un panadero con las manos en la masa, quieto, la masa escurriéndosele entre los dedos. Un esclavo asomado a un techo, haciendo con la mano una seña egipcia contra el mal. Un muchacho que se rio en su ventana, con los ojos muy abiertos.
 
 En una esquina había dos soldados de la guarnición, con el escudo al pie y la lanza derecha. Me oyeron venir. No voltearon hacia el ruido; voltearon uno hacia el otro. Se miraron lo que tarda en pasar un cortejo. Luego el más viejo recargó la lanza en la pared, despacio, como se deja la herramienta al acabar el jornal, y el otro lo imitó. Se sentaron en el escalón. Ahí los dejé.
 
@@ -90,13 +90,13 @@ Hubo uno que salió a la calle.
 
 Dormía en un cuarto de alquiler, en el barrio de los griegos pobres. Lo despertó la flauta. Y reconoció la tonada: no la de Éfeso ni la de Samos, sino la que su padre le enseñó de niño, la de la nota de más. Nadie más en el mundo la toca así.
 
-Eumelo salió descalzo, en camisa, con el mechón parado. No llevó la máscara; después se lo reprochó, se lo oí. Tomó la calle grande y siguió el ruido hacia el oriente. No vio nada. Iba entre el ruido como se va en la lluvia. Pasó junto a los dos soldados del escalón, que le dijeron algo, y no les contestó. Caminó detrás de mí todo el trecho que faltaba, sin saber detrás de quién, con la boca abierta, tarareando.
+Eumelo salió descalzo, en camisa, con el mechón parado. No llevó la máscara; después se lo reprochó, se lo oí. Tomó la calle grande y siguió el ruido hacia el oriente. No vio nada. Pasó junto a los dos soldados del escalón, que le dijeron algo, y no les contestó. Caminó detrás de mí todo el trecho que faltaba, sin saber detrás de quién, con la boca abierta, tarareando.
 
-Fue el único. Eso el de Queronea no lo supo: en esa procesión hubo un hombre. Uno, de cuarenta y dos años, con la nariz rota, que creía ir siguiendo un presagio.
+Fue el único. Eso no quedó escrito: en esa procesión hubo un hombre. Uno, de cuarenta y dos años, con la nariz rota, que creía ir siguiendo un presagio.
 
-La puerta de afuera era grande, de piedra, con dos torres. Del otro lado, no muy lejos, se veían las fogatas de César, como se ven desde la grada las lámparas del fondo del escenario.
+La puerta de afuera era grande, de piedra, con dos torres. Del otro lado, no muy lejos, se veían las fogatas de César.
 
-Ahí lo hice más fuerte. Junté todo: las del hielo, los del lagar, los dados, el chorro, Samos, la flauta con su nota. Lo hice sonar en la puerta tan alto como suena un teatro lleno cuando se pone de pie. Para que lo oyeran en palacio. Para que lo oyeran en las tiendas. Para que nadie pudiera decir después que el Nuevo Dioniso murió en Alejandría. Que dijeran lo que dijeron: que el dios se fue.
+Ahí lo hice más fuerte. Junté todo: las del hielo, los del lagar, el chorro, Samos, la flauta con su nota. Lo hice sonar en la puerta tan alto como suena un teatro lleno cuando se pone de pie. Para que lo oyeran en palacio. Para que lo oyeran en las tiendas. Para que nadie pudiera decir después que el Nuevo Dioniso murió en Alejandría. Que dijeran lo que dijeron: que el dios se fue.
 
 Y crucé.
 
@@ -104,9 +104,9 @@ Del otro lado fui soltando. Primero lo de Éfeso, que se lo tragó lo oscuro del
 
 No había qué guardar.
 
-Te lo dije en el escalón y no me creí yo mismo. Lo que se saca así no vuelve a entrar. Busqué la flauta. Busqué a las de la montaña. Busqué el chorro de la jarra, que era lo más chico y pensé que se habría quedado en algún doblez. Nada. Los grillos. Las fogatas lejos.
+Te lo dije en el escalón y no me creí yo mismo. Busqué la flauta. Busqué a las de la montaña. Busqué el chorro de la jarra, que era lo más chico y pensé que se habría quedado en algún doblez. Nada. Los grillos. Las fogatas lejos.
 
-Me toqué la cara con las dos manos, como se la toca uno después de una fiebre. Era la mía. La de antes, la flaca, con más arrugas. No la sentía así desde Éfeso. Y detrás de la cara no había nadie en casa.
+Me toqué la cara con las dos manos. Era la mía. La de antes, la flaca, con más arrugas. No la sentía así desde Éfeso. Y detrás de la cara no había nadie en casa.
 
 Adentro, en el umbral, estaba Eumelo. Lo oía respirar. No cruzó; un hombre sensato no sale de una ciudad sitiada hacia el enemigo por seguir una música. Se quedó con las manos colgando, mirando lo oscuro por donde se había ido el ruido. Al rato dijo, bajito, a nadie:
 

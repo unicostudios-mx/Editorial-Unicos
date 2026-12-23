@@ -78,7 +78,7 @@ Su letra.
 
 No la que usaba ahora, la redonda de cancillería que le había enseñado su padre. La otra. La que le salía cuando escribía dormida. Renglones apretados, de alguien con prisa, en griego, y aquí y allá, a media línea, unas palabras en signos que no eran griegos y que tampoco supo leer, aunque la mano izquierda se le movió sola sobre la rodilla, como quien tararea.
 
-Leyó el primer renglón. *Para la que venga. Soy tú. No tengo tiempo de explicarlo mejor.*
+Leyó el primer renglón. *Para la que venga. Soy tú. No tengo tiempo de explicarlo mejor.* El papiro crujió y no quiso abrirlo más; alcanzó a ver los dos renglones de abajo. *Corinto ardió. Esta ciudad no. Lo que costó está al final.*
 
 Enrolló despacio. Le temblaban las manos y se dio permiso un momento.
 
@@ -86,7 +86,7 @@ Luego, porque era copista antes que cualquier otra cosa, revisó el final del ro
 
 No estaba podrido. Estaba rasgado.
 
-Era un corte irregular pero limpio, de arriba abajo, con las fibras todavía tiesas. Alguien le había arrancado al rollo la última columna. Con la mano, sin cuchillo. Y no hacía poco: el borde estaba igual de oscuro que el resto.
+Era un corte irregular pero limpio, de arriba abajo, con las fibras todavía tiesas. Alguien le había arrancado al rollo la última columna. El final. Con la mano, sin cuchillo. Y no hacía poco: el borde estaba igual de oscuro que el resto.
 
 Tecla envolvió el molde y el rollo en su propio manto y salió al frío sin él.
 

@@ -21,3 +21,7 @@ Abierta el 2026-09-20; sin respuesta en 72 horas. Se adoptan los defaults como c
 | P8 | ¿El título de trabajo «El nuevo Dioniso» se queda, o lo pasamos por el agente mercado como se hizo con el Libro 1? | Se queda como título de trabajo; el agente mercado propone terna en la entrega de la Puerta 2. | Abierta |
 | P9 | El brief de saga pide ~110–120k por cuaderno; el Libro 1 quedó en 66k (D-020) y este brief pide 55–70k. ¿La saga entera adopta el "tamaño natural" como regla? | Sí: cada cuaderno en su tamaño natural; el brief de saga se actualizará si Nico lo confirma. | Abierta |
 | P10 | ¿El acontecimiento del Libro 2 es la caída de Alejandría (44–30 a.C.) o la entrada de Roma a Grecia (Corinto, 146 a.C.)? | Nico eligió Alejandría, con Corinto como arranque (D2-16 RATIFICADA). | Cerrada |
+| P11 | ¿El antagonista a la vista del lector desde el capítulo 7, o misterio real hasta el 22? | A la vista (D2-24). | Abierta |
+| P12 | Ella salva la ciudad entregando a la reina. ¿Así, o una heroína más limpia? | Así (D2-20). | Abierta |
+| P13 | ¿Sigue sirviendo el título «El nuevo Dioniso» ahora que la protagonista es ella? Sustituye a P8. | Título de trabajo; terna del agente mercado al aprobar. | Abierta |
+| P14 | ¿Tecla, de familia cristiana, se queda? | Sí (D2-21). | Abierta |

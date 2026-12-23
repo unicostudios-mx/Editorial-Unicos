@@ -14,7 +14,7 @@ No subí a la roca. Mi hermana me había dicho que no subiera, y hay cosas que s
 
 Estaba vacío. Era temprano en el año para las fiestas, y además ya nadie tenía ganas de fiestas en Grecia: todo el mundo estaba mandando hombres o escondiéndolos. Entré por el lado, por donde entran los coros, y me senté en la orquesta, en el círculo de tierra apisonada, en el centro, donde se para el que va a decir algo importante.
 
-Desde ahí se ve subir la grada. Y arriba, en la última fila, se veían todavía los agujeros de los postes de la enramada. Te conté de la enramada: la gruta de ramas que él mandó armar encima de mi teatro, con tambores y pieles de cervato, para beber ahí con sus amigos desde el amanecer mientras Atenas lo miraba. Los postes los habían quitado. Los agujeros no. Cuatro o cinco, en la piedra. Nadie los había tapado, y me quedé viéndolos como se le ve a uno la cicatriz de una muela.
+Desde ahí se ve subir la grada. Y arriba, en la última fila, se veían todavía los agujeros de los postes de la enramada. Te conté de la enramada. Los postes los habían quitado. Los agujeros no. Cuatro o cinco, en la piedra. Nadie los había tapado, y me quedé viéndolos.
 
 Arriba de los agujeros está la roca. Y en el muro de la roca, del lado que da al teatro, había un grupo de figuras que puso ahí un rey de Pérgamo, tu ciudad, hace mucho. Figuras chicas, de dos codos, en fila sobre el muro. Los atenienses contra las amazonas. Los atenienses en Maratón. Los gálatas muriéndose. Y los dioses contra los gigantes.
 
@@ -28,9 +28,9 @@ La estuve mirando mucho rato, con la cabeza echada para atrás, y fui entendiend
 
 Y esa figura me daba de comer. Poquito. Lo que dan las estatuas, que es casi nada: la mirada de los que pasan. Pero me daba, y lo que me daba sabía a él.
 
-Ese día no comí. Me quedé en la orquesta hasta que oscureció. Vino un viejo a barrer, uno de esos que cuidan los teatros entre fiesta y fiesta, y barrió alrededor de mí, como se barre alrededor de un perro dormido. Se fue. Y en la noche se levantó el viento.
+Ese día no comí. Me quedé en la orquesta hasta que oscureció. Vino un viejo a barrer, uno de esos que cuidan los teatros entre fiesta y fiesta, y barrió alrededor de mí sin saberlo. Se fue. Y en la noche se levantó el viento.
 
-Te cuento el viento porque fue de verdad. Un viento del mar, de los que llegan en esa época sin avisar, con nubes bajas que pasaban corriendo por encima de la roca y tapaban y destapaban la luna. Los olivos de la ladera se doblaban todos para el mismo lado. Se oía en las columnas de arriba como se oye en las cuerdas de un barco. Empezó a caer agua, gruesa, de lado.
+Te cuento el viento porque fue de verdad. Un viento del mar, de los que llegan en esa época sin avisar, con nubes bajas que pasaban corriendo por encima de la roca y tapaban y destapaban la luna. Los olivos de la ladera se doblaban todos para el mismo lado. Silbaba en las columnas de arriba. Empezó a caer agua, gruesa, de lado.
 
 Yo estaba sentado en el círculo, con el agua escurriéndome por la barba de él. Saqué tu nota. Ya no se podía leer; la tinta de oficina no aguanta diez meses de sudor. No hacía falta.
 
@@ -68,7 +68,7 @@ Hubo viento. Yo estaba ahí.
 
 Y yo me solté. Eso también fue.
 
-Lo que no sé, escribana, es si la figura cayó porque me solté o si me solté porque ya venía cayendo. No sé si yo la tiré o ella me tiró a mí. Puede que uno de nosotros, cuando deja de agarrarse a su nombre, deje caer también lo que lleva su nombre. Puede que fuera el viento del mar, que ese año sopló recio, y que yo nomás estuviera sentado abajo. El de Queronea dice viento. Los viejos dijeron presagio. Yo digo que me caí. Las tres cosas caben en la misma noche, y no voy a escoger por ti.
+Lo que no sé, escribana, es si la figura cayó porque me solté o si me solté porque ya venía cayendo. No sé si yo la tiré o ella me tiró a mí. Puede que uno de nosotros, cuando deja de agarrarse a su nombre, deje caer también lo que lleva su nombre. Puede que fuera el viento del mar, que ese año sopló recio, y que yo nomás estuviera sentado abajo. Él dice viento. Los viejos dijeron presagio. Yo digo que me caí. Las tres cosas caben en la misma noche, y no voy a escoger por ti.
 
 Esa misma tormenta tiró en Atenas a dos reyes de Pérgamo, enormes, a los que les habían grabado encima el nombre de Antonio. A esos dos nada más, de entre todos los que había. Eso no fui yo. Esa noche no tenía fuerza ni para levantar una copa. Tal vez el viento. Tal vez alguien que tiene su casa en esa roca y estaba harta de leer el nombre de un borracho en sus muros.
 
@@ -86,18 +86,18 @@ Me subí a otro barco, uno de trigo, que iba al oeste, hacia Accio. No a ayudar.
 
 Tienes el cálamo levantado. Llevas un rato sin apuntar; me di cuenta en lo del viejo y no te dije.
 
-—Te escribí.
+Te escribí.
 
 —Tú no escribes.
 
 Me río. No me lo esperaba, y tú tampoco: es la primera vez en seis noches que me río sin estar cobrándote algo. Me duele el pecho, donde la mancha. Vale la pena.
 
-—Te mandé a Eumelo con un higo.
+Te mandé a Eumelo con un higo.
 
 Bajas el cálamo. Esperas. Sabes esperar; es lo que más miedo me da de ti.
 
-—Había una higuera en el patio de Priene —te digo, y me acomodo tu manto en los hombros—. Tú me la habías señalado, con esa cara tuya de corregir una suma. Eumelo no me ve. Nunca me vio. Pero a un actor se le pueden antojar cosas. Se le antojó cortar un higo de los tempranos, envolverlo en una hoja y subirse a un barco de trigo sin saber muy bien para qué. Te lo puso en la mano a medio campamento.
+Había una higuera en el patio de Priene, te digo, y me acomodo tu manto en los hombros. Tú me la habías señalado, con esa cara tuya de corregir una suma. Eumelo no me ve. Nunca me vio. Pero a un actor se le pueden antojar cosas. Se le antojó cortar un higo de los tempranos, envolverlo en una hoja y subirse a un barco de trigo sin saber muy bien para qué. Te lo puso en la mano a medio campamento.
 
 —¿Y ella?
 
-—Te lo comiste delante de él, con todo y cáscara. Entendiste.
+Te lo comiste delante de él, con todo y cáscara. Entendiste.

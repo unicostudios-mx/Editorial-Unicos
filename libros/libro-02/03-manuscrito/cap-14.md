@@ -8,17 +8,11 @@ Petosiris murió en el tercer año de la ausencia del general, en la temporada d
 
 Fueron cuatro años sin Antonio, y a ella le cupieron después en una página.
 
-La reina parió gemelos el otoño en que él se fue, un niño y una niña, y les puso Alejandro y Cleopatra. El general se casó en Roma con la hermana del joven César; la noticia llegó por un mercader antes que por carta, y la reina la oyó de pie, dio las gracias y dictó toda la tarde sin equivocarse en una sola letra. Diomedes fue perdiendo la vista de lejos y luego la de cerca, e Irene fue subiendo en la cancillería al paso de esa ceguera: primero copiaba, luego ponía en limpio, luego redactaba y él firmaba lo que ella le leía. A los veintitrés años escribía las cartas a los reyes. Seguía teniendo el dedo manchado.
+La reina parió gemelos el otoño en que él se fue, un niño y una niña. El general se casó en Roma con la hermana del joven César; la reina oyó la noticia de pie, dio las gracias y dictó toda la tarde sin equivocarse en una sola letra. Diomedes fue perdiendo la vista de lejos y luego la de cerca, e Irene fue subiendo en la cancillería al paso de esa ceguera: primero copiaba, luego ponía en limpio, luego redactaba y él firmaba lo que ella le leía. A los veintitrés años escribía las cartas a los reyes. Seguía teniendo el dedo manchado.
 
-De Bromio supo poco. Llegaban cosas de Atenas, de segunda mano: que al general le habían puesto una enramada sobre el teatro, que lo habían casado con la diosa y había pedido dote. Irene las oía en el corredor y pensaba en un hombre gordo sentado en una grada, riéndose con una risa prestada. Luego pensaba en otra cosa. Había aprendido a cerrar ese renglón.
+Sabía quién había sido. Le faltaba saber para qué. Lo averiguó en Antioquía, ordenando papeles, que era como ella averiguaba todo.
 
-Con lo demás no aprendió nada. Sabía quién había sido. Le faltaba saber para qué.
-
-Lo averiguó en Antioquía, y lo averiguó ordenando papeles, que era como ella averiguaba todo.
-
-El general mandó por la reina en el invierno del cuarto año. No vino Delio esta vez; vino otro, un tal Fonteyo, serio, sin gracia para los guardias. La reina se llevó a los gemelos, a Iras, a Carmión, a media cancillería y sus mejores vestidos, en ese orden de importancia según Carmión y en el inverso según la reina.
-
-Antioquía olía a río y a caballo. Antonio preparaba la guerra contra los partos y la ciudad estaba llena de reyes chicos que venían a ofrecerle arqueros. Recibió a la reina como si se hubiera ido la víspera. A los gemelos, que no conocía, les agregó ahí mismo un nombre a cada uno: al niño, Sol; a la niña, Luna.
+El general mandó por la reina en el invierno del cuarto año. Preparaba la guerra contra los partos y la recibió como si se hubiera ido la víspera. A los gemelos, que no conocía, les agregó ahí mismo un nombre a cada uno: al niño, Sol; a la niña, Luna.
 
 Luego le dio tierras a la madre. Irene las redactó.
 
@@ -28,7 +22,7 @@ Fue una de esas notas.
 
 El borrador decía «Cleopatra, reina». Volvió de la mesa romana con una línea al margen, en letra de amanuense: *Quizá sea más exacto: la diosa más joven.*
 
-Irene la leyó y siguió con el renglón de abajo. Tres renglones después regresó. No era el título, que la reina iba a aceptar encantada. Era el «quizá». Era la cortesía. Había leído ya esa nota, con esas mismas palabras, y no se acordaba dónde.
+Irene la leyó y siguió con el renglón de abajo. Tres renglones después regresó. No la detuvo el título, que la reina iba a aceptar encantada. La detuvo el «quizá», la cortesía. Había leído ya esa nota, con esas mismas palabras, y no se acordaba dónde.
 
 Para una escriba eso es una piedra en la sandalia.
 

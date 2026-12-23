@@ -2,17 +2,11 @@
 
 *Éfeso y Atenas, del invierno al otoño del 32 a.C.*
 
-A media mañana Irene llevaba apuntados once reyes y todavía no le tocaba al de Capadocia.
+—Una reina extranjera en el campamento es un regalo para el enemigo —dijo Planco—. En Roma ya no se habla de una guerra contra Antonio, sino contra una egipcia.
 
-Hacían fila en el pórtico del cuartel, cada uno con su séquito y su regalo, como clientes en casa de un prestamista. Ella tenía la lista: nombre, tierra, cuántos hombres traía, cuánto trigo, qué quería a cambio. Casi todos querían lo mismo, que era la tierra del vecino.
+Lo decía mirando al general con devoción. Irene lo oía desde su banco de la pared por segunda vez en una semana. Abajo, el puerto de Éfeso no se veía de tanto mástil: ochocientas naves con las de carga, doscientas de la reina, y de la reina también veinte mil talentos y el trigo de todo el ejército. Era su único argumento para sentarse en los consejos, y lo usaba completo. Los romanos no la querían ahí. Domicio, el de la barba roja, era el único que no fingía; los demás le decían reina y luego le pedían al general, en latín y a tres pasos, que la mandara a Egipto. Afuera, en el pórtico, once reyes hacían fila con su regalo, como clientes en casa de un prestamista, y casi todos querían la tierra del vecino.
 
-Abajo, el puerto no se veía de tanto mástil. Ochocientas naves con las de carga, decía la cuenta de Diomedes; doscientas las había puesto la reina, y también veinte mil talentos y el trigo de todo el ejército. Eran el único argumento de la reina para sentarse en los consejos, y lo usaba completo.
-
-Los romanos no la querían ahí. Lo decían con buenas maneras, que era peor. Domicio, el de la barba roja, era el único que no fingía: la saludaba por su nombre, sin título, y ella le contestaba por el suyo, y los dos parecían descansar con eso. Los demás le decían reina y luego le pedían al general, en latín y a tres pasos, que la mandara a Egipto a esperar el final de la guerra. Canidio hablaba a favor de que se quedara. En la cancillería se sabía cuánto había costado Canidio; la partida estaba en un libro que Irene no llevaba.
-
-El que más se oponía era Planco.
-
-Irene lo oyó dos veces en una semana, desde su banco de la pared. Lucio Munacio Planco hablaba bien, con una voz redonda de hombre que fue cónsul, y decía que una reina extranjera en el campamento era un regalo para el enemigo: que en Roma ya no se hablaba de una guerra contra Antonio sino contra una egipcia. Lo decía mirando al general con devoción. Era el mismo hombre que en Antioquía se había pintado de azul, desnudo, con una corona de cañas y una cola de pez, para arrastrarse de rodillas por el comedor haciendo de dios marino. Irene había visto la pintura corrérsele con el sudor. Desde entonces no podía oírlo sin verle las rodillas.
+Lucio Munacio Planco hablaba bien, con una voz redonda de hombre que fue cónsul. Era el mismo que en Antioquía se había pintado de azul, desnudo, con una corona de cañas y una cola de pez, para arrastrarse de rodillas por el comedor haciendo de dios marino. Irene había visto la pintura corrérsele con el sudor. Desde entonces no podía oírlo sin verle las rodillas.
 
 Y llevaba cuatro años juntando lo suyo.
 
@@ -20,7 +14,7 @@ Lo tenía en una caja de cálamos de doble fondo: una lista por columnas. En la 
 
 Le faltaba la prueba. La línea falsa de las Donaciones estaba en su propia letra, imitada por alguien con paciencia, y Planco tenía tres secretarios griegos con paciencia. Eso era todo. Media cuenta.
 
-En la misma caja seguía, envuelto, el cálamo de Corinto. No cabía en ninguna de las tres columnas, y lo dejó para después.
+A Delio lo pesó aparte, más de una noche. Había dado la seña en el foro. Había dictado la frase del Cidno. Y en la misma caja seguía, envuelto, el cálamo de Corinto. Pero la segunda columna lo absolvía: cuando a los de Éfeso les subieron el «salvador», Delio andaba en Judea; cuando llegó al margen el desfile del triunfo, estaba en Armenia, pidiéndole una hija a un rey. Dos de los papeles habían subido sin él en la casa, y nadie corrige un margen a un mes de camino. Le puso junto al nombre una raya delgada. El cálamo no cabía en ninguna de las tres columnas, y lo dejó para después.
 
 Se decidió una noche de cena.
 
@@ -34,7 +28,7 @@ Irene miraba a Planco, tres lechos más allá. Planco se rio el último y más f
 
 Pidió ver a la reina esa misma noche.
 
-La recibió en el cuarto de las cuentas, sin peluca, con los pies sobre un brasero. Detrás del sillón, en la sombra, estaba la mujer alta del nudo en la túnica. Irene ya no bajaba los ojos por ella; había aprendido a mirarla como se mira un mueble.
+La recibió en el cuarto de las cuentas, sin peluca, con los pies sobre un brasero.
 
 Puso la lista sobre la mesa y habló poco. La reina leyó las tres columnas con un dedo, de arriba abajo, sin mover los labios.
 
@@ -48,7 +42,7 @@ Puso la lista sobre la mesa y habló poco. La reina leyó las tres columnas con 
 
 —¿Y ahora lo tienes? —La reina le dio vuelta a la hoja, buscando algo más, y no había más—. Aquí hay tres.
 
-—Alexas no escribe. Delio corrige comas. —Irene oyó que la voz le salía demasiado firme y no pudo hacer nada—. Planco tuvo el programa dos noches. Planco firmó el testamento del general. Planco necesita que lo quieran más que ningún hombre que yo haya visto, y el que sube los títulos necesita eso.
+—Alexas no escribe. Delio corrige comas, y dos veces estaba a un mes de camino cuando el margen subió. —Irene oyó que la voz le salía demasiado firme y no pudo hacer nada—. Planco tuvo el programa dos noches. Planco firmó el testamento del general. Planco necesita que lo quieran más que ningún hombre que yo haya visto, y el que sube los títulos necesita eso.
 
 —Eso no es una prueba. Es un retrato.
 
@@ -82,7 +76,7 @@ Planco aguantó como aguantan los que siempre han caído de pie: sonriendo, lleg
 
 —Buena pesca —le dijo Delio una tarde.
 
-La había alcanzado en la escalera del puerto, sin escolta, con un rollo bajo el brazo. Venía de saludar al portero por su nombre y de preguntarle por una hija enferma. Irene se detuvo un escalón arriba.
+La había alcanzado en la escalera del puerto, sin escolta, con un rollo bajo el brazo. Irene se detuvo un escalón arriba.
 
 —No sé de qué habla.
 
@@ -136,13 +130,13 @@ Un mes después, cuando los pilotos ya hablaban de llevar la flota a invernar a 
 
 —¿Qué se sabe? —preguntó Irene, con el cálamo en el aire.
 
-El hombre se encogió de hombros. Lo dijo de corrido, sin tropezar, como se dice un refrán:
+El hombre se encogió de hombros. Lo dijo de corrido, sin tropezar:
 
 —Que Antonio va a mudar la capital del mundo al Nilo.
 
 Irene apuntó cuarenta rollos de cáñamo. La mano derecha le temblaba poco. La izquierda, cerrada contra el muslo, había empezado a moverse por su cuenta.
 
-Era una frase redonda. Cabía en una boca. Tenía la medida justa para cruzar un muelle, y no la había hecho un remero: ningún remero dice «la capital del mundo». Alguien la había redactado, con cuidado, para que corriera.
+Era una frase redonda. Tenía la medida justa para cruzar un muelle, y no la había hecho un remero: ningún remero dice «la capital del mundo». Alguien la había redactado, con cuidado, para que corriera.
 
 Planco llevaba meses en Roma.
 

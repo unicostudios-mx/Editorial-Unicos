@@ -18,7 +18,7 @@ Llevaba cuatro días con eso. Cuatro días de temporal en que nadie pudo salir d
 
 No durmió. Y esa mañana, con la nave ya fuera del estrecho y el agua tan quieta que se veían las medusas, dejó su banco y subió a la popa.
 
-La reina estaba de pie junto al timonel, con un manto oscuro, sin una joya. Miraba la línea. Delante de ellas, a seis o siete largos, las naves grandes del general se tendían de un cabo al otro de la boca del golfo, con sus torres de madera, como una ciudad que alguien hubiera puesto a flotar. Más allá, delgada, la línea de los otros. Detrás de la reina estaba la mujer alta del nudo, que no respiraba. Irene le pasó por un lado.
+La reina estaba de pie junto al timonel, con un manto oscuro, sin una joya. Miraba la línea. Delante de ellas, a seis o siete largos, las naves grandes del general se tendían de un cabo al otro de la boca del golfo, con sus torres de madera, como una ciudad que alguien hubiera puesto a flotar. Más allá, delgada, la línea de los otros.
 
 —Señora. Lo saben.
 
@@ -137,3 +137,5 @@ Se detuvo junto a ella. De cerca se le veían los huesos de la muñeca, y debajo
 Irene tenía la tablilla en las rodillas. Tres días de parte: tantas naves fuera, tantas que no se sabe. Una segunda columna entera que no había vuelto a leer.
 
 —Era mi papel —dijo—. Lo copié yo.
+
+Él no entendió. La reina sí, y ya había dicho dónde lo iba a arreglar. La proa apuntaba hacia allá.

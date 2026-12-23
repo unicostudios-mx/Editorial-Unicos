@@ -8,7 +8,7 @@ La primera decía demasiado. La segunda pedía perdón. La tercera cabía en un 
 
 *Para la que venga. Soy tú. No tengo tiempo de explicarlo mejor.*
 
-La pasó al papiro y ya no se detuvo.
+La pasó al papiro. Debajo, sin probarlos en cera, puso los dos renglones que le debía a quien abriera aquello: *Corinto ardió. Esta ciudad no. Lo que costó está al final.* Y ya no se detuvo.
 
 Escribía en la mesa de su padre, en el cuarto del frente, con la puerta de la calle atrancada y la del patio abierta para tener luz. Petosiris había copiado ahí cuarenta años de himnos, y le había hecho a la orilla una muesca del lado derecho, donde apoyaba la muñeca. Irene la usaba.
 
@@ -164,7 +164,7 @@ Eumelo desenrolló un palmo. Leía griego despacio, con los labios. Leyó el pri
 
 —Me cuentas.
 
-Pasó la tarde con la penúltima columna. Escribió lo de la reina y lo del actor en griego, y en egipcio, media línea. Cuando el sol se metió detrás del taller del tintorero vio por la rendija de la puerta a un hombre que cruzaba la calle sin prisa, solo, con una jarra bajo el brazo. Dos soldados se quedaron en la esquina.
+Pasó la tarde con la penúltima columna. Escribió lo de la reina y lo del actor en griego, y en egipcio, media línea. Cuando el sol se metió detrás del taller del tintorero vio por la rendija de la puerta a un hombre que cruzaba la calle solo, con una jarra bajo el brazo. Dos soldados se quedaron en la esquina.
 
 Escribió: *Llegó. Trae vino.* Sopló la tinta, enrolló, hundió el rollo en la lana y abrió antes de que tocaran.
 
@@ -180,7 +180,7 @@ Delio dejó la jarra en la mesa, sobre la muesca, y se sentó en el banco del te
 
 —¿Los de la esquina también eran de Antonio?
 
-—Esos son de César. Cobraron ayer y están de buenas. Gracias a ti, entiendo. —Sonrió—. Me corregiste un texto. Yo tenía escrita otra cosa para esta ciudad, y tú llegaste con una ventana. No me gusta que me corrijan. Pero cuando la corrección es mejor, la tomo. El muchacho perdonó en griego, de la mano de un filósofo, y la gente le besó la orla. Eso dura más que un incendio. Lo voy a escribir así. De aquí a un año le levantan altares en Asia sin que nadie empuje.
+—Esos son de César. Cobraron ayer y están de buenas. Gracias a ti, entiendo. —Sonrió—. Me corregiste un texto. Yo tenía escrita otra cosa para esta ciudad, y tú llegaste con una ventana. No me gusta que me corrijan. Pero cuando la corrección es mejor, la tomo. De aquí a un año le levantan altares en Asia sin que nadie empuje.
 
 —Entonces no perdí.
 
@@ -228,9 +228,7 @@ Se levantó. Vio el tintero abierto y la mancha fresca en el dedo de ella.
 
 Salió. En la esquina les dijo algo a los soldados, corto, en latín, en el tono en que se pregunta la hora. No volteó.
 
-Irene no abrió la jarra. Sacó el rollo de la lana y lo extendió hasta donde quedaba blanco: una columna angosta, la última. Escribió de prisa, torcido. Que debajo del umbral de esa casa había otro cuaderno. Que en esta vida él se llamaba Quinto Delio. Que no lo buscara por la cara, porque la cambia: que se le reconoce porque trae la respuesta escrita antes de preguntar. Que tiene las manos limpias.
-
-Cinco renglones. Le cabía uno.
+Irene no abrió la jarra. Sacó el rollo de la lana y lo extendió hasta donde quedaba blanco: una columna angosta, la última. Escribió de prisa, torcido, cinco renglones. Le cabía uno.
 
 Había una cosa que no había hecho nunca, en once años, por puro orgullo. Siempre lo había ido a buscar ella.
 
@@ -240,9 +238,7 @@ La lámpara. Un perro. El tintorero echando agua a la calle.
 
 Y luego, del lado del puerto, a cuatro calles, una flauta. Tocaba la entrada de un coro, y al final le sobraba una nota.
 
-Irene se quedó oyéndola con el cálamo en el aire. Se le aflojó la cara. Mojó y escribió el sexto renglón:
-
-*Si Bromio pregunta, díganle que lo llamé. Y que no importa.*
+Irene se quedó oyéndola con el cálamo en el aire. Se le aflojó la cara. Mojó y escribió el sexto.
 
 Enrolló sin esperar a que secara, metió el rollo hasta el fondo de la canasta y le puso encima la lana y las cuentas del telar. Se sentó de frente a la calle, con las manos sobre la mesa de su padre.
 

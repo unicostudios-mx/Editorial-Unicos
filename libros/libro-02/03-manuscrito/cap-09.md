@@ -56,17 +56,17 @@ Lo dijo con tanta flojera que a ella casi se le escapa la risa. Se la aguantó. 
 
 —¿Cuál es el otro?
 
-—Éfeso. Hace cuarenta y siete años. Vendías vino aguado en una esquina del ágora de abajo, y llevabas con carbón, en la pared, tus cuentas y las de media calle. El día que mataron a los itálicos metiste a uno en una tinaja. Luego te paraste delante, con un trapo en las manos, a decirles a unos muchachos con palos que esa estaba vacía.
+—Éfeso. Hace cuarenta y siete años. Vendías vino en el ágora de abajo. El día que mataron a los itálicos metiste a uno en una tinaja y te paraste delante a mentir, con un trapo en las manos.
 
 —¿Y me creyeron?
 
-—Mentías mejor que ahora. Les dijiste que se estaba oreando, y que si la tocaban se agriaba y la pagaban ellos.
+—Mentías mejor que ahora.
 
 —¿Y tú?
 
 Él tardó. Fue la primera vez que lo vio buscar una palabra.
 
-—Yo estaba comiendo —dijo—. Ese día había mucho. Una ciudad entera gritando a la misma hora. No te lo voy a adornar. Después me serviste una copa y me miraste como ahora, como a un cliente que no ha pagado. Y no te reconocí. Te reconocí la otra noche, cuando me hablaste con la boca de Corinto. Soy lento.
+—Yo estaba comiendo —dijo—. Ese día había mucho. No te lo voy a adornar. Después me serviste una copa y me miraste como ahora, como a un cliente que no ha pagado. Y no te reconocí. Te reconocí la otra noche, cuando me hablaste con la boca de Corinto. Soy lento.
 
 —No me acuerdo de ninguna tinaja.
 
@@ -108,7 +108,7 @@ Bebió él. Río arriba cantó un gallo, y el guardia de la barca cambió de pos
 
 —Estaba a diez pasos de ti.
 
-—Yo estaba viendo cómo se llevaban mi retrato. —Lo dijo sin vergüenza, y eso fue peor—. Me fijé en ti porque me viste. De los demás no sé nada. Casi nunca sé nada de los demás.
+—Yo estaba viendo cómo se llevaban mi retrato. —Lo dijo sin vergüenza—. Me fijé en ti porque me viste. De los demás no sé nada. Casi nunca sé nada de los demás.
 
 Ella le creyó. Era demasiado poco para ser mentira.
 
@@ -128,7 +128,7 @@ Subió hacia el campamento sin despedirse. A medio camino se dio cuenta de que l
 
 ***
 
-La reina despachaba en la cámara de popa, con las cortinas abiertas hacia el río. Iras le trenzaba el pelo. Diomedes leía el correo de Alejandría con la hoja a un palmo de la nariz. Detrás del sillón, donde siempre, estaba de pie la del nudo.
+La reina despachaba en la cámara de popa, con las cortinas abiertas hacia el río. Iras le trenzaba el pelo. Diomedes leía el correo de Alejandría con la hoja casi contra la frente.
 
 —Niña. Tablilla.
 
@@ -146,7 +146,7 @@ Escribió los saludos. Escribió lo de la guerra y lo de la reina de repuesto, p
 
 La reina leía todo lo que firmaba. Irene lo sabía, y de todos modos lo había hecho.
 
-Leyó. Llegó al renglón. Levantó los ojos, y a Irene se le fue la sangre a los pies. Detrás del sillón, la alta no se movió. No iba a ayudarle nadie.
+Leyó. Llegó al renglón. Levantó los ojos, y a Irene se le fue la sangre a los pies. No iba a ayudarle nadie.
 
 —Diomedes. ¿Yo dije «custodia»?
 
@@ -184,7 +184,7 @@ Nadie más se lo iba a preguntar.
 
 —Yo la llevo. ¿Ves? Así nadie carga con todo.
 
-Le sonrió con un cariño verdadero y se fue con la carta por la pasarela, sin prisa, saludando al guardia por su nombre.
+Le sonrió con un cariño verdadero y se fue con la carta por la pasarela. Algo le dijo al guardia, que se rio.
 
 ***
 
@@ -200,4 +200,6 @@ Buscó quién. Su padre no contaba matanzas. Diomedes no contaba nada. Bromio le
 
 Era una voz de mujer, ronca, con olor a mosto y a vinagre. La conocía mejor que la de su madre.
 
-No supo de quién era. La mano izquierda, sobre la mesa, se le había cerrado como alrededor de un trapo.
+Era la suya. Bromio se lo había dicho esa mañana en el río, y ella no lo había querido oír: una mujer que vendía vino en el ágora de abajo y que vio, desde su esquina, cómo los sacaban. Aquella vez la orden la mandó un rey, y ella escondió a uno. Esta vez la orden la había puesto en limpio ella. Dos copias.
+
+Puso la fecha con la derecha. La izquierda, sobre la mesa, se le había cerrado como alrededor de un trapo.

@@ -4,7 +4,7 @@
 
 El jinete llegó antes del mediodía y lo primero que hizo fue preguntar por la salud de la lavandera.
 
-Tecla lo oyó desde el cuarto de las ofrendas, con la puerta alzada para tener luz. Una voz de hombre, sin prisa, que no se parecía a las de los correos. Los correos del emperador gritan desde el caballo. Este había desmontado, se había sacudido la nieve de la capa y hablaba con Hipólito en el tono de quien retoma una conversación de ayer.
+Tecla lo oyó desde el cuarto de las ofrendas, con la puerta alzada para tener luz. Una voz de hombre, pareja, que no se parecía a las de los correos. Los correos del emperador gritan desde el caballo. Este había desmontado, se había sacudido la nieve de la capa y hablaba con Hipólito en el tono de quien retoma una conversación de ayer.
 
 —¿Y Timo? Me dijeron en Anfisa que este invierno le había pegado en el pecho.
 
@@ -52,7 +52,7 @@ Timo no sabía leer. Él tampoco lo esperaba. Le dijo el primero despacio, marca
 
 —Muy bien. Otra vez.
 
-El segundo prometía que el laurel reverdecería. El tercero, que la fuente volvería a hablar. Eran buenos. Tecla había copiado suficiente poesía mala para saberlo: medían, sonaban a viejos, y cada uno cabía en una boca. Alguien los había trabajado con cariño.
+El segundo prometía que el laurel reverdecería. El tercero, que la fuente volvería a hablar. Eran buenos. Tecla había copiado suficiente poesía mala para saberlo: medían, sonaban a viejos, y cada uno se podía aprender de oírlo una vez. Alguien los había trabajado con cariño.
 
 Los fue apuntando sin proponérselo. Era el oficio: oía dictar y la mano corría. Cuando miró la cera ya tenía los tres, en las notas abreviadas que solo ella y otros veinte en el Imperio sabían leer.
 
@@ -78,7 +78,7 @@ Marcelo cerró la tablilla. Se inclinó hacia la vieja y le habló como un hijo.
 
 No lo había planeado. Le salió en el tono de las preguntas de oficina, el de «¿y si falta una hoja?».
 
-Marcelo se volvió hacia ella. No estaba molesto. Estaba encantado, y eso fue peor.
+Marcelo se volvió hacia ella. No estaba molesto. Estaba encantado.
 
 —Entonces habrá dos versiones —dijo—, y alguien tendrá que escoger cuál se asienta. Para eso estamos los que escribimos. ¿No, colega?
 

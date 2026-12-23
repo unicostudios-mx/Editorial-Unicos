@@ -32,25 +32,21 @@ El muchacho vivió. Se llamaba Aristón. Lo que cargaba es lo que traes envuelto
 
 Eso fue Corinto. Diez renglones; no dan para más. Ahora déjame saltarme cincuenta y ocho años, que fueron buenos y por lo tanto no sirven para contarse, y déjame llegar a un rey.
 
-Me llegó como me llega todo lo que importa: por el nombre. Uno está tranquilo en Roma, comiendo pasas en una grada de madera mientras un esclavo con peluca hace de cortesana, y de pronto siente en la nuca, como un mosquito, que alguien muy lejos lo está llamando. No a uno. A su nombre. Es distinto. Cuando me rezan a mí, el rezo llega con forma de mano: toca, pide. Cuando gritan mi nombre mirando a otro, llega como el olor de una cocina ajena. Da hambre y no es para ti.
+Me llegó como me llega todo lo que importa: por el nombre. Cuando me rezan a mí, el rezo llega con forma de mano: toca, pide. Cuando gritan mi nombre mirando a otro, llega como el olor de una cocina ajena. Da hambre y no es para ti. Así llegué a Asia. Detrás de un olor.
 
-Así llegué a Asia. Detrás de un olor.
-
-Se llamaba Mitrídates, rey del Ponto, y era enorme. Te lo digo con admiración de gremio: tenía cuerpo de luchador y cara de haber leído demasiado. Hablaba las lenguas de todos sus pueblos, que eran veintidós; lo oí con un cochero en una jerga de montaña y con un sacerdote en un griego mejor que el mío, y los dos le sonrieron como sonríe la gente a la que le hablan en su casa. Había bajado sobre la provincia romana con un ejército y con una idea, y la idea corría más que el ejército: los romanos son extranjeros que cobran, yo soy un rey que habla como ustedes. Las ciudades de la costa le abrieron como a un tío que llega con regalos. En Éfeso tumbaron las estatuas de los gobernadores y las dejaron en la plaza, de bruces, con la toga de mármol alzada, como borrachos.
-
-Y le gritaban mi nombre. Todos mis nombres, uno tras otro, a un hombre a caballo con una diadema blanca en el pelo revuelto. Sabía cuándo detener el caballo y cuándo no sonreír. Alguien le había enseñado. Un rey no aprende eso solo.
+Se llamaba Mitrídates, rey del Ponto: cuerpo de luchador y cara de haber leído demasiado. Hablaba las veintidós lenguas de sus pueblos, y las ciudades de la costa le abrieron como a un tío que llega con regalos. Le gritaban todos mis nombres, a un hombre a caballo con una diadema blanca en el pelo revuelto. Sabía cuándo detener el caballo y cuándo no sonreír. Alguien le había enseñado. Un rey no aprende eso solo.
 
 —¿Quién?
 
 No pregunté. Nunca pregunto eso. Es un defecto que tengo, y ya ves a dónde me trajo.
 
-No me enojé. Lo primero que sentí fue gusto y lo segundo curiosidad de oficio. Me quedé en Éfeso porque comía. No como en los buenos tiempos, pero todos los días, cada vez que alguien gritaba mirando al rey. Uno se acostumbra al sabor rebajado, igual que al vino de las fondas: al principio sabe a engaño y luego sabe a vino.
+Me quedé en Éfeso porque comía. No como en los buenos tiempos, pero todos los días. Uno se acostumbra al sabor rebajado, igual que al vino de las fondas: al principio sabe a engaño y luego sabe a vino.
 
 Me arrimé a donde había calor. En la esquina del ágora de abajo vendía vino aguado una mujer de unos cuarenta años, con antebrazos de cargar tinajas desde niña. Gritaba «¡Evio!» con la boca llena de risa y luego cobraba. Llevaba las cuentas con carbón en la pared del puesto, en columnas, y no nada más las suyas: el de las aceitunas, la que vendía cintas, el herrero de enfrente, media calle venía en la tarde a que ella les sumara lo del día, porque era la única que sumaba sin dedos. Se llamaba Glicera. Me pasé un invierno recargado en su pared. Me gustaba verla hacer los números: sacaba la punta de la lengua.
 
 Luego llegaron las cartas.
 
-No las vi escribir. El rey las mandó en secreto a todas las ciudades: que a los treinta días, todas a la vez, mataran a los romanos y a los itálicos que hubiera en Asia, con sus mujeres, sus hijos y sus libertos. Que dejaran los cuerpos sin enterrar. Que el esclavo que matara a su amo quedaba libre, y el deudor que matara a su acreedor, perdonado de la mitad. No me preguntes cómo se guarda un secreto así treinta días en ciudades donde no se guarda ni lo que cenó el vecino. Se guardó. Yo pasé esos treinta días comiendo de una ciudad que esperaba la fecha, y no sentí la fecha en el sabor.
+El rey las mandó en secreto a todas las ciudades: que a los treinta días, todas a la vez, mataran a los romanos y a los itálicos que hubiera en Asia, con sus mujeres, sus hijos y sus libertos. Que el esclavo que matara a su amo quedaba libre, y el deudor que matara a su acreedor, perdonado de la mitad. El secreto se guardó. Yo pasé esos treinta días comiendo de una ciudad que esperaba la fecha, y no sentí la fecha en el sabor.
 
 Uno de los itálicos le compraba vino a Glicera para revenderlo en el puerto. Un liberto campano, de padres griegos, que hablaba griego como nacido aquí y latín como nacido allá y no era de ningún lado más que de su deuda. Se reía feo, con los dientes de abajo. Le decía «madre» para que le rebajara.
 
