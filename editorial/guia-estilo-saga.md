@@ -1,3 +1,5 @@
+> **Aviso (2026-12-22).** Con el concepto v2 (`concepto-saga.md`, DS-06 y DS-10) quedan sin efecto las secciones II (seis narradores) y X (directivas del Borrador 1 anterior), y las reglas sobre el Registro y Enheduanna narradora. Siguen vigentes I, III, IV, V, VI, VII, VIII y IX en lo que no contradigan las reglas de enganche del concepto.
+
 # Guía de estilo — «Los cuadernos de la escribana»
 
 **Versión 1.0 adoptada.** Origen: propuesta de un definidor de estilo externo comisionado por Nico (2026-09-19), evaluada y adoptada por el estudio con dos ajustes de canon (D-013). Manda sobre `estilo.md` en lo que detalla; el brief de saga (`brief-saga.md`) y la biblia del Libro 1 mandan sobre ella en canon y hechos.
