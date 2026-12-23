@@ -1,91 +1,103 @@
-# Arquitectura — «El registro de los últimos dioses»
+# Arquitectura — Libro 1 (nuevo), «El nombre borrado» (título de trabajo)
 
-## Estructura
+**Estado: SUPUESTA**, sobre Amarna como época. 32 capítulos y un epílogo, 55,000 a 65,000 palabras. Puntos de vista: **N** Naya (21 capítulos), **M** Mahu (7), **A** Ay (4).
 
-Trenzado en dos hilos, ambos en primera persona (Edna):
-- **P (presente):** CDMX, 2026. La intriga de los deicidios, en 16 capítulos.
-- **R (registro):** las caídas históricas, en 10 capítulos. Cada R obedece la **regla E** (anclas documentadas; lo divino en los huecos) y cada uno entrega una pieza que el presente necesita en el capítulo siguiente — nunca es flashback decorativo.
+## Los tres misterios
 
-**Meta:** ~60,000 palabras; capítulos de 1,900–2,600.
+1. **¿Quién sella las bocas?** Una serie de muertos con la boca tapada con barro y un signo que nadie lee.
+2. **¿Qué fue de Kiya?** La señora de Naya desapareció y su nombre se está borrando de su propio jardín.
+3. **¿Quién soy?** Y de ahí: ¿quién es él esta vez?
 
 ## El final (decidido antes de escribir)
 
-Las muertes siguen el orden de inscripción porque **el cierre del Registro (1915) apagó su testimonio página por página**; Māra solo acelera arrancando páginas. Su meta real no es matar dioses sino que Edna admita que cerrar fue una elección. El asesino en serie se atasca en la **página en blanco** (nadie puede arrancarla): ese atasco compra el tercer acto. Edna rechaza tanto reabrir el libro (congelar agonías para no soltar) como la prisa de Māra: elige **terminar el Registro atestiguando cada muerte con amor** — la vela de Śakra, el apagarse del fuego viejo, la última lluvia de Tláloc. No inscribe a la Santa Muerte: le regala un libro nuevo y vacío — los dioses nuevos no serán suyos. Entrega el Registro completo a Val con una instrucción: *publícalo como ficción*. Escribe la última entrada — su propio nombre —, muere mortal bajo la primera lluvia de la temporada, y el epílogo de Val revela que el libro publicado es el que el lector sostiene. La página en blanco se publica en blanco.
+Las estatuas de los dioses prohibidos no se fundieron. Ay las guarda bajo los almacenes del Gran Templo para vendérselas al próximo rey a cambio del poder. Los muertos son testigos de ese traslado, y el signo en el barro es el nombre antiguo de Ay, Lugal-Ane, puesto como anzuelo para ella. Kiya descubrió el depósito y Nefertiti la escondió para salvarla.
 
-## Escaleta
+Naya no le puede ganar a Ay en la corte. Le gana de otra forma: durante dos años, con la partera Ipu y la gente de la aldea, enseña a rezar en chico, a un amuleto o a un tiesto con tres palabras, y los dioses se mudan de sus estatuas. Cuando el rey muere, Ay tiene un almacén de madera dorada y no puede saberlo, porque él no ve. Ella se lo dice. Él se queda con el trono, como consta, y con la duda para siempre.
 
-**1 · P — El dios en el cemento.** Obra en la Doctores: un cuerpo pequeño y antiguo dentro del colado; Val le lleva las fotos a Edna, su restauradora de confianza. Edna reconoce a Kulla. Giro/irreversible: abre por primera vez en 111 años la caja fuerte, abre el Registro: la página de Kulla está **arrancada**. Promesa que avanza: alguien más sabe del libro.
+Mahu, el policía creyente, usa la noche de la muerte del rey para abrir el campo de los niños. El dios del Disco, que no pidió nada de esto, muere solo salvo por ella. Kiya vuelve al norte con la estatua de Šauška. Naya muere a los veinticuatro en Tebas, después de oír la primera oración a Amón escrita de nuevo en una pared. Su cuaderno para la vida siguiente queda entre las tablillas abandonadas, y se deshace cuando las encuentran en 1887.
 
-**2 · R — La condena (Ur, s. XXIII a.C.).** Anclas: Enheduanna histórica, Sargón, la rebelión de Lugal-Ane, el disco de Ur, el *Nin-me-šara*. En el hueco de su destierro documentado: los panteones en guerra la eligen; Inanna la ata al libro ("no podrás mentir aquí, ni morir mientras esté abierto"). Irreversible: primera inscripción — Kulla, el humilde, es el primero en jurar. Pieza para el presente: qué significa estar inscrito (§4 de reglas).
+**Lo que queda abierto para la saga:** la maldición. Šauška se niega a deshacerla: «Tú la escribiste. Tú escribes».
 
-**3 · P — La morgue de los imposibles.** Val consigue meter a Edna al Incifo: el cuerpo no tiene ADN legible; isótopos "de hace cuatro mil años". Conflicto: Val huele que Edna sabe. Giro: en la mano de Kulla, polvo de papel viejo — fibras del Registro. Irreversible: Edna miente a Val por última vez.
+## Reloj
 
-**4 · R — El primer deicidio por decreto (Amarna, s. XIV a.C.).** Anclas: Akenatón, el cierre de los templos de Amón, el borrado de nombres, la restauración póstuma. Los dioses descubren que un rey puede matarlos por escrito. Pieza: borrar el nombre mata — el Registro protege *y* expone.
+Parte I: los días de la recepción del año 12. Parte II: la peste, hasta el final del año 14. Parte III: los últimos meses del año 17, hasta la noche en que muere el rey.
 
-**5 · P — El censo de los vivos.** Edna lista a los siete; orden de inscripción = orden de riesgo. Va al alto de los volcanes: **Tláloc** entre graniceros (ancla: culto de petición de lluvia documentado). Tláloc, tranquilo: "Ya lo sabías, escribana. Nos estamos apagando desde que cerraste." Irreversible: primera acusación directa; Edna no puede negarla ante el libro.
+---
 
-**6 · R — "El gran Pan ha muerto" (Paxos, s. I).** Anclas: Plutarco, *De defectu oraculorum*, el marinero Thamus, Tiberio. La primera muerte divina *anunciada en público*; los oráculos fallan porque los dioses ya no alcanzan a pagar la voz. Pieza: las muertes divinas siempre tuvieron testigos humanos que no entendieron qué veían.
+## PARTE I — El año de los tributos (año 12)
 
-**7 · P — La segunda muerte.** Edna corre a la Juárez a advertir a **Hestia**; llega a tiempo de verla — y no de salvarla: el edificio entero con las estufas encendidas, la anciana fría. Página arrancada. Giro: una vecina vio salir a "un señor amable, como de velorio". Irreversible: ya es serie, y va en orden: Edna sabe quién sigue.
+**1 · N · Las mesas.** Recepción de tributos. Naya traduce a la sombra de su padre mientras los enviados extranjeros esperan horas de pie al sol. Uno se desploma; en el revuelo aparece un cantero muerto entre las mesas de ofrendas, la boca sellada con barro y un signo de cuñas. Sin pensarlo, Naya lo corrige con el dedo en el polvo. *Cierre:* el jefe de los medyay la vio hacerlo.
 
-**8 · R — La página en blanco (Nicea, 325).** Anclas: el concilio, Constantino, el credo. Edna asiste entre escribas; intenta lo que nunca pudo: inscribir al Dios que no se deja ver. La página reservada amanece en blanco y ya no admite tinta. Trato con reverencia total: los obispos discuten palabras; el hueco queda entre las palabras. Pieza: existe una página que nadie puede tocar — la muralla donde el asesino tropezará.
+**2 · N · Los que comen.** No duerme: su mano conoce un signo que nadie le enseñó. Al amanecer, en la ofrenda, ve por primera vez a los hambrientos sobre las mesas, y encima del altar algo enorme y enfermo con las guirnaldas secas. Sangra por la nariz. *Cierre:* Mahu en su puerta: «Tu padre no escribe esas tablillas».
 
-**9 · P — La confesión.** Val encara a Edna con su propio hallazgo (patrón: iconografías de dioses "menores" muertos). Edna decide: la hace jurar sobre el Registro y le dice la verdad. Val, atea, ante un libro que no la deja dudar. Irreversible: la primera mortal en un siglo que sabe. Costo: Val entra en la lista de daños posibles.
+**3 · M · El signo.** La carrera de la mañana junto al carro del rey; la fe sencilla de Mahu. Ningún escriba egipcio lee el barro. Presiona a Naya: lee para él o su padre pierde el puesto. Ella dice lo que ve: «rey» y «cielo», escritos como ya no se escriben. *Cierre:* segundo cuerpo, el capataz Senbi, en los carrizos.
 
-**10 · R — El fin de los templos (Alejandría, 391).** Anclas: edictos de Teodosio, Teófilo, la destrucción del Serapeo. La gran hambruna comienza: no muerte por espada sino por silencio administrado. Pieza: los dioses aprendieron a esconderse — por eso quedan tan pocos y tan chicos.
+**4 · N · La lengua de las cuñas.** La Casa de la Correspondencia: Tutu, las cartas, los ojos de su padre. Su ejercicio del día es la epopeya de Sargón; al copiarla escribe una línea que no está en el modelo. En el Maru-Atón, los canteros cambian el nombre de Kiya por el de la princesa. Entre las cosas de Senbi, Mahu le enseña una cuenta: cuarenta bultos llegados de Tebas, doce fundidos. *Cierre:* ¿dónde están los otros veintiocho?
 
-**11 · P — El deva.** Casa de estudios budistas; **Śakra**, digno y ya sin fragancia (señales 3 y 4). No pide protección: pide que Edna escriba su muerte *mientras ocurre* — "los devas morimos solos desde siempre; yo no quiero". Giro: Śakra sabe quién arranca las páginas y pronuncia el nombre: Māra. Irreversible: el antagonista tiene nombre; y Edna aceptó una vela que la obliga a quedarse hasta el final.
+**5 · M · La fundición.** Tutmose dice que el oro que recibe no cuadra. El sumo sacerdote Meryra no abre sus almacenes. Aparece Ay, amable, con una teoría que lo explica todo: sacerdotes de Amón que esconden estatuas y matan a los que los traicionan. *Cierre:* Ay pregunta, de pasada, quién le leyó el signo.
 
-**12 · R — Nalanda (c. 1200).** Anclas: destrucción de Nalanda por Bakhtiyar Khalji, el incendio de la biblioteca. Los devas bajan a ver arder el saber que los describía; Śakra jura sobre el Registro esa noche. Primera aparición de Māra: no destruye nada — observa, y le dice a Edna la frase que ella tardará ocho siglos en entender: "Tú y yo hacemos el mismo trabajo, escribana. Yo no llevo libro."
+**6 · N · La partera.** La aldea de los trabajadores: su amiga Meryt, lavandera, y el hermano de esta, Hori, de doce años. En la casa de Ipu, Naya ve a Tueris, gorda y de buenas, en un nicho de la cocina. Ipu nota que mira. *Cierre:* se llevan a Hori a la cuadrilla de la piedra del norte.
 
-**13 · P — El mensaje.** Tercera muerte: **el Lar**, portero de una vecindad del Centro; página arrancada y, por primera vez, algo para ella: la esquina quemada de una página con una línea — "Tú lo empezaste. Yo solo tengo prisa." Irreversible: ya no es misterio de quién sino de *por qué ella*. Val descubre además que las tres muertes siguen el orden de un mismo listado — y solo Edna tiene ese listado.
+**7 · N · La mano de Ur.** Pesadillas: una muerte que no es suya. Su padre le recita para calmarla un poema viejo de una sacerdotisa, y ella termina los versos que él olvidó. Ay la manda llamar: quiere que le enseñe las cuñas al niño Tutankatón. Es bueno con ella y le consigue al médico del rey para su padre. *Cierre:* Ay dice una frase en una lengua muerta, «cosa de mi nodriza», y le mira la cara. Ella la entendió.
 
-**14 · R — La noche de los dioses (Tenochtitlan, 1519–1521).** Anclas: la caída documentada, Cuauhtémoc, y después Sahagún y su queja sobre el culto en el Tepeyac (Historia general, apéndice al libro XI). El capítulo más delicado: la inscripción de Huehuetéotl y Tláloc entre las ruinas, y el hueco reverente del Tepeyac — lo que Sahagún vio y no supo nombrar, contado sin afirmar ni negar nada. Pieza: transformarse es sobrevivir; México es el país donde los dioses aprendieron a mudarse de casa.
+**8 · M · El cervecero.** Redada en una cervecería: un santuario escondido de Amón, amuletos, nada de oro. El viejo sacerdote Nebamón no le tiene miedo a Mahu; le tiene miedo «al que los guarda». Tercer muerto: el escriba del tesoro que llevaba la cuenta. *Cierre:* «No están en Tebas. Están aquí, debajo del sol».
 
-**15 · P — La comprensión.** Edna relee las leyes del libro y entiende (con Val de testigo): el cierre de 1915 apaga el testimonio **en orden de inscripción**; Māra no inició las muertes — las adelanta. Y el orden se ha detenido: la página cuatro es la página en blanco, y Māra no puede arrancarla. Giro doble: la culpable de fondo es ella; y hay tiempo — el atasco del asesino es su tregua. Irreversible: decide reabrir el libro.
+**9 · N · El jardín de Kiya.** De noche en el Maru-Atón. Bajo una losa, una tablilla en hurrita, de puño de su señora: «A la Señora de Nínive no la fundieron. La vi». *Cierre:* la agarran los guardias de la reina.
 
-**16 · R — La diosa fabricada (París, 1793–1794).** Anclas: el Culto de la Razón en Notre-Dame, la Fiesta del Ser Supremo, Robespierre. Los hombres fabrican una diosa por decreto y la matan en un año. Pieza: reabrir/forzar el testimonio no salva — la fe administrada no alimenta. (Prepara el fracaso del cap. 17.)
+**10 · N · La reina.** Nefertiti la interroga, entiende más de lo que Naya dice y la suelta con un encargo: contarle lo que halle el policía. Ya la usan tres. Último día de la recepción: el rey en la ventana, y sobre él, a la vista de Naya, el del Disco, dorado y sudando. Es la única que lo mira a él y no al rey. *Cierre:* él le habla: «¿Tú también vienes a pedirme algo?».
 
-**17 · P — El intento.** Edna intenta reabrir el Registro. El libro obedece a medias: el apagado se pausa — y todos los inscritos vivos lo *sienten* como una mano en el cuello: agonía congelada, no vida. Tláloc manda decir: "Así no." Aparece la **Santa Muerte** — joven, fuerte, cortés: quiere ser inscrita. Irreversible: Edna comprende que reabrir es aferrarse; vuelve a cerrar, y esta vez es una elección con testigos.
+## PARTE II — El año de la peste (años 13 y 14)
 
-**18 · R — El siglo del silencio (1882–1915).** Anclas: el "Gott ist tot" de Nietzsche como diagnóstico (no blasfemia), la ciudad de México de 1915 (el hambre documentada del año del hambre). La entrada que falta: por qué cerró — el cansancio, y **Amalia**, la mortal que amó y enterró ese año. Cerró el libro como se cierra una casa. Irreversible (en pasado): la elección que Māra quiere que confiese.
+**11 · A · El Padre del Dios.** Ay por dentro: Ur, la rebelión, su muerte bajo un poema. Cuarenta años recordando. Su idea de los dioses y su plan; su ceguera. Cena en casa con Tey y el niño en las rodillas. *Cierre:* «A la muchacha nadie la toca. Al padre, sí».
 
-**19 · P — El pacto ofrecido.** Māra, de frente, en el taller: amable, cansado, mejor argumentado que nunca. Su oferta: si Edna escribe ella misma las muertes restantes — si convierte el asesinato en eutanasia con escribana — él se detiene. "Admite que elegiste, y te dejo terminar con dignidad." Edna gana tiempo sin mentir (no puede mentir): "Voy a terminar el libro. No a tu modo." Irreversible: guerra declarada en términos morales, no físicos.
+**12 · N · Lo que trajeron los barcos.** La peste entra con el tributo. El médico Pentu. En las casas de los enfermos Naya ve asomarse a los de abajo. Hori cae enfermo. Ipu y Tueris pelean un parto en plena peste. *Cierre:* la princesa Meketatón tiene fiebre.
 
-**20 · P — La lista de dos.** Con el orden atascado en la página en blanco, quedan por apagarse: Śakra, Huehuetéotl, Tláloc — y al final del libro, la entrada 7,204: *Enheduanna*. Val encuentra la entrada y entiende qué significa terminar el Registro. Conflicto pleno con Val: "Me pediste que atestiguara la verdad; ahora te pido que atestigües a mí." Irreversible: Val acepta ser la heredera.
+**13 · M · La princesa.** Muere Meketatón. El duelo del rey visto desde la guardia. La orden: borrar hasta la palabra «dioses» y registrar las casas. Mahu allana la aldea y le quita a Ipu su Tueris de barro. *Cierre:* no la rompe. Se la guarda.
 
-**21 · P — La vela de Śakra.** El corazón del libro. Las cinco señales, una por una, atendidas como se atiende a un padre: las guirnaldas, las vestiduras, el sudor, la fragancia, el asiento. Śakra muere contento *porque* es visto. Edna escribe su muerte en presente, la primera entrada nueva en 111 años. Māra asiste desde la puerta y no interviene; por primera vez, se descubre. Irreversible: Edna descubre que atestiguar la muerte no es rendirse — es el oficio para el que fue condenada, hecho por fin con amor.
+**14 · N · La luz sobre el agua.** Primera conversación con el del Disco, al amanecer, en el Templo Pequeño. Es manso, está solo y no entiende lo que hicieron con él. Siente a los otros bajo su propia casa, «como piedras en la sandalia»: están bajo los almacenes del Gran Templo. *Cierre:* quien se ofrece a meterla ahí es Ay.
 
-**22 · P — La última lluvia.** Madrugada: el fuego viejo (**Huehuetéotl**) se apaga en su comal, atestiguado en tres líneas que son un poema. Luego los volcanes: **Tláloc** reúne a sus graniceros, pide su última lluvia — pequeña, local, deniegable, perfecta — y se deshace en ella. Edna escribe bajo el agua. Irreversible: no quedan dioses inscritos vivos — salvo la página en blanco y ella.
+**15 · N · El almacén.** Ay la lleva «a separar tablillas extranjeras». Filas de cajas. Ella ve a los altos a oscuras: algunos ya no están, otros la miran. Ay le mira los ojos a ella. Šauška la llama por su primer nombre. *Cierre:* despierta en casa de Ay: «Estuviste enferma. Dijiste un nombre».
 
-**23 · P — La página en blanco.** Māra viene por el final y se estrella con la muralla: exige a Edna que arranque la página en blanco ("termina el censo, escribana") y ella se niega — no por fe ni por incredulidad: porque el libro no afirma lo que no atestiguó. El duelo final es un debate y Edna lo gana con su oficio: "Tú eres la impermanencia, Māra. No estás en mi libro porque no necesitas testigo. Esta página tampoco te necesita a ti." Māra se inclina: "Nos veremos en la última página." Se va. Irreversible: el asesino queda sin objeto; solo falta terminar.
+**16 · A · Lo que ella ve.** Ya está seguro. Matarla es perderla treinta años; conservarla es tener ojos. Decide conservarla. El padre sabe demasiados poemas. La política: empujar al niño hacia la sucesión. *Cierre:* manda a su hombre, Najt.
 
-**24 · P — Los libros nuevos.** Edna no inscribe a la Santa Muerte: le regala un infolio nuevo, en blanco, encuadernado por sus manos: "Los dioses nuevos no serán míos. Consíganse su escribana." (La guerra sigue; no en este libro.) Prepara la entrega: restaura el Registro por última vez, y le da a Val la instrucción: **publícalo como ficción** — "la mitología es como sobreviven los muertos; que sobrevivan todos". Irreversible: el Registro deja de ser secreto.
+**17 · N · El poema.** Su padre le recita el poema entero. Ella lo reconoce como suyo: una maldición contra un hombre llamado Lugal-Ane. El signo de los muertos es ese nombre. El anzuelo era para ella. Corre a buscar a Mahu. *Cierre:* al volver, su padre está muerto en su mesa, con la boca sellada, y el signo está escrito con la corrección de ella.
 
-**25 · P — La última entrada.** Edna escribe la entrada 7,204 con su nombre verdadero — Enheduanna, hija de Sargón, sacerdotisa de Nanna — y cierra el libro completo, terminado, no abandonado. Muere mortal, vieja de golpe y en paz, con la primera lluvia de la temporada en la ventana (la que Tláloc dejó sembrada). Val la atestigua. Irreversible: la promesa cumplida — cerrar bien es despedirse bien.
+**18 · M · El inocente.** El cervecero estaba preso cuando murió Kelia. El visir ordena cerrar el caso y ejecutarlo. Naya le cuenta a Mahu casi todo. Mahu saca al viejo de la cárcel de noche. *Cierre:* «¿Quién firma lo que entra a la fundición? El que sostiene el abanico».
 
-**26 · P — Epílogo (voz de Val).** Un año después: el libro publicado "como novela" — el lector entiende que es el que tiene en las manos. En el Tepeyac, la fila de los que creen no se acaba; en la obra de la Doctores hay un edificio nuevo con ladrillos bien puestos; en alguna parte, alguien le reza a una muerte con vestido. La página en blanco se imprimió en blanco, en todas las ediciones, y nadie en la imprenta recuerda haberlo decidido. Cierre: la duda como forma adulta de la fe.
+**19 · N · El Oculto.** Duelo. En el sótano de la cervecería, Amón vive en un terrón de barro con un carnero rayado. No se queja: «Nunca necesité el oro. Lo necesitaban ellos». Hacerse chicos. Naya empieza a escribir oraciones de tres palabras en tiestos. Hori sana con uno en el puño. *Cierre:* el guardia que vigila su puerta es de la casa de Ay.
 
-## Plan de Borrador 1 — Expansión a 75–95k palabras (D-014, objetivo ~85k)
+**20 · N · Novecientos años.** Deja a la vista una línea de la maldición, escrita a la antigua. Ay la lee y no finge. Le ofrece trabajar juntos: una restauración ordenada, los niños comidos, nadie maldito esta vez. Tiene razón a medias. *Cierre:* Hori vive ahora en la finca de Ay, «para que esté seguro».
 
-Nico fijó (2026-09-19) el objetivo del primer libro en **75,000–95,000 palabras** (D-014, RATIFICADA; ajusta D-012 — la escala de saga se mantiene, el tomo 1 se compacta a ~85k, ~330 páginas, ~38 capítulos). La expansión añade ~14 capítulos nuevos + engorde dirigido, y aplica la Guía de estilo v1.0 (D-013) incluyendo sus 3 directivas de reescritura. Ajustes por presupuesto de palabras: el capítulo de Delfos-Juliano se cede al cuaderno 2 («El nuevo Dioniso»); "Los funerales" se funde con el capítulo del mensaje. La expansión añade contenido real, nunca relleno:
+## PARTE III — El año diecisiete
 
-**Nuevos capítulos del registro (regla E, con ancla documentada):**
-- «La muerte de la Señora» — Uruk, s. I–III: el ocaso de Inanna/Ishtar, la condenadora de Edna; ancla: la última tablilla cuneiforme datada (75 d.C.). El duelo más personal de la escribana.
-- «El último oráculo» — Delfos, 362: el oráculo final al emperador Juliano ("decid al rey que el bello recinto ha caído").
-- «La isla de Isis» — Filae, s. VI: Justiniano cierra el último templo pagano en funciones.
-- «El país que votó su Ragnarök» — Islandia, año 1000: el Althing decide la conversión (Thorgeir bajo el manto); el único panteón que profetizó su propia muerte, muriendo por votación.
-- «El regreso de los muertos» — Florencia, s. XV: los olímpicos vuelven como arte (la tesis "los dioses muertos sobreviven como relato", encarnada).
-- «Los que cruzaron el mar» — s. XVIII: los orishas viajan en las bodegas de los barcos negreros y sobreviven escondidos dentro de los santos (sincretismo documentado; mismo canon de respeto que Tepeyac).
-- «El mandato del cielo» — China, 1912: cae el culto imperial; sobrevive el dios de la cocina (Zao Jun), otro chico de costumbre.
-- «Los que no cayeron» — Japón, 1946: el emperador renuncia por escrito a la divinidad (ningen sengen) y los kami no mueren: el contraejemplo del libro, colocado antes del final como nota de esperanza.
+**21 · N · Dos años.** Naya tiene veintidós y tose. De día le tasa las estatuas a Ay; de noche mueve a los dioses a los puños de la gente. Las estatuas se van vaciando y ella sigue diciendo «habitada». El del Disco ya no huele a nada. *Cierre:* Ay le pide tasar una caja nueva.
 
-**Nuevos capítulos del presente:** un día con Hestia antes de su muerte; el Lar contando Roma; Guanajuato 1907 (la promesa de Kulla); Val aprendiendo el oficio; la madre guadalupana de Val (resonancia con el cap. del Tepeyac); los funerales de los tres; el rondín nocturno con la Santa Muerte; una visita intermedia a Śakra.
+**22 · M · El campo del norte.** Mahu cuenta tumbas de niños. Intenta decírselo al rey durante la carrera del carro; el rey le sonríe y no lo oye. *Cierre:* decide abrir el campo. Le falta una noche en que nadie mire.
 
-**Engorde dirigido de capítulos existentes:** Amalia (más presencia antes de 1915), la vela de Śakra, la asamblea de Tenochtitlan, y respiraciones de la dupla Edna–Val.
+**23 · A · El precio.** Nefertiti ya gobierna con el rey y tantea a Tebas por su cuenta. Si ella devuelve los dioses gratis, él no tiene nada que vender. La caja nueva era una prueba: una copia rellena de serrín, y la muchacha dijo «habitada». *Cierre:* «Tráiganme al niño».
 
-**Mapa de renumeración:** el manuscrito pasa de 26 a ~42–45 capítulos; la corrida que ejecute la expansión renumera los archivos y corrige las referencias internas (p. ej., "capítulo veinticuatro" en el actual cap-25, y el conteo de semanas). Continuidad valida después de cada bloque.
+**24 · N · La casa del norte.** Nefertiti le enseña a quién esconde: Kiya, viva. Reencuentro. La reina quiere las estatuas o el libro de cuentas de Ay; Naya le dice que no necesita ninguno de los dos. La reina no cree en lo que no ve, pero entiende la jugada. Alianza. *Cierre:* el rey se ha caído en el templo.
 
-## Anclas documentales por verificar (agente investigador)
+**25 · N · Las señales.** El rey agoniza. Al del Disco lo dejan las luces menores que lo acompañaban. Empieza a ver adónde va y tiene pánico. *Cierre:* Meryt llega corriendo: se llevaron a Hori.
 
-Enheduanna/disco de Ur/Nin-me-šara · reforma de Amarna y damnatio de Akenatón · Plutarco *De defectu oraculorum* (Pan/Thamus) · Nicea 325 · edictos teodosianos y Serapeo 391 · destrucción de Nalanda c. 1200 · cinco señales del deva (Itivuttaka 83 / corpus pali) · Sahagún sobre el Tepeyac (apéndice libro XI) · Culto de la Razón 1793 / Ser Supremo 1794 · graniceros y petición de lluvia (etnografía del alto Ajusco y volcanes) · culto contemporáneo de la Santa Muerte · 1915 "año del hambre" en la CDMX.
+**26 · M · La noche sin rey.** Muere el rey. Ay ordena a los medyay cerrar la ciudad. Mahu los lleva al norte, abre el campo y baja a los niños al río, donde esperan las barcas de la gente de Ipu. Najt le sale al paso. *Cierre:* Mahu, herido, deja su bastón de mando en la arena.
+
+**27 · N · Madera dorada.** Ay, en el almacén, con Hori: que diga la verdad de cada caja. Ella la dice: no hay nadie, desde hace dos años. Todas vacías menos una, y no va a decir cuál. Él no puede fundir ni vender ninguna sin arriesgar la única que vale. *Cierre:* llegan los guardias de la reina.
+
+**28 · A · ¿Hay alguien?** Ay rehace sus cuentas: aún tiene al niño, al general y el oro. Ganará. Camina entre las cajas tocando la madera con los nudillos. Decide dejarla vivir: esa tos hará el trabajo. *Cierre:* «Nos vemos».
+
+**29 · N · El que se cae.** Amanecer en el Templo Pequeño. Las cinco señales completas. Ella se queda. Él pregunta si alguien lo va a recordar con cariño. Lo que ella escribe de él cabe en una línea. No muere con terror. *Cierre:* en la aldea, Ipu recibe a un niño que nace mirando la luz.
+
+**30 · N · Y luego volver.** Kiya sale en barca hacia el norte con una sola caja. Šauška se despide: no va a deshacer la maldición. «Tú la escribiste. Tú escribes». Mahu se va río arriba sin nombre, con la Tueris de barro en la bolsa.
+
+**31 · N · Tebas.** Año 3 de la reina. Naya, enferma, enseña sus oraciones cortas. Un escriba de las ofrendas escribe una en la pared de una tumba y ella oye que la leen: «vuelve a nosotros». Amón vuelve. Ella lo ve: más viejo.
+
+**32 · N · Las tablillas.** Ajetatón se vacía. En el reverso de su ejercicio de Sargón le escribe a la que viene: quién es él, cómo firma, qué le debe. La deja con las cartas que nadie se lleva. La caravana del rey niño pasa; Ay la mira. Ella muere antes de la crecida.
+
+**Epílogo · 1887.** Una mujer de la aldea cava tierra para abono y saca tablillas. Algunas se deshacen antes de que nadie las lea.
+
+---
+
+## Nota final del libro (fuera de la ficción, se escribe al cierre)
+
+Qué consta, qué es hipótesis de los egiptólogos y qué es invención. Hipótesis adoptadas: Kiya es Taduhepa; Nefertiti reina como Neferneferuatón; hubo peste. Invención: Naya, Kelia, Ipu, Hori, el depósito de estatuas, los muertos del barro, todo lo que Ay y Mahu hacen fuera de sus títulos. Y una página sobre los seis reinos.
