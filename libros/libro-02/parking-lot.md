@@ -9,6 +9,8 @@ Ninguna idea se borra. Las muertas llevan epitafio.
 - **Mitrídates y Atenión en Atenas (88 a.C.)**: el filósofo que se volvió tirano a favor del "Dioniso" del Ponto. Material para el cap. 8 si se expande.
 - **Una edición con apéndice de fuentes** (como el epílogo de Val en el Libro 1): "todo lo que pueden ir a comprobar". Decisión de empaque para el agente mercado.
 
+- **Cuatro capítulos que salen en la adaptación (D2-16):** 2 «La libertad de los griegos», 4 «El rito de cinco», 5 «El museo de mi padre» y 11 «El juramento de Esopo». Quedan fuera del acontecimiento, no por flojos: el 4 funciona solo como cuento.
+
 ## Muertas (con epitafio)
 
 - **† Primera persona sin marco** (opción a de D2-02). **Epitafio:** era la más limpia y la más pobre; el dios de la máscara sin la obligación de no mentir era solo otro narrador encantador.

@@ -5,3 +5,8 @@
 - **Qué se decidió:** D2-01 a D2-14 (marco de dictado jurado en Delfos; absorción como mecánica; los Eumélidas y el molde; el oráculo con la voz del hermano; frontera con la ley sexta; curva de voz en dos escalones).
 - **Preguntas abiertas:** P8 (título) y P9 (tamaño natural para la saga), con su suposición en uso.
 - **Qué sigue:** Puerta 2 abierta (`04-entrega.md`). Mientras Nico lee: pase del investigador sobre las anclas (cotejo textual de los pasajes). El espejo EN espera el cierre de la puerta.
+
+## 2026-12-22 — Diagnóstico y plan de adaptación al nuevo concepto
+- **Qué se hizo:** lectura completa del Borrador 0 y plan por capítulo (`05-plan-adaptacion.md`): 10 capítulos se adaptan, 9 se reescriben, 5 se comprimen, 4 salen.
+- **Qué se decidió:** D2-15 (Nico pide la adaptación), D2-16 (el acontecimiento es 44–30 a.C.; ella salva a Alejandría), D2-17 (reglas en suspenso).
+- **Qué sigue:** esperar el documento de concepto de la saga (oficio de la escribana, antagonista, reglas) y ajustar el plan antes de escribir.
