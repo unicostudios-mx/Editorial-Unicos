@@ -1,76 +1,79 @@
-# Biblia mínima — Personajes («El nuevo Dioniso»)
+# Biblia mínima — Personajes (versión 2)
 
-Fuente única de verdad del Cuaderno II. Lo que no está aquí se decide en la escaleta o se pregunta a continuidad. Los personajes históricos obedecen D2-11: solo dicen y hacen lo que el registro permite.
+Fuente única del Libro 2. El universo manda desde `editorial/concepto-saga.md`. Los personajes históricos dicen y hacen solo lo que el registro permite; el diálogo inventado vive en escenas sin testigo o en huecos (D2-11, vigente).
 
----
+## Ella, en cuatro vidas
 
-## Los dioses
+Nadie en el libro dice «reencarnación». Ella dice «la otra vez», «la promesa», «la rueda».
 
-### Dioniso (narrador)
-- **Qué es:** el dios del vino, del teatro, de la máscara y del éxtasis; el único olímpico de madre mortal (Sémele), el "dos veces nacido", el último en llegar al Olimpo. Nombres que usa y le dan: Baco, Bromio, Lieo ("el que desata"), Eleuterio ("el libertador"); en Roma, **Líber**. Sabe una cosa que los otros olímpicos no saben: cómo se muere un poco cada invierno y se regresa con la vendimia. Eso lo volvió valiente y descuidado con su propia muerte.
-- **Cuerpo:** cambia según quién lo mire, pero su forma de descanso es la de un hombre joven que ya no lo es tanto, de pelo largo, con olor a mosto y a resina. Cuando tiene hambre se le nota en las manos (le tiemblan como a un borracho de pulquería, que es exactamente lo que parece).
-- **Cómo lo alimentan:** el rito (cada vez menos), los festivales, y sobre todo **el teatro**: la atención de un público que no le reza pero que lo acompaña dos horas. Alimenta poco, pero sin pausa. También puede **entrar en la función**: cuando un actor se pone su máscara en un rito o en escena, Dioniso puede habitar la representación — no poseer al actor, sino *estar en la máscara* — con el permiso implícito del público. Es su forma íntima de existir y la que lo salvará.
-- **Voz (guía §II):** sensual, digresiva, cómplice, contradictoria; quiere que el lector disfrute su compañía antes de descubrir sus errores. Rompe la cuarta pared ("ustedes", y a veces "tú, escribana"). Es ebrio y exacto a la vez: cada exceso deja ver más (F1). **Memoria falible** (guía, regla 4): puede equivocarse en fechas y nombres y Edna lo corrige; **no puede mentir** porque jura sobre el Registro (D2-02). La voz se va quedando sobria conforme el libro avanza y el vino de Delfos se acaba: del capítulo 1 al 28 baja la digresión y sube la frase corta.
-- **Defecto trágico:** vanidad y hambre. Apuesta por Antonio porque Antonio lo hace sentir otra vez religión de Estado. Su tentación es la del actor viejo al que le ofrecen el papel principal de una superproducción con la cara de otro.
-- **Arco:** del dios que se cree amado por Roma (cap. 2) al dios que se deja usar (Acto III), que se deforma (Éfeso), que renuncia tarde (cap. 21), que devuelve el nombre (cap. 24) y que entiende lo que siempre fue (cap. 26): el dios de la máscara, que vive en cada función. Final: gasta su última voz en decir la verdad con la máscara de su hermano (cap. 27).
-- **Lo que nunca hace:** salvar a Antonio, decidir una batalla, explicar su tragedia mientras la vive.
+| Vida | Años | Quién es | Cómo muere |
+|---|---|---|---|
+| **Filina** | c. 176–146 a.C. | Escribe cartas por encargo bajo el pórtico sur del ágora de Corinto. Viuda joven, sin hijos. | Un soldado la mata cuando aleja a la tropa del escondite de Aristón. |
+| **Glicera** | c. 128–? | Vinatera de Éfeso que lleva sus cuentas y las de media calle. Esconde a un liberto itálico en una tinaja el día de la matanza del 88. | No se cuenta. Dioniso no la vio morir. |
+| **Irene** | 60–30 a.C. | La protagonista. Ver abajo. | Degollada en su casa de Racotis, entre el 2 y el 10 de agosto del 30. |
+| **Tecla** | c. 318–? | La investigadora de Delfos. Ver abajo. | No muere en este libro. |
 
-### Apolo (hermano)
-- El dios de Delfos, la luz, la medida, la lira. Rival-hermano de Dioniso; en Delfos comparten casa: Apolo nueve meses, Dioniso los tres de invierno (Plutarco, *De E apud Delphos* 9). Hermano mayor correcto, competitivo, más elegante que cálido.
-- En **86 a.C.** gasta reservas en hacer sonar la lira en el santuario ante los enviados de Sila, y Sila se burla (cap. 9): aprende el silencio. En **31 a.C.** es el dios del bando ganador (Apolo de Accio, el Apolo de Octaviano). En **362** ya no tiene voz: Delfos en invierno es de Dioniso, y Apolo no contesta.
-- Relación: se quieren mal y se conocen bien. El libro tiene dos escenas entre ellos (caps. 9 y 26) y un final donde Dioniso se pone su cara.
+### Irene (en casa, Sherit)
+- **Origen:** Racotis, el barrio egipcio de Alejandría. Hija de Petosiris, escriba del templo de Serapis, y de una griega de Cirene. Bilingüe de cuna (egipcio y griego); aprende latín en Roma. De niña copió resúmenes de filósofos para la casa del estoico Areo.
+- **Oficio:** escriba y traductora de la cancillería de Cleopatra, a las órdenes del secretario Diomedes. Empieza de aprendiz a los 14, en el viaje a Roma. Para el 34 redacta títulos y decretos.
+- **Cuerpo:** menuda, morena, zurda corregida a golpes (escribe con la derecha; cuando la otra vida se le mete, la izquierda escribe sola). Mancha de tinta perpetua en el dedo medio. Mala para mentir de frente, buena para callar.
+- **Despertar:** a los 16, en Roma, su mano izquierda traza letras que no aprendió (el alfabeto de Corinto, con su *san* y su *qoppa*). A los 19, en Tarso, toca el molde de barro y recuerda su muerte en Corinto. Recuerda las muertes mejor que los días.
+- **Lo que ve:** desde Roma ve a «los altos». Los ve con la ropa y el cuerpo que la fe les da ese año. Nadie más los ve; ella aprende a no voltear.
+- **Defecto:** cree que si redacta bien una cosa, la controla. Tres veces su propia letra hace daño (el rumor del Cidno, los títulos de las Donaciones, la denuncia de Delio).
+- **Lo que quiere:** al principio, entender qué le pasa. Luego, que Alejandría no sea Corinto. Al final, que alguien encuentre lo que escribió.
+- **Lazos:** quiere a la reina como se quiere a una jefa brillante y peligrosa. Con Dioniso, una amistad de pleito: él la conoce de dos incendios y a ella le irrita que no haga nada. Con Eumelo, cariño de vecinos. No hay historia de amor; no hace falta.
 
-### Zeus (padre)
-- Viejo, majestuoso, cansado. En Olimpia (167, cap. 5) ve al conquistador Emilio Paulo conmoverse ante su estatua de Fidias y entiende que lo admiran como se admira un museo. Aparece poco; pesa mucho.
+### Tecla
+- **Origen:** Pérgamo. Familia cristiana de copistas; bautizada de niña. No se discute su fe en la página ni ella la discute: reza poco y en silencio. Tiene 44 años, canas, vista cansada, un dedo torcido de escribir.
+- **Oficio:** taquígrafa y copista. Trabaja para el médico Oribasio en la enciclopedia de medicina que Juliano le encargó. Él la manda por delante a Delfos a ver qué queda del archivo del santuario.
+- **Lo que sabe al empezar:** despertó a los 19. Recuerda fuego, una cuerda, una tinaja. Lleva veinte años buscando cuadernos suyos. En una caja de plomo en Éfeso encontró una línea: «Delfos. Con la cara de barro.»
+- **Carácter:** seca, paciente, con humor de oficina. No le reza a Dioniso ni le teme. Lo trata como a un testigo difícil y, al final, como a un moribundo.
 
-### Atenea (media hermana)
-- Señora de Atenas, orgullosa, fría, la más inteligente de la familia. En 39–38 a.C. los atenienses la "comprometen" en matrimonio con Antonio y Antonio pide mil talentos de dote (cap. 18): su humillación. Le reprocha a Dioniso que el nombre que él prestó ahora se cobra en el de ella.
+## Él
 
-### Afrodita (cameo)
-- En el Cidno (41) ve a una reina interpretarla y lo disfruta más de lo que admite (cap. 16). Temperatura cálida y cómica.
+- **En este libro: Quinto Delio** (histórico). Nacido c. 80 a.C. Pasó de Dolabela a Casio, de Casio a Antonio y de Antonio a Octaviano; Mesala lo llamó «jinete de circo de las guerras civiles» (Séneca el Viejo, *Suas.* 1.7). Antonio lo manda por Cleopatra en el 41 (Plutarco, *Ant.* 25), a Judea, a Armenia en el 34 (Dion 49.39). Escribió una historia de la guerra de Partia, donde fue oficial (Estrabón 11.13.3). Deserta antes de Accio diciendo que Cleopatra lo quería matar, tras el chiste del vino agrio (*Ant.* 59), y entrega los planes (Dion 50.23). Augusto lo estimó (Séneca, *De clem.* 1.10). Horacio le dedicó una oda que lo llama «Delio, que has de morir» (*Odas* 2.3). **Dónde estuvo en agosto del 30 no consta: la novela lo pone en el séquito de Octaviano.**
+- **Cómo es:** cincuentón bien conservado, manos cuidadas, risa fácil. Recuerda el nombre de los cocineros. Nunca levanta la voz. Su gracia es decir en voz alta lo que todos piensan. Es el único hombre de la corte que le pregunta a Irene qué opina.
+- **Método:** no manda: sugiere una frase y deja que corra. Siempre un grado más de divinidad que el año anterior. Y escribe la historia después.
+- **Qué quiere:** un hombre al que el mundo le rece, y ser quien lo hizo. Probó con Antonio. En Partia vio que no era, y empezó a preparar el regalo para el siguiente: un enemigo vestido de dios oriental, un plan de batalla, y al final una ciudad castigada, porque cree que un dios nuevo necesita un Corinto.
+- **Su media razón:** «La gente le va a rezar a alguien. Mejor a uno solo, que se pueda ver y que cobre impuestos, que a cien que no contestan.»
+- **Con ella:** despertó antes y recuerda más. La reconoce por la letra en el 41. Le tiene algo parecido al cariño. Dice que ella lo ató con algo que escribió; ella no sabe de qué habla (es asunto de la saga).
+- **Los otros sospechosos:** **Lucio Munacio Planco**, que bailó pintado de azul como el dios marino Glauco en un banquete de la reina (Veleyo 2.83) y se pasó a Octaviano en el 32 con el secreto del testamento (*Ant.* 58); y **Alexas de Laodicea**, el griego que más influía en Antonio (*Ant.* 72).
+- **En el 146:** el agente de un rey, que puja por un cuadro y con el precio le enseña a un general que eso se venera. Sin nombre.
+- **En el 362: Marcelo** (ficción), notario imperial que viaja con Oribasio. Trae el oráculo ya escrito.
 
-### Isis (cameo de sombra)
-- Señora de Alejandría a través de Cleopatra ("Nea Isis"). Solo se percibe; jamás habla en este libro (le pertenece al Cuaderno III). Un perfume, una presencia en el mausoleo.
+## Los altos
 
----
+### Dioniso (Bromio)
+- **44–30:** flaco en el 44, gordo y con la cara de Antonio para el 34, flaco otra vez en el 30. Forma de descanso: hombre joven que ya no lo es tanto, pelo largo, olor a mosto. La gente lo toma por «el tío de la compañía».
+- **362:** las cinco señales. La corona de hiedra seca; una mancha de vino en la túnica que no sale; suda; ya no huele a nada; no aguanta sentado junto a su tumba. Su corte se fue: solo queda Sileno, y se va en el capítulo 18.
+- **Voz (capítulos de testimonio):** la del borrador anterior: sensual, digresiva, cómplice, le habla a «escribana». Ahora puede mentir, y miente.
+- **Seña al mentir:** convida. Cuando miente ofrece el odre.
+- **Lo que esconde:** que ella lo llamó al morir y él no oyó porque estaba dentro de una máscara, feliz.
+- **Arco:** del dios que mira al dios que da lo último que tiene.
 
-## La escribana
+### Apolo
+- **31 a.C.:** radiante en el promontorio de Accio; es el dios del bando que gana.
+- **362:** ya cayó. Es un hambriento que ronda su propio templo: flaco, con el cuello delgado, junto a la fuente seca. No habla. Dioniso lleva inviernos haciéndole compañía.
 
-### Enheduanna (Edna)
-- La escribana del Registro, condenada en Ur hace dos milenios y medio a esta altura; en 362 lleva el libro en forma de rollo/códice (el Registro cambia de cuerpo). Llega a Delfos porque corre el rumor de que el emperador Juliano manda a su médico a reabrir el oráculo.
-- **Función en el libro:** escucha y escribe; corrige de vez en cuando la memoria de Dioniso con su archivo infalible ("No fue en primavera, Bromio. Fue en otoño; lo tengo aquí."). Habla poco. Su música es la de la sequedad administrativa; él la provoca. Inscribió a Dioniso hacia 405 a.C., la noche del estreno de *Bacantes* (D2-06).
-- **Lo que no hace aquí:** entender la ley sexta (D2-08); protagonizar.
+### Atenea, Afrodita, Isis
+- **Atenea:** fría, humillada por la boda y la dote (39–38). Primera señal en escena: hollín en el manto que no se quita.
+- **Afrodita:** en el Cidno, divertida. Cameo.
+- **Isis:** detrás de la reina. Irene la ve. Nunca habla.
 
----
+## La corte (históricos)
 
-## Los mortales de ficción: los Eumélidas (D2-04)
+- **Cleopatra VII** (69–30). Políglota, estratega, graciosa, capaz de mandar matar a su hermana. Sabe que ser diosa es un vestido. Trata a Irene con confianza de jefa: le dicta, la prueba, la usa.
+- **Marco Antonio** (83–30). Generoso, risueño, mal lector de cuentas. No ve a Dioniso nunca.
+- **Diomedes**, secretario de la reina (*Ant.* 76): jefe de Irene; seco, leal, miope.
+- **Iras y Carmión**, las mujeres de la reina. **Mardión**, eunuco. **Olimpo**, médico. **Seleuco**, administrador.
+- **Areo**, estoico de Alejandría, maestro de Octaviano. Entra a la ciudad de su mano (*Ant.* 80).
+- **Octaviano** (63–14 d.C.). Joven, enfermizo, sin gracia y con oído. Visto de lejos, salvo en los capítulos de Él.
+- **Proculeyo, Cornelio Galo, Tirso** (liberto de Octaviano, *Ant.* 73). **Canidio**. **Glauco** el médico (*Ant.* 59). **Geminio** (*Ant.* 59).
+- **Oribasio de Pérgamo** (362): médico de Juliano. Honrado, cansado, recoge lo que se va a perder.
 
-Familia de actores de los **Artistas de Dioniso** de Teos (gremio real de profesionales del teatro). Guardan el **molde de barro** de la máscara sonriente del Forastero (el dios disfrazado de *Bacantes*). Cada generación rehace la máscara de lino y yeso sobre el molde. Dioniso conoce a la familia de cerca: entra en sus funciones.
+## Los de ficción
 
-- **Eumelo I de Teos** (c. 236–c. 170). Protagonista trágico, cuarentón en 196. Grande, de voz oscura, supersticioso con gracia. Actúa en los juegos ístmicos de 196 (cap. 2) y viaja a Roma en 186 con los artistas que trae Fulvio Nobilior (cap. 3). Lo que ve en Roma (el teatro aplaudido, el culto perseguido) le enseña a la familia la regla que la salvará: *en Roma, la máscara sí; el tirso, no*.
-- **Aristón** (nieto de Eumelo I, c. 166–después de 120). Joven actor en Corinto en 146 durante el saqueo; ve a los soldados jugar dados sobre el Dioniso de Arístides (cap. 6). Vendido como esclavo a Italia con el molde escondido entre trapos. La familia se vuelve romana a la fuerza: liberta, actores de compañía.
-- **Filón** (nieto de Aristón, liberto de nacimiento, c. 95–después de 55). Actor secundario en la compañía romana de Esopo; está en el escenario la noche en que a Esopo se le quiebra la voz en el juramento (cap. 10, 55 a.C.).
-- **Eumelo II** (hijo de Filón, c. 72–después de 30). Recupera el nombre del fundador y el camino de vuelta al Oriente. Empieza como mimo en la tropa itinerante que rodea a Antonio y a Citeris (cap. 12, 49–48); se reintegra a los Artistas de Dioniso en Asia; está en Éfeso (41), en Samos (32), recibe casa en Priene (32), y está en Alejandría en el verano de 30. Es el último Eumélida del libro: tras la caída hace una función pequeña para quien quiera verla (cap. 26) y deja el molde en Delfos como ofrenda (dato que Dioniso revela en el cap. 28: el molde lleva casi cuatro siglos en un rincón del santuario).
-- **Rasgos de familia:** humor de camerino, superstición práctica, orgullo gremial; ninguno sabe con certeza que el dios está con ellos, todos actúan como si lo estuviera.
-
----
-
-## Los mortales históricos (regla E estricta, D2-11)
-
-- **Tito Quincio Flaminino** — procónsul; proclama la libertad de los griegos en los juegos ístmicos de 196 (Polibio 18.46; Livio 33.32–33; Plutarco, *Flam.* 10).
-- **Hispala Fecenia, Publio Ebucio, el cónsul Espurio Postumio Albino** — la denuncia de las Bacanales, 186 (Livio 39.8–19). Hispala es liberta y cortesana; denuncia por proteger a su amante. Nunca villana.
-- **Marco Fulvio Nobilior** — sus juegos de 186 con artistas traídos de Grecia (Livio 39.22).
-- **Lucio Emilio Paulo** — vencedor de Pidna (168); ante el Zeus de Olimpia (Livio 45.28; Polibio 30.10).
-- **Lucio Mumio** — saqueo de Corinto, 146. **Polibio** — testigo de los dados sobre las pinturas (Estrabón 8.6.23).
-- **Mitrídates VI Eupátor** — llamado Dioniso; las Vísperas asiáticas de 88 (Apiano, *Mitr.* 22–23).
-- **Lucio Cornelio Sila; Cafis de Fócide** — saqueo de Delfos y la lira (Plutarco, *Sila* 12); toma de Atenas, 86 (*Sila* 14).
-- **Ptolomeo XII Neos Dionysos, "Auletes"** — padre de Cleopatra, flautista de concurso (Estrabón 17.1.11); expulsado en 58, restaurado en 55 por Gabinio.
-- **Esopo** — el gran trágico romano; su voz falla en el juramento en los juegos de Pompeyo, 55 (Cicerón, *Fam.* 7.1).
-- **Volumnia Citeris** — mima, liberta de Volumnio Eutrápelo, amante de Antonio (Cicerón, *Fil.* 2.58; Plutarco, *Ant.* 9).
-- **Marco Antonio** (83–30) — ver Plutarco, *Vida de Antonio*, como fuente principal; Cicerón (*Filípicas*), Veleyo Patérculo 2.82, Apiano, Dion Casio. Rasgos documentados: generoso, risueño, soldadesco, devoto de su buena vida, supuesto descendiente de Heracles, buen orador ante la multitud, mal lector de Cleopatra. **Nunca ve a Dioniso como dios** con certeza; la noche de la procesión oye lo que oyeron todos.
-- **Cleopatra VII** (69–30) — personaje pleno (P6). Hija de un "Nuevo Dioniso"; "Nueva Isis". Políglota (Plutarco, *Ant.* 27), estratega, encantadora por conversación más que por belleza (Plutarco lo dice). **Intuye** a Dioniso: es la única mortal del libro que lo trata como colega, no como dios. Su diálogo con él vive en escenas sin testigo; en escenas documentadas dice solo lo documentado. Sus mujeres: **Iras y Carmión**.
-- **Octavia** — esposa de Antonio desde 40; invierno en Atenas 39–38. **Octaviano** — el de Apolo; Alejandría, agosto de 30 (Suetonio, *Aug.* 18; Dion Casio 51.16).
-- **Filotas de Anfisa** (médico) y **Lamprias** (abuelo de Plutarco) — la anécdota de los ocho jabalíes (Plutarco, *Ant.* 28).
-- **Plutarco de Queronea** (c. 46–c. 120) — sacerdote de Delfos; escribió la *Vida de Antonio*. No aparece en escena: es la fuente con la que Dioniso discute ("su biógrafo, mi sacerdote").
-- **Oribasio de Pérgamo** — médico de Juliano, enviado a Delfos (transmisión tardía: Filostorgio/Cedreno). **Juliano** no aparece; muere en Persia en junio de 363.
-- **La Pitia de 362** — ficción: una mujer vieja de Delfos, última de su oficio, que todavía sube.
+- **Eumelo** (72–después del 30), actor de los Artistas de Dioniso, último de una familia que guarda el **molde de barro** de la máscara sonriente del Forastero de *Bacantes*. Nariz rota, mechón blanco desde Éfeso. Saludo de familia: dos dedos en la frente y «buenos días, patrón». Lleva el molde y el rollo a Delfos en el invierno del 30–29.
+- **Aristón** (146): actor de veinte años, antepasado de Eumelo.
+- **Petosiris**, padre de Irene. **Tais**, su hermana menor, tejedora en Racotis.
+- **Timo**, la Pitia del 362: viuda de sesenta años, lavandera, última de su oficio.

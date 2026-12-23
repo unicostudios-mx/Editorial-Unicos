@@ -1,60 +1,70 @@
-# Biblia mínima — Reglas propias y cronología («El nuevo Dioniso»)
+# Biblia mínima — Reglas y cronología (versión 2)
 
-Las reglas del universo son las del Libro 1 (`libros/libro-01/01-biblia/reglas-del-mundo.md`) y del brief de saga. Aquí solo lo que este cuaderno añade o precisa. Si algo choca, manda el Libro 1 y continuidad avisa.
+Las reglas del universo viven en `editorial/concepto-saga.md` (§3 a §7). Aquí solo lo que este libro precisa.
 
-## 1. Reglas que este libro añade
+## Reglas de este libro
 
-1. **El dictado jurado (D2-02).** Dioniso pone la mano sobre el Registro y cuenta. Mientras jura, no puede mentir: si lo intenta, la frase no le sale (se le traba en la boca como vino agrio). Sí puede equivocarse (memoria falible), callar, exagerar el tono — no los hechos — y elegir el orden. Edna escribe lo que él dice y anota correcciones al margen desde su archivo.
-2. **La máscara no miente.** El teatro no es mentira para el Registro: todos saben que es máscara. La mentira es la máscara que se cree cara. Esa distinción es la llave moral del libro (Antonio cree que es el dios; Dioniso siempre supo que era una máscara).
-3. **El dios en la función.** Cuando alguien se pone una máscara de Dioniso ante un público que acepta el juego, el dios puede *estar en la máscara*. No controla al actor ni cambia el texto: le da un temblor a la voz, una exactitud al gesto, un silencio al público. Es pequeño, deniegable y lo alimenta. Los actores lo llaman "cuando la máscara se pone tibia". **Precisión (cap. 11, validada por continuidad):** toda máscara de escena es un poco de Dioniso —él inventó la máscara—, así que puede estar, apretado y débil, en cualquiera; solo en la suya (la del Forastero) cabe entero. No amplía su poder: no controla al actor ni el texto en ninguna. Es la base de que pueda ponerse la cara de Apolo en el cap. 27 sin poder nuevo de último minuto. La absorción (regla 4) le cierra incluso la suya: caps. 15–20 no cabe; cap. 26 vuelve a caber entero.
-4. **Absorción (D2-03).** El culto dirigido a un imitador llega al dios diluido y lo deforma hacia la imagen del imitador. Cuanto más se le reza al Nuevo Dioniso, más se parece Dioniso a Antonio: más generoso, más cruel, más hambriento de aplauso, menos capaz de entrar en una máscara ajena. Para dejar de deformarse, el dios tiene que **renunciar al nombre**, y eso lo deja más pobre.
-5. **El invierno del dios.** Dioniso adelgaza cada invierno y vuelve con la vendimia; por eso es experto en morir un poco y temerario con su propia muerte. No hay resurrección mágica: es un ritmo, no un poder.
-6. **Delfos en invierno.** Los tres meses fríos el santuario es de Dioniso (se canta el ditirambo en lugar del peán; Plutarco, *De E* 9). En Delfos hay una tumba de Dioniso junto al trípode (Plutarco, *De Iside* 35): el narrador dicta sentado junto a su propia tumba.
-7. **Milagros de este libro (guía §VII).** Pequeños, caros y deniegables. Inventario previsto: el rito de cinco (cap. 4), la voz de Esopo (cap. 11: el dios *no* la salva, la deja caer — hueco), el Dioniso de la Gigantomaquia que cae al teatro (cap. 21), la procesión invisible (cap. 24), el oráculo (cap. 27). Ninguno decide una batalla ni salva a Antonio.
+1. **Vocabulario.** Nadie dice deva, karma, mérito ni renacer. Se dice: los altos, los celosos, los hambrientos, la rueda, la promesa, «lo que traía de antes» (el mérito), «gastarse». Las cinco señales se muestran, no se enumeran.
+2. **Lo que ella ve.** A los altos y a los hambrientos, con cuerpo. No los oye pensar. Ellos saben que ella los ve, y eso los incomoda o los alivia.
+3. **Lo que puede Dioniso.** Poco y caro: estar en una máscara ante un público («la máscara se pone tibia»), un ruido, un calor. No mueve batallas ni salva a nadie. Cada cosa lo adelgaza.
+4. **Deformación.** El culto dirigido a Antonio le llega a Dioniso y le va poniendo la cara de Antonio. Mientras la trae, no cabe en la máscara de su propia cara. Para soltarla tiene que renunciar al nombre, y eso lo deja flaco.
+5. **No hay libro mágico.** Dioniso puede mentir. Ella lo atrapa con el rollo. Seña: cuando miente, convida vino.
+6. **El rollo.** Papiro de Irene, escrito en griego con notas en egipcio, terminado en agosto del 30. Viaja con el molde a Delfos. Tiene 390 años en el 362: Tecla lo abre una columna por noche, porque se quiebra. Los capítulos de Irene cuentan lo que el rollo dice y más; el lector va adelante de Tecla.
+7. **La columna arrancada.** La última. Dioniso la arrancó y la guardó en el hueco de su tumba, detrás de los odres.
+8. **Él no causa la historia.** Delio sugiere, redacta y cambia de bando. Las batallas, las muertes y los decretos pasan por las razones documentadas.
+9. **Regla E.** Lo que consta se respeta. Lo que las fuentes cuentan distinto se dice como duda. Lo inventado va en escenas sin testigo o en huecos: quién soltó el rumor del Cidno, quién avisó de la ventana del mausoleo, por qué no se quemó el tesoro, dónde estaba Delio en agosto del 30.
 
-## 2. Lo que el libro no toca
+## Motivos que se repiten
 
-- La página en blanco no aparece (brief): el cristianismo existe en 362 solo como contexto (el imperio de Constancio, la restauración de Juliano), sin escena ni juicio.
-- Los misterios de Eleusis no se revelan (Libro 1, cap. 13: el secreto se murió entero).
-- Isis no habla (Cuaderno III).
+- **El molde:** barro cocido color ladrillo claro, grieta en la orilla de la oreja izquierda. La cara al revés.
+- **La tonada de la familia:** una entrada de coro con una nota de más al final.
+- **«Tibia»:** la máscara cuando el dios está.
+- **La mano izquierda** de ella.
+- **El vino** que él convida cuando miente.
+- **Corinto:** en boca de Irene, el nombre de lo que no debe repetirse.
 
-## 3. Cronología de trabajo
+## Cronología
 
-| Año | Hecho (documentado salvo marca *ficción*) | Cap. |
+| Fecha | Hecho (ficción marcada con *) | Cap. |
 |---|---|---|
-| c. 405 a.C. | Estreno póstumo de *Bacantes* en las Dionisias Urbanas; *ficción:* Edna inscribe a Dioniso | 1 (recuerdo) |
-| 196 a.C. | Flaminino proclama la libertad de los griegos en los juegos ístmicos | 2 |
-| 186 a.C. | Escándalo de las Bacanales; senadoconsulto; juegos de Fulvio Nobilior con artistas griegos | 3–4 |
-| 168–167 a.C. | Pidna; Emilio Paulo en Olimpia; su triunfo | 5 |
-| 146 a.C. | Mumio arrasa Corinto; los dados sobre las pinturas; el Dioniso de Arístides va a Roma | 6 |
-| 88 a.C. | Mitrídates, llamado Dioniso; Vísperas asiáticas | 8 |
-| 86 a.C. | Sila saquea Delfos (la lira) y toma Atenas | 9 |
-| 58–55 a.C. | Ptolomeo XII Neos Dionysos expulsado y restaurado; Antonio joven en Egipto | 10 |
-| 55 a.C. | Teatro de Pompeyo con el templo de Venus Vencedora; Esopo pierde la voz en el juramento | 11 |
-| 49–48 a.C. | Antonio y Citeris por Italia | 12 |
-| 44 a.C. | Funeral de César; los actores arrojan sus vestidos a la pira | 13 |
-| 41 a.C. | Éfeso; el Cidno; invierno de los Inimitables en Alejandría | 15–17 |
-| 39–38 a.C. | Atenas: la enramada sobre el teatro; el compromiso con Atenea | 18 |
-| 34 a.C. | Triunfo alejandrino como Líber; donaciones de Alejandría | 19 |
-| 32 a.C. | Samos (festival de artistas); Priene para los Artistas de Dioniso; divorcio de Octavia | 20 |
-| 31 a.C. | Presagios (el Dioniso de la Gigantomaquia cae al teatro); Accio, 2 de septiembre | 21–22 |
-| 31–30 a.C. | El Timonio; los Que Morirán Juntos | 23 |
-| 30 a.C. | Noche de la procesión (31 jul/1 ago); muerte de Antonio (1 ago); muerte de Cleopatra (~10–12 ago); Octaviano en Alejandría | 24–26 |
-| c. 100 d.C. | Plutarco, sacerdote de Delfos, escribe la *Vida de Antonio* (mención) | 14, 28 |
-| 362 d.C. (invierno) | Marco: el dictado en Delfos; Oribasio y el último oráculo | 1, 7, 14, 27, 28 |
-| 363 d.C. (26 jun) | Muerte de Juliano en Persia (mención en la coda) | 28 |
+| 146 a.C. | Mumio arrasa Corinto. Soldados juegan dados sobre el Dioniso de Arístides; Átalo puja; el cuadro va a Roma. *Filina muere.* | 1 |
+| 88 a.C. | Matanza de itálicos en Asia; en Éfeso los sacan del templo de Ártemis. *Glicera esconde a uno.* | 4 |
+| 60 a.C. | *Nace Irene.* | — |
+| 46–44 | Cleopatra en Roma, en la villa de César al otro lado del Tíber. *Irene, aprendiz.* | 3, 5 |
+| 20 mar. 44 | Funeral de César. | 3 |
+| abr. 44 | La reina sale de Roma. | 5 |
+| primavera 41 | Antonio entra en Éfeso como Dioniso. | 6 |
+| verano 41 | Delio va por Cleopatra. El Cidno. Arsínoe muere en Éfeso. | 7–9 |
+| invierno 41–40 | Los Inimitables. | 12 |
+| 40 | Antonio se va. Nacen los gemelos. | 14 |
+| 39–38 | Atenas: la enramada, la boda con Atenea. | 13 |
+| 37–36 | Antioquía: Antonio y la reina se reúnen; concesiones de territorio. | 14 |
+| invierno 36–35 | Retirada de Partia. La reina lleva ropa y dinero a Leuce Come. | 15 |
+| 34 | Delio en Armenia. Triunfo en Alejandría. Donaciones. | 16–17 |
+| 33–32 | Éfeso. Planco y Ticio desertan; el testamento. | 19 |
+| primavera 32 | Samos. Priene para los Artistas. | 20 |
+| primavera 31 | El Dioniso de la Gigantomaquia cae al teatro. | 21 |
+| verano 31 | Campamento de Accio. Delio deserta. | 22–23 |
+| 2 sep. 31 | Accio. | 24 |
+| invierno 31–30 | El Timonio. Los Que Morirán Juntos. | 25 |
+| primavera–jul. 30 | Tirso. Cae Pelusio. | 27 |
+| noche 31 jul. | La procesión invisible. | 28 |
+| 1 ago. 30 | La flota se pasa. Muerte de Antonio. Proculeyo entra al mausoleo. | 29 |
+| 1–3 ago. | Octaviano entra con Areo y perdona a la ciudad. | 30 |
+| ago. 30 | *Muerte de Irene.* Muerte de Cleopatra (c. día 10 o 12). *La función del patio.* | 31, 33 |
+| invierno 30–29 | *Eumelo deja el molde y el rollo en Delfos.* | 33 |
+| dic. 362 | Delfos: nueve días. | 2, 11, 18, 26, 32, 34, 35 |
+| 26 jun. 363 | Muere Juliano en Persia. | 35 |
 
-## 4. Detalles fijados por el Borrador 0 (pase de continuidad, 2026-11-27)
+## Los nueve días de Delfos
 
-Lo que solo existía en capítulos y otros capítulos ya usan; manda sobre la memoria de cualquier agente.
-
-- **Nombre de la escribana en 362:** Dioniso la llama "escribana" (o la nombra así en la narración); "Edna" es su identidad moderna (Libro 1) y no se usa en este cuaderno.
-- **El molde:** barro cocido, color ladrillo claro, grieta vieja en la orilla de la oreja izquierda. Según la leyenda familiar, un bisabuelo de Eumelo I lo sacó de la máscara del estreno de *Bacantes*; Dioniso no lo confirma (cap. 2) y en el cap. 28 dice que viene de copia en copia desde un artesano de Atenas. En Roma: repisa del Aventino "junto a la sal" (146–44). En Priene: nicho del cuarto de adentro. En Delfos: cuarto bajo de ofrendas menores detrás del templo, repisa del fondo, envuelto en cuero.
-- **Saludo de la familia:** dos dedos en la frente y "buenos días, patrón" (Eumelo I, caps. 2, 6; Eumelo II, caps. 23, 26 —"buenas noches"—, 28).
-- **La tonada de la familia:** entrada de coro heredada desde Teos con "la nota de más al final" (caps. 24, 26).
-- **Alias de Dioniso:** "Eúnomo de Cirene", flautista (cap. 10; Cleopatra lo usa en el cap. 25). Para los Eumélidas y las compañías: "el tío de la compañía".
-- **Cronología de los Eumélidas confirmada en el texto:** Eumelo I tiene 40 en 196; Aristón 20 en 146; Filón 7 en 88, 40 en 55, cincuenta y tantos en 44; Eumelo II 17 en 55, 23 en 49, 40 en 32, 42 en 30, 43 al llegar a Delfos (invierno 30–29). Eumelo II no tuvo hijos.
-- **El vino del marco:** cap. 1 primer odre casi vacío; cap. 7 segundo odre ("no hay tercero"); cap. 14 queda el fondo; cap. 17 el fondo, casi nada; cap. 21 la escribana no se lo da; cap. 23 vacío, ella lo dobla en cuatro; caps. 27–28 sin vino. El dictado dura **cuarenta y una noches**; el pan es "de Corinto".
-- **Apolo sin voz ante mortales:** desde la lira (invierno 87–86). Cifras en texto: 55 años en Accio (31), 56 en Alejandría (30), "más de cuatro siglos" en 362. Entre dioses sí habla (caps. 22, 26).
-- **Personajes menores de ficción:** Cleó (c. 70), Filis (40), Damó (15), Lico (11), Nicias (cuñado de Cleó) — el rito de cinco; Mirtó, comadre de Cleó; Glicera, vinatera de Éfeso (cap. 8); la Pitia de 362, viuda, cerca de sesenta.
-
+| Día | Qué pasa | Cap. |
+|---|---|---|
+| 1 | Tecla llega, encuentra el molde y el rollo, ve a Dioniso. | 2 |
+| 1–2 | Primer testimonio: Corinto y Éfeso. Primera evasiva. | 4 |
+| 3 | Ve al hambriento del templo. Conoce a Timo. | 11 |
+| 5 | Segunda mentira, probada con el rollo. Sileno se va. | 18 |
+| 8 | Llega Marcelo, antes que el médico. | 26 |
+| 9, tarde | Encuentra la columna arrancada. | 32 |
+| 9, noche | Confesión. Llega Oribasio. El oráculo. | 33, 34 |
+| 10, amanecer | Cae Dioniso. Ella se queda con él. | 35 |
