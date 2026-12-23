@@ -14,7 +14,7 @@ Ay apuntó. Le dio las gracias. La subió al carro, mandó a Hori que la llevara
 
 Después bajó otra vez, solo, y se sentó en la caja chica, la acostada, que era su sitio.
 
-No le dio rabia. Llevaba tres días esperándola, a la rabia, como se espera un dolor de muelas que avisó, y no llegaba. Lo que le había dado en el patio fue risa. Una sola, corta, por la nariz. Le había puesto agua a un saco de serrín. Durante dos años le había puesto incienso del bueno, flores, un arpista de Ajmín con casa y comida, a lo que ella le fuera señalando con esos ojos tan bien enseñados. Le había corregido la letra a los dieciocho años y luego le había llevado las cuentas chuecas hasta los veintidós, renglón por renglón, y él, que detectaba un tejo de oro de menos en una hornada de cien, no había visto nada.
+No le dio rabia. Llevaba tres días esperándola, a la rabia, como se espera un dolor de muelas que avisó, y no llegaba. Lo que le había dado en el patio fue risa. Una sola, corta, por la nariz. Le había puesto agua a un saco de serrín. Durante tres años le había puesto incienso del bueno, flores, un arpista de Ajmín con casa y comida, a lo que ella le fuera señalando con esos ojos tan bien enseñados. Le había corregido la letra a los dieciocho años y luego le había llevado las cuentas chuecas hasta los veintidós, renglón por renglón, y él, que detectaba un tejo de oro de menos en una hornada de cien, no había visto nada.
 
 Era buena. Siempre había sido mejor que él en lo suyo. En Ur también.
 
@@ -28,13 +28,13 @@ Se levantó. Golpeó la séptima con los nudillos.
 
 Madera.
 
-Como hacía dos años, y como hacía cuarenta.
+Como hacía tres años, y como hacía cuarenta.
 
-Lo que sí tenía era otra cosa, y la traía en el cinto. Se la había quitado a un mozo de la cuadra diez días antes, sin enojo; el mozo se había puesto gris. Era un pedazo de jarra del tamaño de media mano, rayado a clavo. Ay lo había tomado por una cuenta de forraje. Le dio la vuelta a la luz y eran cuñas.
+Lo que sí tenía era otra cosa, y la traía en el cinto. Se la había quitado a un mozo de la cuadra una luna antes, sin enojo; el mozo se había puesto gris. Era un pedazo de jarra del tamaño de media mano, rayado a clavo. Ay lo había tomado por una cuenta de forraje. Le dio la vuelta a la luz y eran cuñas.
 
 Cuñas de las de ahora, de las de las cartas. Pero no decían nada en la lengua de las cartas. Tuvo que leerlas en voz alta, sílaba por sílaba, como un aprendiz, para oír que debajo había habla de Egipto, de la calle: el apodo de uno que no se nombra, una palabra de pedir, el nombre del mozo.
 
-Reconoció la mano antes de acabar. No la del mozo, que lo había copiado como copia una gallina. La que estaba detrás.
+Reconoció la mano antes de acabar. No la del mozo, que lo había copiado como copia un pato. La que estaba detrás.
 
 Preguntó con maña, que era lo suyo. Media cuadra traía uno. Las lavanderas. Los barqueros. La mujer que le llevaba el pescado a Tey lo tenía cosido en el dobladillo. Nadie sabía de dónde habían salido; se los había pasado una comadre.
 
@@ -84,7 +84,7 @@ Era lo que él mismo le había dicho a otra muchacha, casi con las mismas palabr
 
 No había subido la voz. Tenía las manos quietas en los brazos de la silla.
 
-Ay la miró. Llevaba cinco años haciéndose una pregunta delante de ella y nunca se la había hecho en voz alta: cuánto sabía. Había una cuerda cortada en la última caja, la del león. La encontró así una noche, poco antes de la recepción, y no la repuso para acordarse. Por esos días la de Mitanni, la que gritaba todo, dejó de aparecer, y a su nombre le pasaron el cincel en veinte paredes por orden de esta misma mujer. Ay había sacado la cuenta más cómoda: que su niña había visto un peligro para él y lo había quitado de en medio, callada, como se le quita una piedra del camino a un padre que ya no ve bien.
+Ay la miró. Llevaba cinco años haciéndose una pregunta delante de ella y nunca se la había hecho en voz alta: cuánto sabía. Había una cuerda cortada en la última caja, la del león. La encontró así una noche, unos meses antes de la recepción, y no la repuso para acordarse. Por esos días la de Mitanni, la que gritaba todo, dejó de aparecer, y a su nombre le pasaron el cincel en veinte paredes por orden de esta misma mujer. Ay había sacado la cuenta más cómoda: que su niña había visto un peligro para él y lo había quitado de en medio, callada, como se le quita una piedra del camino a un padre que ya no ve bien.
 
 Era una cuenta que salía entera. Ahora sabía qué clase de cuentas le salían enteras.
 
@@ -108,7 +108,7 @@ Tenía al niño. Nueve años, un pie malo, la única cabeza de varón en una cas
 
 Y tenía una sola manera de saber qué había en sus cajas, que era la misma de siempre, solo que ahora había que cobrarla.
 
-No iba a ponerle la mano encima. Lo había dicho y lo sostenía; una muchacha rota no ve derecho. Pero ella, que con su propia vida era descuidada como todos los que vuelven, llevaba dos años alzando el puño cada vez que cruzaba su portón. Había un muchacho en su cuadra que comía tres veces y que nunca había bajado una rampa. El que baja y ve, ya vio. Eso no lo escogía Ay. Lo escogía lo que hubiera abajo.
+No iba a ponerle la mano encima. Lo había dicho y lo sostenía; una muchacha rota no ve derecho. Pero ella, que con su propia vida era descuidada como todos los que vuelven, llevaba tres años alzando el puño cada vez que cruzaba su portón. Había un muchacho en su cuadra que comía tres veces y que nunca había bajado una rampa. El que baja y ve, ya vio. Eso no lo escogía Ay. Lo escogía lo que hubiera abajo.
 
 Le pesó. Lo apuntó, por no mentirse: el muchacho tenía buena mano con los potros.
 

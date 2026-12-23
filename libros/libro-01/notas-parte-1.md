@@ -6,7 +6,7 @@ Borrador 0. Escrito el 2026-12-23 sobre la escaleta TOMADA y la hoja de voz. Par
 
 | Día | Qué pasa | Cap. |
 |---|---|---|
-| 1 | Recepción; Pairy bajo la mesa. El asirio muere a medianoche | 1, 3 |
+| 1 | Recepción; Hapu bajo la mesa. El asirio muere a medianoche | 1, 3 |
 | 2 | Carrera al alba; Mahu en casa de Kelia; Senbi en los carrizos. Casa de la Correspondencia; por la tarde, Maru-Atón y el tiesto de la cuenta | 2, 3, 4 |
 | 3 | Tutmose, Meryra, Ay. Por la tarde llega el aviso del mozo de Ay. Al anochecer, la aldea, Ipu, se llevan a Hori | 5, 6 |
 | 4 | Madrugada: pesadilla y poema. Mañana: casa de Ay, el príncipe, el escalón. Mahu ve el registro de Meryra. Noche: redada en la cervecería | 7, 8 |
@@ -18,7 +18,7 @@ El número de días de la recepción no se dice en el texto; solo «el último d
 ## (a) Nombres y datos nuevos que fijé
 
 **Personajes menores (todos inventados)**
-- **Pairy**: el cantero muerto del cap. 1. Unos veinte años, de la cuadrilla de Senbi, vivía en la tercera calle de la aldea de trabajadores; su madre vive. Bebía en la cervecería de Nebamón. Dijo que de los bultos «uno pesaba como pesa alguien dormido» y que abajo los recibía alguien sin lámpara y sin hablar.
+- **Hapu**: el cantero muerto del cap. 1. Unos veinte años, de la cuadrilla de Senbi, vivía en la tercera calle de la aldea de trabajadores; su madre vive. Bebía en la cervecería de Nebamón. Dijo que de los bultos «uno pesaba como pesa alguien dormido» y que abajo los recibía alguien sin lámpara y sin hablar.
 - **Senbi**: cincuenta años, cicatriz de cincel en el antebrazo. Su cuadrilla cargó los bultos del embarcadero al templo (cuatro viajes de noche, pan doble) y es la misma que borra el nombre de Kiya en el Maru-Atón. Llevaba la cuenta en un tiesto: cuarenta rayas, la marca de Tebas, doce junto a una llama.
 - **Qen**: segundo de Senbi.
 - **Ineni**: segundo de Mahu. **Ruru**: medyay joven, corredor; vigiló la puerta de Naya.
@@ -50,7 +50,7 @@ El número de días de la recepción no se dice en el texto; solo «el último d
 - Los tres sellos de barro tienen la misma falta. Nadie ha escrito todavía el signo corregido salvo Naya (cap. 1, borrado).
 
 **Quién sabe qué al cierre del cap. 10**
-- **Naya** sabe: lo que dicen los signos y su falta; la cuenta 40/12/28; lo que Pairy contó en la aldea; que su mano escribe una lengua que no lee y que terminó un poema que su padre no se sabe; que entendió la frase de Ay; que Kiya vio a la Señora de Nínive sin fundir. No sabe lo que dijo Nebamón ni lo que Tutmose y Meryra le dijeron a Mahu. No le ha contado a nadie que ve. Ipu lo sabe.
+- **Naya** sabe: lo que dicen los signos y su falta; la cuenta 40/12/28; lo que Hapu contó en la aldea; que su mano escribe una lengua que no lee y que terminó un poema que su padre no se sabe; que entendió la frase de Ay; que Kiya vio a la Señora de Nínive sin fundir. No sabe lo que dijo Nebamón ni lo que Tutmose y Meryra le dijeron a Mahu. No le ha contado a nadie que ve. Ipu lo sabe.
 - **Mahu** sabe: todo lo anterior sobre los bultos, la teoría de Ay y su hoyo, lo de Nebamón («el que los guarda», «debajo del sol»), que el cervecero no mató a Userhat. Le dio a Ay el nombre de Naya y le pesa. No sabe nada de la tablilla de Kiya ni de la reina.
 - **Ay** sabe: que Naya lee los signos, que les encontró la falta y cuál es, y que entendió su frase.
 - **Nefertiti** sabe: que Kiya dejó escrito que algo no se fundió. Naya le ocultó que era la Señora de Nínive.
@@ -66,7 +66,7 @@ El número de días de la recepción no se dice en el texto; solo «el último d
 5. **Cap. 7.** La frase en lengua muerta es «cuidado con el escalón», dicha en un corredor oscuro; ella frena antes de que él la traduzca. No se escribe en sumerio. Añadí que Ay ya sabía el secreto de las tablillas y promete callarlo.
 6. **Cap. 8.** La redada nace de un aviso que manda Ay. A los nueve fieles los suelta; solo se lleva a Nebamón. Userhat murió antes de la redada, así que Mahu ya sabe que el cervecero no fue.
 7. **Cap. 10.** La reina destruye la tablilla. No estaba en la escaleta; le cuesta a Naya la única letra de su señora y deja a la reina como única dueña del dato. Naya miente por omisión sobre Nínive. La escena final es en la ventana del puente, con el reparto de collares.
-8. **Lo que evité.** En un primer intento Pairy había visto los dos signos en el sello de una puerta del almacén. Lo quité porque obligaba a Mahu a ir a mirar esa puerta y adelantaba el final.
+8. **Lo que evité.** En un primer intento Hapu había visto los dos signos en el sello de una puerta del almacén. Lo quité porque obligaba a Mahu a ir a mirar esa puerta y adelantaba el final.
 
 ## (c) Anclas por cotejar
 

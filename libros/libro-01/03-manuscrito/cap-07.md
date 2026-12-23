@@ -96,7 +96,7 @@ Kelia tenía el cuenco a medio camino de la boca.
 
 —Señor —dijo su padre, y no pudo seguir.
 
-Naya miraba a aquel hombre y sentía que se le deshacía un nudo que llevaba dos años apretado debajo de las costillas. Era el miedo de cada mañana: el de entrar a la Casa detrás de su padre contando los pasos. Alguien grande lo había sabido todo ese tiempo y no había pasado nada.
+Naya miraba a aquel hombre y sentía que se le deshacía un nudo que llevaba dos años apretado debajo de las costillas. Era el miedo de cada mañana: el de entrar a la Casa contando los pasos. Alguien grande lo había sabido todo ese tiempo y no había pasado nada.
 
 —Ahora el favor.
 

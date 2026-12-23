@@ -14,7 +14,7 @@ La muchacha subió detrás, del brazo del mozo. Tuvo que pararse dos veces en la
 
 Con su dueña.
 
-Se quedó con esas tres palabras en la boca un buen rato después de que crujiera la tapa. Así que vivía. La de Mitanni, la que gritaba todo, la de la cuerda cortada. Cinco años a un tiro de piedra de su casa, regando quién sabe qué. Y él, que mandaba mozos a todas las cervecerías, se había contado un cuento: que su niña había visto un peligro para el viejo y lo había quitado del camino sin decir nada, por cariño.
+Se quedó con esas tres palabras en la boca un buen rato después de que crujiera la tapa. Así que vivía. La de Mitanni, la que gritaba todo, la de la cuerda cortada. Cinco años dentro de las mismas estelas, regando quién sabe qué. Y él, que mandaba mozos a todas las cervecerías, se había contado un cuento: que su niña había visto un peligro para el viejo y lo había quitado del camino sin decir nada, por cariño.
 
 Por cariño había sido. Eso era lo que más le costaba tragar. Lo quería, y le había guardado un testigo cinco años, igual que él quería a un potro y le guardaba el freno.
 
@@ -114,7 +114,7 @@ Le dolió. Lo apuntó, con lo del potro y lo de la muchacha, en la tabla de lo q
 
 Subió la rampa agarrado al muro. Tuvo que pararse dos veces.
 
-Manejó él. Hacía años que no llevaba las riendas, y los castaños de repuesto lo notaron; quisieron irse de lado. Los enderezó hablándoles. Tenía que estar en palacio antes que el visir, de pie, con la cabeza rapada, a la derecha de la cama.
+Manejó él. Hacía años que no llevaba las riendas, y los castaños de repuesto lo notaron; quisieron irse de lado. Los enderezó hablándoles. Tenía que estar en palacio antes que el visir, de pie, con la cabeza sin rapar, a la derecha de la cama.
 
 El Camino Real estaba vacío. La gente se había bajado de las azoteas. En el templo chico las puertas seguían abiertas de par en par y no las cuidaba nadie.
 

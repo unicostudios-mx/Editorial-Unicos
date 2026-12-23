@@ -72,7 +72,7 @@ No embarrada. Sellada. Alguien le había metido entre los labios una pella de ar
 
 Naya no gritó. Luego pensaría mucho en eso. Pensaría que una muchacha normal habría gritado, y que ella, en cambio, se inclinó para leer.
 
-Porque aquello era escritura. No de la de Egipto, con sus pájaros y sus hombrecitos; de la otra, la suya, la de su padre: cuñas. Dos signos, uno junto al otro. Los conocía. Cualquier aprendiz de primer año los conocía, eran de los primeros que se copiaban. Pero estaban hechos de un modo raro, con demasiadas cuñas, cuñas donde ya nadie las ponía, como una palabra dicha con todas sus letras por alguien muy viejo.
+Porque aquello era escritura. No de la de Egipto, con sus pájaros y sus hombrecitos; de la otra, la suya, la de su padre: cuñas. Dos signos, uno junto al otro. Los conocía. Cualquier aprendiz de primer año los conocía, eran de los primeros que se copiaban. Pero estaban hechos de un modo raro, con demasiadas cuñas, cuñas donde ya nadie las ponía, como una palabra dicha con todas sus sílabas por alguien muy viejo.
 
 Y uno de los dos estaba mal.
 

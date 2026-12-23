@@ -2,7 +2,7 @@
 
 El grito salió del palacio cuando acababan de encender las lámparas.
 
-Mahu lo conocía. Lo había oído bajar por el Camino Real hacía cuatro años, por una princesa, de azotea en azotea. Esta vez no bajó. Se quedó arriba, sobre los techos del palacio, un rato largo, y la ciudad no lo recogió. Ni una voz. Ni una mujer en un umbral. Solo los perros, que no saben de quién se trata.
+Mahu lo conocía. Lo había oído bajar por el Camino Real hacía más de tres años, por una princesa, de azotea en azotea. Esta vez no bajó. Se quedó arriba, sobre los techos del palacio, un rato largo, y la ciudad no lo recogió. Ni una voz. Ni una mujer en un umbral. Solo los perros, que no saben de quién se trata.
 
 Contó las azoteas que alcanzaba a ver desde la puerta del puesto. En todas había gente de pie, callada, mirando hacia el norte.
 
@@ -72,7 +72,7 @@ Mahu alzó el bastón hasta que el puño de bronce agarró la luz de la lumbre.
 
 —¿Tú ves esta noche a alguien más dando órdenes?
 
-El escriba miró el bronce. Miró a los trece que venían detrás. Miró a sus veinte, que tenían varas de fresno y llevaban cinco años pegándoles a niños.
+El escriba miró el bronce. Miró a los doce que venían detrás. Miró a sus veinte, que tenían varas de acacia y llevaban cinco años pegándoles a niños.
 
 —Tengo que apuntarlos al salir —dijo—. Si no, mañana me preguntan.
 
@@ -166,7 +166,7 @@ Najt no contestó. No era hombre de contestar.
 
 Dio el paso.
 
-Fue rápido, como había dicho su amo que se ocupaba siempre. Mahu vio venir el hombro y no la mano. Pudo haberse echado atrás. Detrás de él, a diez pasos, estaba la tabla de la última barca, y en la tabla un niño de cinco años al que subían dormido.
+Fue rápido. Mahu vio venir el hombro y no la mano. Pudo haberse echado atrás. Detrás de él, a diez pasos, estaba la tabla de la última barca, y en la tabla un niño de cinco años al que subían dormido.
 
 No se echó atrás. Giró.
 
@@ -196,7 +196,7 @@ Vino la partera, con su balanceo, sin apurarse. Se hincó junto a él con un que
 
 —Ya sé que la tienes. Aprieta, te digo.
 
-Apretó. La última barca soltó la tabla. Del otro lado seguían las lumbres. En toda la orilla no quedaba de pie ningún muchacho; quedaban trece hombres con bastón, que lo miraban, y uno tendido al que el agua le mecía el brazo.
+Apretó. La última barca soltó la tabla. Del otro lado seguían las lumbres. En toda la orilla no quedaba de pie ningún muchacho; quedaban doce hombres con bastón, que lo miraban, y uno tendido al que el agua le mecía el brazo.
 
 Mahu se arrimó el bastón con la mano libre. El puño estaba mojado. Tenía pegado un mechón de pelo.
 

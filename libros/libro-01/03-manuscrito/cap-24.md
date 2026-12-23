@@ -52,7 +52,7 @@ Kiya soltó el marco. Cruzó el jardín como cruza una persona que lleva mucho s
 
 —Estás en los huesos. ¿Quién te da de comer? ¿Por qué tienes esa nariz? ¿Qué es esa tos? —Y sin esperar—: Tu padre. ¿Tu padre sigue haciendo chistes?
 
-—Mi padre está en la arena de los extranjeros. Hace dos crecidas.
+—Mi padre está en la arena de los extranjeros. Hace tres crecidas.
 
 Las manos de su señora se le quedaron quietas en los pómulos, en el mismo sitio donde se le habían quedado las de él.
 
@@ -150,7 +150,7 @@ Lo dijo así, sin más, y esperó. La reina miró el pedazo de barro un rato lar
 
 —Yo tampoco.
 
-—Usted cuenta —dijo Naya—. Él también. Pero él lleva dos años contando lo que yo le digo.
+—Usted cuenta —dijo Naya—. Él también. Pero él lleva tres años contando lo que yo le digo.
 
 A la reina se le movió algo que no llegó a sonrisa. Se echó hacia atrás.
 
@@ -158,7 +158,7 @@ A la reina se le movió algo que no llegó a sonrisa. Se echó hacia atrás.
 
 Naya lo traía pensado desde la barca.
 
-—Tres cosas. Que mi señora vuelva a su tierra. Con la del león, en su caja, entera; esa no se hace chica y lleva catorce cosechas esperando.
+—Tres cosas. Que mi señora vuelva a su tierra. Con la del león, en su caja, entera; esa no se hace chica y lleva diecisiete cosechas esperando.
 
 —Cuando él no esté. Antes sería matarlo a él de un disgusto y a ella de un cuchillo. ¿Qué más?
 

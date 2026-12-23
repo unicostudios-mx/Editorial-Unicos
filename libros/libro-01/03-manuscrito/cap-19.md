@@ -156,7 +156,7 @@ Naya subió los seis escalones a tientas.
 
 No durmió. Al amanecer, Meryt entró en la cocina con los ojos como dos higos. Venía del norte.
 
-—Pasó el noveno y no se levanta —dijo—. Se le bajó al pecho. Ya no tose: hace un ruido. Y tiene el puño abierto, Naya. El tiesto se le cae y no lo busca.
+—Pasó el noveno hace una luna y no se levanta —dijo—. Se le bajó al pecho. Ya no tose: hace un ruido. Y tiene el puño abierto, Naya. El tiesto se le cae y no lo busca.
 
 Ipu dejó lo que hacía. Nebamón dejó de moler.
 
@@ -190,7 +190,7 @@ Meryt tardó cuatro días en volver. Entró gritando desde la calle.
 
 Naya salió al umbral porque no cabía de pie en la cocina con lo que sentía. Las calenturas se quitan. Pentu lo decía: el que pasa el noveno, casi siempre. Podía ser eso. Se miró la mano derecha y no supo.
 
-Esa tarde vino la madre de Pairy, que vivía en la tercera calle. No pidió nada. Se quedó en la puerta, con las manos en el delantal, hasta que Ipu le preguntó qué se le ofrecía.
+Esa tarde vino la madre de Hapu, que vivía en la tercera calle. No pidió nada. Se quedó en la puerta, con las manos en el delantal, hasta que Ipu le preguntó qué se le ofrecía.
 
 —Uno de esos —dijo la mujer—. Para la del parto. Antes yo tenía una en la repisa.
 

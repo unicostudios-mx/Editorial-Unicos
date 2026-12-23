@@ -14,7 +14,7 @@ Esa mañana contaba otra cosa.
 
 Dos muertos en un día. El asirio se había acabado a medianoche; el médico del rey, Pentu, le había mandado el aviso con un criado, y el aviso decía que no hubo modo de que volviera a sudar. Ese no era suyo. De un enviado que se muere al sol responden los que escriben cartas. El otro sí era suyo.
 
-Se llamaba Pairy. Cantero, veinte años o poco más, de una cuadrilla de las que andaban quitando nombres de las piedras. El capataz, un tal Senbi, lo había reconocido por la tarde sin acercarse mucho. Buen trabajador. Sin pleitos. Sin deudas que él supiera. Senbi había jurado por el padre del rey que no tenía idea de qué hacía su hombre debajo de una mesa del templo, y mientras juraba no había dejado de mirar el trapo donde Mahu guardaba el barro.
+Se llamaba Hapu. Cantero, veinte años o poco más, de una cuadrilla de las que andaban quitando nombres de las piedras. El capataz, un tal Senbi, lo había reconocido por la tarde sin acercarse mucho. Buen trabajador. Sin pleitos. Sin deudas que él supiera. Senbi había jurado por el padre del rey que no tenía idea de qué hacía su hombre debajo de una mesa del templo, y mientras juraba no había dejado de mirar el trapo donde Mahu guardaba el barro.
 
 Mahu sabía reconocer a un hombre con miedo. Lo que no sabía todavía era de qué.
 
@@ -22,7 +22,7 @@ El cuerpo decía poco. Ni un golpe en la cabeza, ni una cuerda en el cuello. Las
 
 Y luego estaba el barro.
 
-Se lo había enseñado a tres escribas antes de que se pusiera el sol. Uno del visir, uno del granero, uno del propio templo. Los tres lo habían mirado igual que mira un burro una escalera. El del visir fue el único que dijo algo útil: que aquello no eran letras de Egipto sino rayas de extranjeros, de las que se hacen con una caña en el lodo, y que en toda la ciudad solo había una casa donde se leyeran.
+Se lo había enseñado a tres escribas antes de que se pusiera el sol. Uno del visir, uno del granero, uno del propio templo. Los tres lo habían mirado igual que mira un burro una escalera. El del visir fue el único que dijo algo útil: que aquello no eran signos de Egipto sino rayas de extranjeros, de las que se hacen con una caña en el lodo, y que en toda la ciudad solo había una casa donde se leyeran.
 
 La Casa de la Correspondencia. La casa del chambelán Tutu.
 

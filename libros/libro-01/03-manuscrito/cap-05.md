@@ -108,7 +108,7 @@ Mahu tardó en contestar. No sabía que alguien lo mirara correr.
 
 —Haces bien. Yo dejé de montar tres meses, por una rodilla, y cuando volví los caballos ya querían más a mi cochero. —Sonrió con toda la cara—. A ver. Cuéntenme. Primero tú, Meryra, que estás en tu casa.
 
-Meryra contó. Luego contó Mahu, y Ay lo dejó llegar hasta el final sin interrumpirlo ni una vez, con los ojos puestos en él, asintiendo en los sitios donde había que asentir. Preguntó cómo se llamaban los muertos. Repitió los nombres: Pairy, Senbi. Preguntó si el cantero tenía mujer. Mahu no lo sabía, y le dio vergüenza no saberlo.
+Meryra contó. Luego contó Mahu, y Ay lo dejó llegar hasta el final sin interrumpirlo ni una vez, con los ojos puestos en él, asintiendo en los sitios donde había que asentir. Preguntó cómo se llamaban los muertos. Repitió los nombres: Hapu, Senbi. Preguntó si el cantero tenía mujer. Mahu no lo sabía, y le dio vergüenza no saberlo.
 
 —Bueno —dijo Ay—. Los dos tienen razón, que es lo peor que puede pasar. Meryra no puede abrir sin una palabra de arriba y tú no puedes dejar de preguntar. Hagamos esto. Tú, Meryra, le enseñas mañana al jefe el registro de entradas de ese almacén; el registro, no la puerta. Yo le hablo al visir hoy mismo para que no parezca que nadie esconde nada. Y cuando se vaya el último extranjero pedimos la palabra del rey como se debe, y se abre con luz y con testigos. ¿Pueden vivir con eso unos días?
 
@@ -134,7 +134,7 @@ Mahu no dijo nada.
 
 Mahu lo sabía. Lo había pagado una vez.
 
-—Les abren la boca. Con un hierro. Para que allá puedan comer y hablar.
+—Les abren la boca. Con una azuela. Para que allá puedan comer y hablar.
 
 —Para que puedan hablar —repitió Ay con suavidad—. Y a estos dos se la cerraron.
 

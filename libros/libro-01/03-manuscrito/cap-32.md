@@ -98,7 +98,7 @@ Se le fue la cara de rey.
 
 Alguien, detrás, le tocó el codo. El muchacho se enderezó.
 
-Era el que iba en el carro de atrás. Manejaba él mismo, dos castaños que brillaban como muebles. Sesenta y cinco años. Rapado, con las manos de escriba en las riendas. No llevaba el abanico: ya había quien lo llevara por él.
+Era el que iba en el carro de atrás. Manejaba él mismo, dos castaños que brillaban como muebles. Sesenta y seis años. Rapado, con las manos de escriba en las riendas. No llevaba el abanico: ya había quien lo llevara por él.
 
 Detrás de su carro venían otros, de carga, cubiertos con lienzo, tirados por bueyes. Iban despacio, con cuidado en los baches. Naya los contó sin querer. Bajo cada lienzo, un bulto del alto de una persona de pie.
 

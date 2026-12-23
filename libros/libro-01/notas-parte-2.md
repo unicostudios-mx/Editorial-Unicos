@@ -29,7 +29,7 @@ Todo ocurre cerca de un año después de la recepción (año 13 y paso al 14). D
 - De sus vidas intermedias no se dice nada. Solo: «Ni en Ur, ni después» vio a ningún dios.
 - No inventó la fe del rey: le «ayudó con la cuenta». Calcula que la herejía dura lo que el rey: cinco a diez años.
 - Najt: lo sacó de un pleito de sangre en Ajmín hace veinte años. No sabe escribir; Ay le enseñó a trazar los dos signos de memoria, sin decirle qué eran. Tiene un hombre en la casa vecina a la de Kelia. Es quien lleva cada luna el saco de grano (nudo doble de las cuadras de la casa del sur), y Kelia le conocía los pasos.
-- A la madre de Pairy le llega grano cada luna «de parte de nadie».
+- A la madre de Hapu le llega grano cada luna «de parte de nadie».
 - Tey: pies hinchados, sirve ella misma. Intuye que Ay quiere a Naya «para algo» y no pregunta. No sabe nada; llora de verdad a Kelia.
 - Tutankatón: seis años cumplidos; bastoncito de ébano para el pie malo; ya escribe «caballo» (con patas de más). Ay lo dejó junto a la pila del templo pequeño; el rey lo cargó. Nefertiti vio la maniobra y «tomó nota».
 

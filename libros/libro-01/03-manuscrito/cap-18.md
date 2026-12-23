@@ -48,7 +48,7 @@ Se lo dijo. Esa misma noche le dictó a un escriba del puesto tres renglones par
 
 Durmió mal. Antes del alba fue a formar a sus hombres a la rampa, que seguía cerrada, y después, en lugar de volver al puesto, torció hacia el Gran Templo.
 
-Había estado contando en la estera, de noche. Pairy cargaba. Senbi apuntaba lo que se cargaba. Userhat firmaba lo que se apuntaba. Tres escalones, y él se había detenido siempre en el tercero como si la escalera se acabara ahí.
+Había estado contando en la estera, de noche. Hapu cargaba. Senbi apuntaba lo que se cargaba. Userhat firmaba lo que se apuntaba. Tres escalones, y él se había detenido siempre en el tercero como si la escalera se acabara ahí.
 
 Meryra lo recibió en el patio de los almacenes. Había enflaquecido. Dos de los hombres que le cargaban las llaves estaban en el desierto, y llevaba el manojo él mismo, agarrado con la mano.
 
@@ -78,7 +78,7 @@ La respuesta del visir estaba en el puesto cuando volvió. La traía el mismo es
 
 —Tiene gente.
 
-—Tiene nueve viejas y un panadero. Los conté.
+—Tiene nueve: unas viejas y un panadero. Los conté.
 
 —Entonces entrégalos también, si quieres ser exacto. —El escriba ya se iba—. La orden trae el sello del visir. No me discutas a mí.
 
@@ -94,7 +94,7 @@ Salieron a la azotea para no hablar delante de él.
 
 —Dime lo del nombre.
 
-Se lo dijo. Hablaba bajo, con pausas para la tos, y ordenado, como lee uno una tablilla que ya copió muchas veces. Que los dos signos no eran rey y cielo. Que en una lengua que ya nadie hablaba se leían juntos, y que juntos eran un hombre que tomó una ciudad del este hacía novecientos años. Que ese hombre estaba en un poema viejo, de los que se aprenden en las escuelas de su oficio, y que su padre se lo había dicho entero esa mañana, por primera vez.
+Se lo dijo. Hablaba bajo, con pausas para la tos, y ordenado, como lee uno una tablilla que ya copió muchas veces. Que los dos signos no eran rey y cielo. Que en una lengua que ya nadie hablaba se leían juntos, y que juntos eran un hombre que tomó una ciudad del este hacía novecientos años. Que ese hombre estaba en un poema viejo, de los que se aprenden en las escuelas de su oficio, y que su padre se lo había dicho entero la víspera, por primera vez.
 
 —¿Y un muerto de hace novecientos años anda sellando bocas?
 
@@ -132,7 +132,7 @@ Mahu no contestó.
 
 —Yo tengo a un viejo que mañana va a pagar por esto. —Se puso de pie. Le tronó la rodilla—. Atranca. Ruru se queda en tu puerta.
 
-Mandó a Ineni a dormir a su casa. Ineni lo miró un momento más de lo debido, por primera vez en doce años, y se fue sin preguntar.
+Mandó a Ineni a dormir a su casa. Ineni lo miró un momento más de lo debido, por primera vez en ocho años, y se fue sin preguntar.
 
 Abrió la reja él mismo.
 

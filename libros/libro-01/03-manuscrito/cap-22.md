@@ -8,7 +8,7 @@ Estaban más allá de las tumbas de los grandes, donde el farallón se abre en u
 
 Los más viejos tenían las piedras hundidas y arena encima. Los nuevos se conocían por el color.
 
-Había venido solo, a la hora en que la ciudad duerme el calor. Nadie se lo había mandado. Hacía dos años que nadie le mandaba casi nada: el visir le había gritado media mañana por un cervecero que se le fue de entre las manos, le había quitado la mitad del grano de un año, y después lo había dejado en su puesto, porque no había otro que quisiera correr. Mahu corría. Formaba a sus quince antes del alba, contaba esquinas, entregaba ladrones de gallinas. Había aprendido a pasar por delante de la última nave de la segunda hilera sin torcer la cabeza.
+Había venido solo, a la hora en que la ciudad duerme el calor. Nadie se lo había mandado. Hacía tres años que nadie le mandaba casi nada: el visir le había gritado media mañana por un cervecero que se le fue de entre las manos, le había quitado la mitad del grano de un año, y después lo había dejado en su puesto, porque no había otro que quisiera correr. Mahu corría. Formaba a sus quince antes del alba, contaba esquinas, entregaba ladrones de patos. Había aprendido a pasar por delante de la última nave de la segunda hilera sin torcer la cabeza.
 
 No había olvidado nada. Lo tenía apuntado aparte, todo, y el aparte ya le ocupaba más que lo demás.
 
@@ -28,7 +28,7 @@ La estera se había abierto por una orilla. Asomaba un brazo delgado, con el pol
 
 —Así los echamos —dijo el otro guardia, que no había hablado—. No hay modo de abrírselo sin romperles los dedos. Casi todos traen.
 
-Mahu se agachó. No tocó. En el canto del tiesto había rayas, hechas con un clavo, de las que él había visto una vez en un trapo durante cinco días seguidos y luego en la boca de un ciego. Estas no decían lo mismo. No sabía qué decían. Sabía de qué mano habían salido las primeras, y sabía que hacía dos años que las veía en los puños de las lavanderas, de los aguadores, de la mitad de sus propios hombres, y que no había detenido a nadie.
+Mahu se agachó. No tocó. En el canto del tiesto había rayas, hechas con un clavo, de las que él había visto una vez en un trapo durante cinco días seguidos y luego en la boca de un ciego. Estas no decían lo mismo. No sabía qué decían. Sabía de qué mano habían salido las primeras, y sabía que hacía tres años que las veía en los puños de las lavanderas, de los aguadores, de la mitad de sus propios hombres, y que no había detenido a nadie.
 
 Eso también estaba en el aparte.
 
@@ -44,11 +44,11 @@ No le hablaba. No sabía hablarle a eso. La ponía de pie, la miraba un rato, y 
 
 Mil cuatrocientos doce.
 
-Había contado de abajo para arriba, como le reprochó el viejo. El que carga, el que apunta, el que firma, el del abanico. Y ahí se había quedado otra vez mirando el techo, dos años. Pero encima del abanico había alguien. Uno solo. Un hombre que no guardaba ni vendía ni tenía contado nada, que creía, y que si supiera lo que había en esa hondonada no lo iba a aguantar. Mahu lo había visto llorar a una hija delante de un altar. Un hombre así no deja a mil cuatrocientos bajo cinco piedras.
+Había contado de abajo para arriba, como le reprochó el viejo. El que carga, el que apunta, el que firma, el del abanico. Y ahí se había quedado otra vez mirando el techo, tres años. Pero encima del abanico había alguien. Uno solo. Un hombre que no guardaba ni vendía ni tenía contado nada, que creía, y que si supiera lo que había en esa hondonada no lo iba a aguantar. Mahu lo había visto llorar a una hija delante de un altar. Un hombre así no deja a mil cuatrocientos bajo cinco piedras.
 
 Era cosa de que lo supiera. Nadie se lo había dicho porque nadie le decía nada.
 
-Lo pensó hasta que cantó el primer gallo.
+Lo pensó hasta que cantó el primer pájaro.
 
 El rey salió del palacio del norte con dos servidores que lo traían de los codos. Lo subieron al carro. Ya no tomaba las riendas: las llevaba un muchacho de las cuadras, de rodillas en el piso para no estorbarle la vista, y los caballos iban al paso. La carrera se había vuelto una caminata larga. A Mahu ya no le dolía el costado; le dolía no correr.
 
@@ -68,7 +68,7 @@ El rey tardó. Bajó la cara despacio, como quien vuelve de lejos, y lo buscó. 
 
 Sabía su nombre. Mahu no había pensado en eso y por poco se le va lo que traía.
 
-—Señor, en el norte. Detrás del farallón, donde no se ve. Los muchachos que sacan la piedra de tu casa. Los conté ayer. —Lo llevaba ordenado desde el gallo, de corrido—. Mil cuatrocientos doce, señor. En hoyos. Y siguen. Uno de doce años, ayer, con el canasto.
+—Señor, en el norte. Detrás del farallón, donde no se ve. Los muchachos que sacan la piedra de su casa. Los conté ayer. —Lo llevaba ordenado desde el primer pájaro, de corrido—. Mil cuatrocientos doce, señor. En hoyos. Y siguen. Uno de doce años, ayer, con el canasto.
 
 El rey lo escuchaba. Eso fue lo que lo engañó: que lo escuchaba, con toda la cara, con una atención que Mahu no le había visto ponerle a nadie.
 
@@ -128,7 +128,7 @@ Mahu se tocó la bolsa. No la abrió. No había ido a eso y no quería que parec
 
 —¿Cuántas barcas juntas, si las pides tú?
 
-Ipu dejó de secarse las manos. En el cuarto de atrás se había detenido un ruido de mortero. Por el hueco de la puerta de la cocina asomó un momento la hija del intérprete, flaca, con un trapo en el puño, y detrás de ella un cráneo rapado que Mahu había buscado dos años con mucho empeño donde no estaba.
+Ipu dejó de secarse las manos. En el cuarto de atrás se había detenido un ruido de mortero. Por el hueco de la puerta de la cocina asomó un momento la hija del intérprete, flaca, con un trapo en el puño, y detrás de ella un cráneo rapado que Mahu había buscado tres años con mucho empeño donde no estaba.
 
 No miró al viejo. El viejo tampoco se escondió.
 
@@ -148,6 +148,6 @@ Ella entendió antes de que él acabara. Se le movió en la cara ancha lo mismo 
 
 —¿Para cuándo?
 
-Mahu miró la calle. En la puerta de la aldea, Ruru se rascaba una pierna. Más allá estaba la ciudad, con sus guardias del trabajo y su visir y un hombre de sesenta y tres años que mandaba mozos de cuadra a todas las cervecerías.
+Mahu miró la calle. En la puerta de la aldea, Ruru se rascaba una pierna. Más allá estaba la ciudad, con sus guardias del trabajo y su visir y un hombre de sesenta y cuatro años que mandaba mozos de cuadra a todas las cervecerías.
 
 —No sé —dijo—. Me falta una noche en que nadie mire.

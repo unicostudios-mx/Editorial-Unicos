@@ -1,6 +1,6 @@
 # PARTE III — El año diecisiete
 
-# 21. Dos años
+# 21. Tres años
 
 A la segunda crecida después de su padre, Naya dejó de contar los tiestos.
 
@@ -16,7 +16,7 @@ No lo corrigió. Le costó toda la calle.
 
 —Dame otro apodo —dijo esa noche, alisando un tiesto contra la rodilla.
 
-Nebamón molía. Seguía siendo el primo sordo de la partera, y con dos años de cocina se le habían puesto las manos verdes.
+Nebamón molía. Seguía siendo el primo sordo de la partera, y con tres años de cocina se le habían puesto las manos verdes.
 
 —¿Para cuál?
 
@@ -48,7 +48,7 @@ En el borde de la jarrita, la Grande abrió un ojo. Había engordado. No como an
 
 Hizo doce más. Se durmió sentada.
 
-Antes del alba fue al templo pequeño con un cesto de pan en la cabeza. Iba una mañana de cada cuatro o cinco, cuando el pecho la dejaba. Los medyay de la puerta ya no la miraban, o la miraba uno solo, que la contaba y volvía la cara.
+Diez días después, antes del alba, fue al templo pequeño con un cesto de pan en la cabeza. Iba una mañana de cada cuatro o cinco, cuando el pecho la dejaba. Los medyay de la puerta ya no la miraban, o la miraba uno solo, que la contaba y volvía la cara.
 
 El rey había vuelto al carro. Llegaba todavía, cada amanecer; lo subían al altar dos servidores, de los codos, y cantaba con una voz que se había quedado en el hilo.
 
@@ -98,7 +98,7 @@ La clase era por la tarde. El príncipe ya no escribía «caballo». Había cump
 
 El niño lo pensó. Dijo que entonces le mandara las dos cosas. Naya se rio, y la risa se le fue en tos, y tuvo que volver la cara hacia el jardín con el trapo en la boca. Cuando se enderezó, el niño le estaba ofreciendo su cuenco de agua con las dos manos, muy serio. Había crecido viendo toser a su padre.
 
-Hori trajo el carro al patio. Tenía quince años y la voz hecha. Le habían salido espaldas de mozo y unas manos que los castaños obedecían sin que las alzara; comía tres veces, dormía junto a la cuadra, y cada vez que ella cruzaba el portón levantaba el puño cerrado, con las muelas de fuera. Naya le contestaba igual. Se lo debía a Ay. Eso seguía siendo lo peor, después de dos años: la lista de lo que le debía.
+Hori trajo el carro al patio. Tenía dieciséis años y la voz hecha. Le habían salido espaldas de mozo y unas manos que los castaños obedecían sin que las alzara; comía tres veces, dormía junto a la cuadra, y cada vez que ella cruzaba el portón levantaba el puño cerrado, con las muelas de fuera. Naya le contestaba igual. Se lo debía a Ay. Eso seguía siendo lo peor, después de tres años: la lista de lo que le debía.
 
 —Hoy bajamos —dijo Ay, acomodándose en el carro con su quejido—. Llevo una luna sin hacer cuentas.
 
@@ -116,7 +116,7 @@ Llevaba la tablilla de cuentas en la rodilla y la caña detrás de la oreja. En 
 
 Naya miró.
 
-Hacía dos años, ahí había un alto de espaldas, color de polvo, quieto como un perro sin dueño. La luna pasada había vuelto el pico hacia la rampa. Esta vez, encima de la caja no había más que el hueco: tibio todavía, como una estera de la que alguien acaba de levantarse.
+Hacía tres años, ahí había un alto de espaldas, color de polvo, quieto como un perro sin dueño. La luna pasada había vuelto el pico hacia la rampa. Esta vez, encima de la caja no había más que el hueco: tibio todavía, como una estera de la que alguien acaba de levantarse.
 
 Meryt había ido al norte hacía nueve días. Los muchachos de la piedra copiaban rápido.
 

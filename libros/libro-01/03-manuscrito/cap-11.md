@@ -46,7 +46,7 @@ Ella sí veía. Se lo había notado entonces: cuando hablaba con el del cuarto d
 
 Vendó él mismo. Las manos ocupadas le ordenaban la cabeza.
 
-El muchacho que hoy era rey ya venía enamorado de la luz cuando Ay lo conoció. Eso no lo inventó nadie. Lo único que Ay hizo, a lo largo de muchos años y sin levantar la voz, fue ayudarle con la cuenta: si tu padre es el único, y tú su único hijo, ¿quién más hace falta en medio? El rey sacó el resto solo. Cerró las casas, mandó picar los nombres, se trajo la corte al desierto. Ay no habría ido tan lejos. Pero uno no escoge el río; escoge dónde pone la noria.
+El muchacho que hoy era rey ya venía enamorado de la luz cuando Ay lo conoció. Eso no lo inventó nadie. Lo único que Ay hizo, a lo largo de muchos años y sin levantar la voz, fue ayudarle con la cuenta: si tu padre es el único, y tú su único hijo, ¿quién más hace falta en medio? El rey sacó el resto solo. Cerró las casas, mandó picar los nombres, se trajo la corte al desierto. Ay no habría ido tan lejos. Pero uno no escoge el río; escoge dónde pone el cigoñal.
 
 Y aquello no iba a durar. Duraría lo que el rey, y el rey comía poco, dormía menos y tenía los huesos de un pájaro. Diez años. Cinco. Después un país entero iba a despertarse con sed de sus dioses, y el que los tuviera en la mano y pudiera devolverlos a sus casas, limpios y enteros, uno por uno, pondría el precio.
 

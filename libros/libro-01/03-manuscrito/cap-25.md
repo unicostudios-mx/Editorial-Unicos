@@ -124,7 +124,7 @@ Era la primera vez que le alzaba la voz. No tronó; no le alcanzaba. Sonó como 
 
 —No sé adónde.
 
-Ella había dado dos pasos hacia el altar sin pensarlo. Estaba en mitad del primer patio, con la sangre goteándole de la barbilla al vestido, y los flacos del suelo se apartaban a su paso sin mirarla. No sabía qué iba a hacer cuando llegara. No se le puede poner la mano a algo así. Había pasado dos años enseñando a media ciudad a llamar a los suyos por el apodo de la abuela, y delante de este no tenía ninguno. Nadie le había puesto apodo. Le habían puesto himnos.
+Ella había dado dos pasos hacia el altar sin pensarlo. Estaba en mitad del primer patio, con la sangre goteándole de la barbilla al vestido, y los flacos del suelo se apartaban a su paso sin mirarla. No sabía qué iba a hacer cuando llegara. No se le puede poner la mano a algo así. Había pasado tres años enseñando a media ciudad a llamar a los suyos por el apodo de la abuela, y delante de este no tenía ninguno. Nadie le había puesto apodo. Le habían puesto himnos.
 
 —Haz algo —dijo él.
 
@@ -150,7 +150,7 @@ Ella se quedó de rodillas, con el clavo en el aire. Tosió. Le vino larga, de l
 
 No era él. Venía de atrás, de la puerta, y eran pasos de alguien grande que corre con sandalias flojas.
 
-Meryt cruzó el primer patio sin ver a los flacos, sin ver el altar, pasando por en medio de todo. Traía el pelo suelto y un lado de la cara hinchado, del color de una ciruela. Mahu venía detrás, con el bastón en la mano; la había dejado entrar o no había podido detenerla.
+Meryt cruzó el primer patio sin ver a los flacos, sin ver el altar, pasando por en medio de todo. Traía el pelo suelto y un lado de la cara hinchado, del color de un higo. Mahu venía detrás, con el bastón en la mano; la había dejado entrar o no había podido detenerla.
 
 —Naya. —La agarró de los hombros y la levantó del suelo como un bulto de ropa—. Fui a la casa del sur. Antes del sol, por la barda de las cuadras, porque en el portón ya no. Su estera está fría. Sus sandalias están ahí. El potro está sin cepillar.
 

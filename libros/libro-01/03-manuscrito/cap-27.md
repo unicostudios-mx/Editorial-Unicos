@@ -16,7 +16,7 @@ Ahora cruzaba los sacos a oscuras, contando los pasos. La tapa de tablas estaba 
 
 Bajó la rampa agarrada al muro. Le faltaba el aire desde la mitad.
 
-Estaban encendidas todas las lámparas. La bóveda se veía entera por primera vez, de punta a punta, con sus dos hileras de cajas derechas como gente formada. El arpista no estaba. Ay sí: en su sitio, sobre la caja chica, con los codos en las rodillas. Se había rapado la cabeza para el duelo que empezaba.
+Estaban encendidas todas las lámparas. La bóveda se veía entera por primera vez, de punta a punta, con sus dos hileras de cajas derechas como gente formada. El arpista no estaba. Ay sí: en su sitio, sobre la caja chica, con los codos en las rodillas. Tenía otra vez la pelusa gris en la cabeza, para el duelo que empezaba.
 
 Y sentado en el suelo, contra la primera caja, con un plato de dátiles entre las piernas, estaba Hori.
 
@@ -36,11 +36,11 @@ No se sentó.
 
 Él sacó algo del cinto y lo puso sobre la caja, a su lado. Era un tiesto del tamaño de media mano.
 
-—Se lo quité a un mozo. Tardé en leerlo, porque buscaba la lengua de las cartas y era la de la calle. Tu letra; copiada por una gallina, pero tu letra. —No había enojo—. Luego mandé hacer una caja. Cedro nuevo, serrín hasta arriba. Le inventé un primo. Tú la miraste y dijiste «habitada, que le pongan agua». Le puse agua a un saco de serrín, muchacha. Me reí tres días.
+—Se lo quité a un mozo. Tardé en leerlo, porque buscaba la lengua de las cartas y era la de la calle. Tu letra; copiada por un pato, pero tu letra. —No había enojo—. Luego mandé hacer una caja. Cedro nuevo, serrín hasta arriba. Le inventé un primo. Tú la miraste y dijiste «habitada, que le pongan agua». Le puse agua a un saco de serrín, muchacha. Me reí tres días.
 
 Naya sintió que se le iba la sangre de las manos. La cola de carpintero. La había olido y había mentido de todos modos, por no romper la costumbre.
 
-—Así que no sé nada —siguió él—. Dos años de renglones y no sé nada. Y mañana, con la primera luz, tengo que saber qué subo a Tebas y qué dejo. Caja por caja. La verdad esta vez. —Miró hacia el fondo, donde una sombra larga iba de lámpara en lámpara—. Ese muchacho bajó una rampa. Ya vio. Najt anda en un mandado, al norte; vuelve antes del alba y viene directo aquí. Tú sabes qué pasa con los que ven bajar lo que no deben. No lo escojo yo.
+—Así que no sé nada —siguió él—. Tres años de renglones y no sé nada. Y mañana, con la primera luz, tengo que saber qué subo a Tebas y qué dejo. Caja por caja. La verdad esta vez. —Miró hacia el fondo, donde una sombra larga iba de lámpara en lámpara—. Ese muchacho bajó una rampa. Ya vio. Najt anda en un mandado, al norte; vuelve antes del alba y viene directo aquí. Tú sabes qué pasa con los que ven bajar lo que no deben. No lo escojo yo.
 
 —Lo escoges tú. Lo escogiste las cuatro veces.
 
@@ -60,7 +60,7 @@ Ay no se movió.
 
 —Sigue.
 
-—No hay más que seguir. Es lo mismo en todas. —Tosió; se limpió—. Se han ido yendo. Dos años. Cada luna bajábamos, tú apuntabas «habitada», y había uno menos. Los llamaban de las cocinas, por el apodo de la abuela, con tres palabras rayadas en un pedazo de jarra. Los enseñé yo. Les dije cómo.
+—No hay más que seguir. Es lo mismo en todas. —Tosió; se limpió—. Se han ido yendo. Tres años. Cada luna bajábamos, tú apuntabas «habitada», y había uno menos. Los llamaban de las cocinas, por el apodo de la abuela, con tres palabras rayadas en un pedazo de jarra. Los enseñé yo. Les dije cómo.
 
 —¿Todas?
 
@@ -100,9 +100,9 @@ Naya miró. Arriba, un poco a la izquierda. Luego de frente, a los ojos de piedr
 
 —No te lo voy a decir.
 
-—La del león. Me lo dijiste en mi sala, hace dos años. Que estaba, y que se rio de mí.
+—La del león. Me lo dijiste en mi sala, hace tres años. Que estaba, y que se rio de mí.
 
-—Hace dos años te lo dije. Y esta tarde te habría dicho «habitada» de las diecinueve. —No apartó la vista—. ¿Cuál de las dos veces me crees?
+—Hace tres años te lo dije. Y esta tarde te habría dicho «habitada» de las diecinueve. —No apartó la vista—. ¿Cuál de las dos veces me crees?
 
 Ay tardó. Se le movió la quijada, como a quien le cambian una pesa en la balanza cuando ya había cerrado el trato.
 
@@ -116,7 +116,7 @@ Ay le puso una mano en la nuca pelada. Con cariño. Con la misma mano que tenía
 
 A Naya le zumbaban los oídos. Tenía a diez pasos la cara de Hori, ancha, con sus muelas, y detrás una calle de la aldea y un tiesto con dos signos de carbón. Dijo lo que traía, y lo dijo parejo, como se lee una tablilla ya copiada.
 
-—Si lo tocas, te digo una. La que tú quieras. La doce. La cuarta de la izquierda. La del león. Te la digo llorando, de rodillas, y me vas a mirar los ojos y van a estar donde deben. ¿Y luego? ¿La abres y le ves la cara a quién? —Tragó—. Me enseñaste tú. Dos años, una vez cada luna, con esa lámpara. No hay nadie en las Dos Tierras que le mienta mejor a tu cara que yo. Con miedo no se dice la verdad. Con miedo se dice lo que el otro quiere oír. Tú lo sabes; has hecho hablar a gente.
+—Si lo tocas, te digo una. La que tú quieras. La doce. La cuarta de la izquierda. La del león. Te la digo llorando, de rodillas, y me vas a mirar los ojos y van a estar donde deben. ¿Y luego? ¿La abres y le ves la cara a quién? —Tragó—. Me enseñaste tú. Tres años, una vez cada luna, con esa lámpara. No hay nadie en las Dos Tierras que le mienta mejor a tu cara que yo. Con miedo no se dice la verdad. Con miedo se dice lo que el otro quiere oír. Tú lo sabes; has hecho hablar a gente.
 
 La mano seguía en la nuca del muchacho.
 
@@ -124,7 +124,7 @@ La mano seguía en la nuca del muchacho.
 
 —Te puedo quitar a ti de en medio.
 
-—Treinta años. Los contaste antes que yo; se te nota. Quince para que yo agarre una caña y quince para que me acuerde. Tú vas a tener noventa y tres. —Le salió una risa que era tos—. Y a mí me queda poco de todos modos. No me apures.
+—Treinta años. Los contaste antes que yo; se te nota. Quince para que yo agarre una caña y quince para que me acuerde. Tú vas a tener noventa y cuatro. —Le salió una risa que era tos—. Y a mí me queda poco de todos modos. No me apures.
 
 Hori había dejado de sonreír. Miraba a uno y a otra.
 

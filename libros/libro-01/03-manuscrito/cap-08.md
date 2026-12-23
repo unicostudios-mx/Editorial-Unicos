@@ -62,7 +62,7 @@ De cerca no era tan viejo. Setenta, quizá. Tenía los antebrazos pelados y rojo
 
 —Vine detrás de mi señor. Uno no lo deja ir solo río abajo, cosido como un fardo.
 
-—Y aquí juntaste gente. Compraste a una cuadrilla. Pan triple. Cambiaste bultos en la orilla por troncos envueltos, y cuando el cantero quiso más, le cerraste la boca. A él y a su capataz. —Mahu lo dijo de corrido, como lo llevaba ordenado desde la víspera—. Ustedes se la abren a sus muertos con un hierro, para que hablen. A estos se la cerraron.
+—Y aquí juntaste gente. Compraste a una cuadrilla. Pan triple. Cambiaste bultos en la orilla por troncos envueltos, y cuando el cantero quiso más, le cerraste la boca. A él y a su capataz. —Mahu lo dijo de corrido, como lo llevaba ordenado desde la víspera—. Ustedes se la abren a sus muertos con una azuela, para que hablen. A estos se la cerraron.
 
 Nebamón lo escuchó hasta el final. Después se rio. Era una risa corta, cansada, sin burla.
 
@@ -74,11 +74,11 @@ Nebamón lo escuchó hasta el final. Después se rio. Era una risa corta, cansad
 
 Mahu no contestó.
 
-—Y lo de la boca. —El viejo movió la cabeza—. Abrir sí sabemos. Hay palabras para eso, y un hierro, y un orden. Cerrar no. No hay palabras para cerrar, nadie las escribió nunca, ¿para qué? Eso que le hicieron a ese muchacho no es de los nuestros. Ni las rayas. Me dijeron que tiene rayas. Yo no he puesto una raya de esas en mi vida; no sabría de qué lado empezar.
+—Y lo de la boca. —El viejo movió la cabeza—. Abrir sí sabemos. Hay palabras para eso, y una azuela, y un orden. Cerrar no. No hay palabras para cerrar, nadie las escribió nunca, ¿para qué? Eso que le hicieron a ese muchacho no es de los nuestros. Ni las rayas. Me dijeron que tiene rayas. Yo no he puesto una raya de esas en mi vida; no sabría de qué lado empezar.
 
 —¿Quién te dijo lo de las rayas?
 
-—Las lavanderas. Lo sabe media orilla. —Nebamón lo miró de frente—. Y a Pairy no lo compré, jefe. Venía a beber. Bebía mal, de prisa, como bebe el que no quiere pensar. Una noche me dijo: abuelo, tú que fuiste de esos, ¿es malo cargarlos? Le dije que malo era otra cosa. Otra noche me dijo que no iban al fuego. Que de cuarenta, al fuego fueron los chicos, los que no importan tanto, para que saliera humo y alguien lo viera. Y que los grandes los bajaban.
+—Las lavanderas. Lo sabe media orilla. —Nebamón lo miró de frente—. Y a Hapu no lo compré, jefe. Venía a beber. Bebía mal, de prisa, como bebe el que no quiere pensar. Una noche me dijo: abuelo, tú que fuiste de esos, ¿es malo cargarlos? Le dije que malo era otra cosa. Otra noche me dijo que no iban al fuego. Que de cuarenta, al fuego fueron los chicos, los que no importan tanto, para que saliera humo y alguien lo viera. Y que los grandes los bajaban.
 
 —¿Los bajaban adónde?
 
@@ -114,7 +114,7 @@ En el nicho de la pared, donde un escriba guarda sus rollos, había una repisa v
 
 Mahu se quedó de pie en medio del cuarto, contando.
 
-Pairy cargaba. Senbi llevaba la cuenta de lo que se cargaba. Userhat llevaba la cuenta de las cuentas. Alguien iba subiendo por la fila, del hombro a la tabla, y en cada escalón dejaba el mismo tapón con la misma falta.
+Hapu cargaba. Senbi llevaba la cuenta de lo que se cargaba. Userhat llevaba la cuenta de las cuentas. Alguien iba subiendo por la fila, del hombro a la tabla, y en cada escalón dejaba el mismo tapón con la misma falta.
 
 ¿Quién sabía que él iba a venir a preguntarle a este? Tutmose, que le había dado el nombre. Meryra, que la víspera le había enseñado el registro del almacén con un dedo gordo y limpio: cuarenta entradas, doce salidas, veintiocho «en guarda», y debajo de cada renglón la firma de Userhat. «Pregúntale al tesoro», había dicho el sumo sacerdote. «Yo guardo.» Y cualquiera que hubiera oído las voces junto a los almacenes, que según cierta persona se oían desde el camino.
 

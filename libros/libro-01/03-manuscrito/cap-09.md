@@ -34,13 +34,13 @@ Ya no cabía tan bien. Se raspó un hombro y dejó en las cañas un jirón del v
 
 Adentro no había nadie.
 
-Lo supo de inmediato, y no solo por el silencio. En el templo las mesas hervían de hambrientos. En la cocina de Ipu había alguien gordo y contento. Aquí no había nada de ningún tamaño. Los estanques estaban quietos como platos. Los sicomoros no se movían. Contra el muro del pabellón blanqueaban los andamios, y detrás de los andamios, donde ocho meses atrás había estado veinte veces el nombre de su señora, la luna alumbraba veinte parches de piedra recién picada.
+Lo supo de inmediato, y no solo por el silencio. En el templo las mesas hervían de hambrientos. En la cocina de Ipu había alguien gordo y contento. Aquí no había nada de ningún tamaño. Los estanques estaban quietos como platos. Los sicomoros no se movían. Contra el muro del pabellón blanqueaban los andamios, y detrás de los andamios, donde tres meses atrás había estado veinte veces el nombre de su señora, la luna alumbraba veinte parches de piedra recién picada.
 
 Ni los flacos. Ni eso quedaba.
 
 Naya cruzó a la isla por la calzada de piedra, agachada. El quiosco no tenía paredes, solo columnas delgadas y un techo. En el suelo, sobre los patos, los canteros habían dejado su montón: mazos, cinceles, una palanca de bronce, un cesto de esquirlas, un cántaro. Estaba todo encima de la esquina que ella necesitaba.
 
-Movió las cosas una por una. Tardó lo que no tenía. Cada mazo que levantaba lo posaba luego como se posa a un niño dormido, y cuando la palanca rozó una columna y sonó como una campana, se quedó tiesa, de rodillas, contando hasta cien.
+Movió las cosas una por una. Tardó lo que no tenía. Cada mazo que levantaba lo posaba luego como se posa a un niño dormido, y cuando la palanca rozó una columna y sonó como un cuenco de bronce, se quedó tiesa, de rodillas, contando hasta cien.
 
 Nadie vino.
 

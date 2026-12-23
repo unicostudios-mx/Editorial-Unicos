@@ -10,7 +10,7 @@ Ahí enseñaba ella.
 
 No a escribir. Para eso no le alcanzaba el pecho y a ellos no les hacía falta. Enseñaba la forma: tres palabras. El apodo que decía tu abuela, lo que pides, tu nombre. Las mujeres llegaban por cerveza y se quedaban sentadas en el suelo; ella les decía las palabras, se las hacía repetir, y Hori, en un rincón, rayaba el tiesto.
 
-Había aprendido solo, en la barca, de tanto mirarla. Tenía diecisiete años, los hombros de un remero y la lengua de fuera cuando apretaba el clavo.
+Había aprendido solo, en la barca, de tanto mirarla. Tenía dieciocho años, los hombros de un remero y la lengua de fuera cuando apretaba el clavo.
 
 —Te quedó chueco —le decía Naya, desde su estera.
 
@@ -64,7 +64,7 @@ Cuando volvió no pidió nada. Traía los ojos colorados y las manos manchadas h
 
 —¿Dónde?
 
-—En una tumba, del otro lado, en el cerro. Una vieja, de un señor de otros tiempos; tiene una pared lisa junto a la entrada que nadie pintó. La escogí porque ahí no registran y porque el muerto no se va a quejar. —Le temblaba la boca—. Me salió larga. Muchos renglones. Le puse el año, el tres de la reina, para que conste cuándo. Y le puse el nombre. El de él. Entero, con sus letras. Es la primera vez que lo escribo desde que cerraron.
+—En una tumba, del otro lado, en el cerro. Una vieja, de un señor de otros tiempos; tiene una pared lisa junto a la entrada que nadie pintó. La escogí porque ahí no registran y porque el muerto no se va a quejar. —Le temblaba la boca—. Me salió larga. Muchos renglones. Le puse el año, el tres de la reina, para que conste cuándo. Y le puse el nombre. El de él. Entero, con sus signos. Es la primera vez que lo escribo desde que cerraron.
 
 Nebamón se sentó en un saco. Despacio, como un hombre al que le fallan las rodillas.
 
@@ -78,7 +78,7 @@ La cruzaron de noche. Hori la bajó a la barca en brazos, como se baja un bulto 
 
 El cerro olía a piedra caliente y a murciélago. Subieron entre puertas negras. Naya, con la cara en la nuca de Hori, contó los pasos del muchacho porque no podía contar los suyos.
 
-La tumba tenía un patio chico y una entrada baja. Adentro cabían diez personas de pie. Había otras: seis o siete, hombres y mujeres, pegados a los muros, con la cara de los nueve del sótano. A una la conocía de la cervecería.
+La tumba tenía un patio chico y una entrada baja. Adentro cabían diez personas de pie. Había otras: seis o siete, hombres y mujeres, pegados a los muros, con la cara de los que rezan en un sótano. A una la conocía de la cervecería.
 
 Pawah alzó la lámpara.
 
@@ -110,11 +110,11 @@ No estaba en la pared. Estaba detrás de la lámpara, donde la luz no llegaba, y
 
 Uno solo. Amarillo, con la pupila acostada.
 
-Era más grande que en el terrón. Mucho más. Venía entrando en aquellas letras como entra un hombre en una casa de la que se fue hace años: sin prisa, tocando los marcos.
+Era más grande que en el terrón. Mucho más. Venía entrando en aquellos renglones como entra un hombre en una casa de la que se fue hace años: sin prisa, tocando los marcos.
 
 Y estaba viejo.
 
-Naya lo vio con toda claridad y no quiso verlo. El amarillo se le había puesto turbio. Detrás de la pupila había una nube, quieta, de las que no se van; ella había tenido una igual enfrente durante dos años, en la cara de un hombre que tanteaba las paredes. El ojo tardó en dar con ella. Cuando parpadeó, parpadeó despacio.
+Naya lo vio con toda claridad y no quiso verlo. El amarillo se le había puesto turbio. Detrás de la pupila había una nube, quieta, de las que no se van; ella había tenido una igual enfrente durante tres años, en la cara de un hombre que tanteaba las paredes. El ojo tardó en dar con ella. Cuando parpadeó, parpadeó despacio.
 
 —Tapa esa luz —dijo la voz de paja—. O no. Ya me hallaron.
 

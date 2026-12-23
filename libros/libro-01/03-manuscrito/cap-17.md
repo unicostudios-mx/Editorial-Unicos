@@ -64,7 +64,7 @@ Abrió los ojos. Tenía la caña entre los dedos; no recordaba haberla tomado. E
 
 Rey. Cielo.
 
-No decían rey y cielo. Nunca lo habían dicho. No eran un insulto ni un rezo, ni el título del Oculto, ni nada de lo que había pensado el jefe de los medyay contando con los dedos. En la lengua vieja se leían de otro modo, y leídos así eran un hombre. Uno solo. Lo que había en la boca de Pairy, y de Senbi, y del escriba de la tos, era una firma.
+No decían rey y cielo. Nunca lo habían dicho. No eran un insulto ni un rezo, ni el título del Oculto, ni nada de lo que había pensado el jefe de los medyay contando con los dedos. En la lengua vieja se leían de otro modo, y leídos así eran un hombre. Uno solo. Lo que había en la boca de Hapu, y de Senbi, y del escriba del tesoro, era una firma.
 
 —Hija. —Su padre había vuelto la cara hacia ella—. Estás respirando raro.
 

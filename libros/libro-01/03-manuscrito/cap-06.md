@@ -56,7 +56,7 @@ Tenía doce años, las rodillas llenas de costras y una risa que le enseñaba to
 
 La calle era tan estrecha que dos personas no cabían de frente sin rozarse. Olía a lentejas, a humo de boñiga, a gente. Las mujeres cocinaban en la puerta. Un viejo sin dientes tallaba el mango de algo. Nadie se calló al verlas pasar, pero Naya notó que varias cabezas la seguían.
 
-—Aquí conocían a Pairy —dijo Meryt en voz baja—. El de la mesa. Era de la tercera calle. Su madre vive todavía.
+—Aquí conocían a Hapu —dijo Meryt en voz baja—. El de la mesa. Era de la tercera calle. Su madre vive todavía.
 
 —¿Lo conocías tú?
 
@@ -68,9 +68,9 @@ La calle era tan estrecha que dos personas no cabían de frente sin rozarse. Ol�
 
 Naya no dijo nada. Hori iba delante, con el cesto en la cabeza, silbando.
 
-La casa de Ipu era la última de la cuarta calle y era igual a las demás: un cuarto a la entrada, otro en medio, la cocina al fondo, con medio techo abierto para el humo. Lo que no era igual era la gente. Había dos mujeres preñadas sentadas en el banco del primer cuarto, una niña con un brazo vendado, un hombre que esperaba de pie con una gallina.
+La casa de Ipu era la última de la cuarta calle y era igual a las demás: un cuarto a la entrada, otro en medio, la cocina al fondo, con medio techo abierto para el humo. Lo que no era igual era la gente. Había dos mujeres preñadas sentadas en el banco del primer cuarto, una niña con un brazo vendado, un hombre que esperaba de pie con un pato.
 
-—La gallina después —dijo una voz desde el fondo—. Primero las que cargan doble.
+—El pato después —dijo una voz desde el fondo—. Primero las que cargan doble.
 
 Ipu salió secándose las manos. Naya había esperado a una vieja flaca, de las que miran torcido. Era una mujer enorme, de sesenta años o setenta, con los brazos como muslos de buey, un pañuelo atado a la cabeza y los dedos más cortos y más limpios que ella hubiera visto nunca. Caminaba balanceándose. Miró a Naya una sola vez y con esa vez pareció que le había contado los huesos.
 
@@ -104,7 +104,7 @@ La del nicho abrió un ojo. La miró a ella, miró la gota de sangre, y bostezó
 
 No le pedía nada. Eso fue lo que entendió. Aquella cosa estaba en su casa y había cenado.
 
-—Te quedaste viendo mi cocina como si te debiera dinero.
+—Te quedaste viendo mi cocina como si te debiera grano.
 
 Ipu estaba en la puerta, con un cuenco en la mano. No había hecho ruido al entrar, o Naya no la había oído.
 

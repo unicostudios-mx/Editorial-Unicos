@@ -4,7 +4,7 @@ La Grande tardó tres días en volver, y cuando volvió no tenía dónde sentars
 
 Naya la vio desde la puerta de la cocina. El nicho seguía vacío, con su cortina recogida y el redondel más claro donde había estado la figura. Ipu no lo había tapado. Tampoco había quitado las jarritas: las llenaba cada mañana delante del hueco, igual que antes, y le contaba al hueco quién venía ese día y de cuántas lunas.
 
-Estaba en la orilla de una jarrita. Encaramada, con las patas recogidas, como una gallina en un palo demasiado angosto. Se había achicado. Antes era del tamaño de un niño de pecho; ahora habría cabido en un cuenco. Tenía el lomo opaco y cara de pocos amigos.
+Estaba en la orilla de una jarrita. Encaramada, con las patas recogidas, como una paloma en un palo demasiado angosto. Se había achicado. Antes era del tamaño de un niño de pecho; ahora habría cabido en un cuenco. Tenía el lomo opaco y cara de pocos amigos.
 
 —¿Está? —preguntó Ipu sin volverse. Picaba cebolla.
 

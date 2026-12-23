@@ -12,7 +12,7 @@
 
 Las estatuas de los dioses prohibidos no se fundieron. Ay las guarda bajo los almacenes del Gran Templo para vendérselas al próximo rey a cambio del poder. Los muertos son testigos de ese traslado, y el signo en el barro es el nombre antiguo de Ay, Lugal-Ane, puesto como anzuelo para ella. Kiya descubrió el depósito y Nefertiti la escondió para salvarla.
 
-Naya no le puede ganar a Ay en la corte. Le gana de otra forma: durante dos años, con la partera Ipu y la gente de la aldea, enseña a rezar en chico, a un amuleto o a un tiesto con tres palabras, y los dioses se mudan de sus estatuas. Cuando el rey muere, Ay tiene un almacén de madera dorada y no puede saberlo, porque él no ve. Ella se lo dice. Él se queda con el trono, como consta, y con la duda para siempre.
+Naya no le puede ganar a Ay en la corte. Le gana de otra forma: durante tres años, con la partera Ipu y la gente de la aldea, enseña a rezar en chico, a un amuleto o a un tiesto con tres palabras, y los dioses se mudan de sus estatuas. Cuando el rey muere, Ay tiene un almacén de madera dorada y no puede saberlo, porque él no ve. Ella se lo dice. Él se queda con el trono, como consta, y con la duda para siempre.
 
 Mahu, el policía creyente, usa la noche de la muerte del rey para abrir el campo de los niños. El dios del Disco, que no pidió nada de esto, muere solo salvo por ella. Kiya vuelve al norte con la estatua de Šauška. Naya muere a los veinticuatro en Tebas, después de oír la primera oración a Amón escrita de nuevo en una pared. Su cuaderno para la vida siguiente queda entre las tablillas abandonadas, y se deshace cuando las encuentran en 1887.
 
@@ -70,7 +70,7 @@ Parte I: los días de la recepción del año 12. Parte II: la peste, hasta el fi
 
 ## PARTE III — El año diecisiete
 
-**21 · N · Dos años.** Naya tiene veintidós y tose. De día le tasa las estatuas a Ay; de noche mueve a los dioses a los puños de la gente. Las estatuas se van vaciando y ella sigue diciendo «habitada». El del Disco ya no huele a nada. *Cierre:* Ay le pide tasar una caja nueva.
+**21 · N · Tres años.** Naya tiene veintidós y tose. De día le tasa las estatuas a Ay; de noche mueve a los dioses a los puños de la gente. Las estatuas se van vaciando y ella sigue diciendo «habitada». El del Disco ya no huele a nada. *Cierre:* Ay le pide tasar una caja nueva.
 
 **22 · M · El campo del norte.** Mahu cuenta tumbas de niños. Intenta decírselo al rey durante la carrera del carro; el rey le sonríe y no lo oye. *Cierre:* decide abrir el campo. Le falta una noche en que nadie mire.
 
@@ -82,7 +82,7 @@ Parte I: los días de la recepción del año 12. Parte II: la peste, hasta el fi
 
 **26 · M · La noche sin rey.** Muere el rey. Ay ordena a los medyay cerrar la ciudad. Mahu los lleva al norte, abre el campo y baja a los niños al río, donde esperan las barcas de la gente de Ipu. Najt le sale al paso. *Cierre:* Mahu, herido, deja su bastón de mando en la arena.
 
-**27 · N · Madera dorada.** Ay, en el almacén, con Hori: que diga la verdad de cada caja. Ella la dice: no hay nadie, desde hace dos años. Todas vacías menos una, y no va a decir cuál. Él no puede fundir ni vender ninguna sin arriesgar la única que vale. *Cierre:* llegan los guardias de la reina.
+**27 · N · Madera dorada.** Ay, en el almacén, con Hori: que diga la verdad de cada caja. Ella la dice: no hay nadie, desde hace tres años. Todas vacías menos una, y no va a decir cuál. Él no puede fundir ni vender ninguna sin arriesgar la única que vale. *Cierre:* llegan los guardias de la reina.
 
 **28 · A · ¿Hay alguien?** Ay rehace sus cuentas: aún tiene al niño, al general y el oro. Ganará. Camina entre las cajas tocando la madera con los nudillos. Decide dejarla vivir: esa tos hará el trabajo. *Cierre:* «Nos vemos».
 

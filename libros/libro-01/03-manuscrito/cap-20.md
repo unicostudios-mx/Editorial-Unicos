@@ -128,7 +128,7 @@ No lo perdonó. No podía; su padre no llevaba ni media luna en la arena. Pero s
 
 —¿Y si te digo que no?
 
-—Te vas a tu casa. Nadie te toca. Lo dije hace un año y lo sostengo.
+—Te vas a tu casa. Nadie te toca. Lo dije hace unas lunas y lo sostengo.
 
 —Dijiste eso de mí.
 

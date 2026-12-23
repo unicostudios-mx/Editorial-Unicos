@@ -2,7 +2,7 @@
 
 La barca era de las de palacio, larga, con una caseta de esteras a popa, y la habían arrimado a la puerta que da al agua antes de que hubiera luz.
 
-No llevaba insignia. Seis remeros, un piloto viejo, y a media cubierta, amarrada con correas a dos argollas, una caja de madera oscura con un león tallado. Habían pasado diez días desde la noche de la rampa. Al rey lo tenían en natrón. La reina despachaba sola, con el visir de pie; al Padre del Dios se le veía en todas las ceremonias, a la derecha, rapado, sin faltar a una.
+No llevaba insignia. Seis remeros, un piloto viejo, y a media cubierta, amarrada con correas a dos argollas, una caja de madera oscura con un león tallado. Habían pasado diez días desde la noche de la rampa. Al rey lo tenían en natrón. La reina despachaba sola, con el visir de pie; al Padre del Dios se le veía en todas las ceremonias, a la derecha, con la pelusa del duelo, sin faltar a una.
 
 Kiya salió con un lío de ropa y una maceta.
 
@@ -36,7 +36,7 @@ Naya se quedó en el escalón, con el agua en los tobillos. Tenía que hacer una
 
 Estaba sobre su caja. De pie, los brazos cruzados, oliendo a cebada tostada y a aire de tormenta, más fuerte que nunca: llevaba diez días oyendo rezar a su dueña a un palmo, y no a través de media ciudad. El bulto de pelo pardo ya no dormía. Se había sentado, con la melena en rizos apretados, y miraba el río con los ojos entornados.
 
-—Catorce cosechas en el luego —dijo la mujer, en la lengua vieja—. Y dos más por culpa tuya, que tardaste. Pero ya.
+—Catorce cosechas en el luego —dijo la mujer, en la lengua vieja—. Y tres más por culpa tuya, que tardaste. Pero ya.
 
 —Quiero pedirte algo.
 

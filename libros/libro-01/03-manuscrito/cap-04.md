@@ -2,7 +2,7 @@
 
 Llegó a la Casa de la Correspondencia con el borde del vestido mojado y la mancha de sangre vuelta hacia adentro, tapada con el estuche.
 
-Mahu había cumplido: la devolvió a su puerta antes de que su padre terminara el pan. No le dijo nada más que «vete a tu Casa y que no se te note». Kelia tampoco preguntó. La tomó del codo, como todas las mañanas, y caminaron juntos las tres calles, él con la mano libre rozando las paredes. Solo al llegar al umbral dijo en hurrita, muy bajo:
+Mahu había cumplido: la devolvió a su puerta antes de que su padre terminara el pan. No le dijo nada más que «vete a tu Casa y que no se te note». Kelia tampoco preguntó. La tomó del codo y caminaron juntos las tres calles, él con la mano libre rozando las paredes. Solo al llegar al umbral dijo en hurrita, muy bajo:
 
 —¿Era el mismo barro?
 
@@ -58,7 +58,7 @@ Su padre sostuvo la tablilla con las dos manos. Se la acercó a la cara, la incl
 
 No podía soplarle. Estaba detrás.
 
-—Estos de la costa escriben como gallinas —dijo Kelia al fin—. Y este además tenía prisa. Dame hasta el mediodía, chambelán, y te la doy palabra por palabra, que estas cartas, leídas de corrido, siempre piden menos de lo que piden.
+—Estos de la costa escriben como patos —dijo Kelia al fin—. Y este además tenía prisa. Deme hasta el mediodía, chambelán, y se la doy palabra por palabra, que estas cartas, leídas de corrido, siempre piden menos de lo que piden.
 
 Tutu lo miró. Lo miró más tiempo del que hacía falta para decir que sí.
 
@@ -106,7 +106,7 @@ Ruru la esperaba en la esquina cuando salió por agua, pasado el mediodía. No d
 
 El jardín del sur era el Maru-Atón.
 
-Hacía ocho meses que Naya no cruzaba esa puerta. Había crecido adentro. Su señora la mandaba traer casi todas las tardes cuando era una niña recién llegada, sin madre, que no entendía una palabra de egipcio: la sentaba junto al estanque grande, le hablaba en la lengua de casa y le hacía repetir los nombres de los árboles. En el quiosco de la isla, donde el suelo tenía pintados patos y matas de papiro, había una losa que bailaba. Naya dejaba debajo sus ejercicios de cuñas, en tiestos, y al día siguiente los hallaba con las faltas marcadas a punta de alfiler. Su señora corregía peor que su padre, y se reía más.
+Hacía tres meses que Naya no cruzaba esa puerta. Había crecido adentro. Su señora la mandaba traer casi todas las tardes cuando era una niña recién llegada, sin madre, que no entendía una palabra de egipcio: la sentaba junto al estanque grande, le hablaba en la lengua de casa y le hacía repetir los nombres de los árboles. En el quiosco de la isla, donde el suelo tenía pintados patos y matas de papiro, había una losa que bailaba. Naya dejaba debajo sus ejercicios de cuñas, en tiestos, y al día siguiente los hallaba con las faltas marcadas a punta de alfiler. Su señora corregía peor que su padre, y se reía más.
 
 Luego, un día, la puerta se cerró. A la casa de su señora la repartieron como se reparte una herencia. Nadie dio un nombre para lo que había pasado, y cuando Naya lo preguntó a una camarera que conocía desde siempre, la mujer se tapó los oídos con las dos manos.
 
@@ -122,7 +122,7 @@ Naya negó con la cabeza. El polvo de la piedra le había caído en el pelo. Mir
 
 —Con este muro tenemos para tres días. Al cuarto levantamos aquel suelo —dijo el cantero, siguiéndole la mirada—. Va todo nuevo.
 
-Mahu estaba en el cobertizo de la cuadrilla, detrás de los sicomoros. Era la cuadrilla de Senbi; era también la de Pairy. El segundo del capataz, un hombre callado al que llamaban Qen, esperaba afuera con cara de querer estar en otra parte.
+Mahu estaba en el cobertizo de la cuadrilla, detrás de los sicomoros. Era la cuadrilla de Senbi; era también la de Hapu. El segundo del capataz, un hombre callado al que llamaban Qen, esperaba afuera con cara de querer estar en otra parte.
 
 Sobre un banco estaban las cosas de un muerto: un par de sandalias, un taparrabos limpio, un cuenco, una bolsa de cuero abierta. Mahu había puesto todo en fila.
 
@@ -130,7 +130,7 @@ Sobre un banco estaban las cosas de un muerto: un par de sandalias, un taparrabo
 
 Ella buscó. No las había. Senbi no había tenido nada escrito en ninguna lengua, salvo un tiesto del tamaño de una mano que Mahu se guardaba para el final. Se lo enseñó sin soltarlo.
 
-No eran letras. Eran rayas de contar, hechas con un clavo: cuatro hileras de diez, bien apretadas. Encima, un dibujo torpe que hasta ella entendía, porque estaba en todas las jarras de vino buenas: la marca de la ciudad del sur. De Tebas. Debajo de las cuarenta rayas había otra hilera, más corta, y junto a ella una llamita.
+No era escritura. Eran rayas de contar, hechas con un clavo: cuatro hileras de diez, bien apretadas. Encima, un dibujo torpe que hasta ella entendía, porque estaba en todas las jarras de vino buenas: la marca de la ciudad del sur. De Tebas. Debajo de las cuarenta rayas había otra hilera, más corta, y junto a ella una llamita.
 
 —Cuarenta bultos llegados de Tebas —dijo Mahu—. Qen lo confirma. Vinieron en barca, de noche, en cuatro viajes, envueltos en estera y cosidos. A esta cuadrilla la sacaban de la cama para cargarlos del embarcadero al templo. Pan doble y la boca cerrada.
 
