@@ -25,7 +25,7 @@ Al amanecer ella acompaña la muerte del dios del Disco, que no pidió nada de l
 | Ella muere y renace, con una promesa | Despierta por la escritura (caps. 1, 2, 7, 15, 17); la promesa se nombra en el 30 y el 32 |
 | Heroína que logra algo bueno | La gente reza sin intermediario; los niños del campo salen vivos; los dioses dejan de ser rehenes |
 | Dioses mortales, con agonía | El del Disco, de principio a fin; su muerte es el cap. 29 |
-| Los seis reinos | Altos, celosos, humanos, hambrientos y los de abajo en la página; el animal, apenas insinuado. Sin vocabulario budista; la nota final lo nombra |
+| Los seis reinos | Altos, celosos, humanos, hambrientos y los de abajo están en la página. El reino animal no aparece en este libro. Sin vocabulario budista; la nota final lo nombra |
 | Un antagonista que también renace | Ay. El crítico lo considera lo mejor del manuscrito |
 
 ## Decisiones clave del estudio (todas revertibles; ver `decisiones.md`)
